@@ -1,4 +1,268 @@
-import { defineConfig } from 'vitepress'
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { defineConfig, type DefaultTheme } from 'vitepress'
+
+type CategoryName = 'begrippen' | 'errors'
+type SemesterCode = 'SEM1' | 'SEM2' | 'SEM3' | 'SEM4'
+
+interface FrontmatterData {
+  titel?: string
+  semester?: string
+}
+
+interface SemesterDefinition {
+  code: SemesterCode
+  label: string
+  collapsed: boolean
+  preferredCourses: readonly string[]
+}
+
+interface CourseSidebarGroup {
+  code: string
+  items: DefaultTheme.SidebarItem[]
+}
+
+const CONTENT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'content')
+
+const SEMESTERS: readonly SemesterDefinition[] = [
+  {
+    code: 'SEM1',
+    label: 'Semester 1',
+    collapsed: false,
+    preferredCourses: ['PRGB', 'DW1', 'DB', 'SO1', 'WEB1']
+  },
+  {
+    code: 'SEM2',
+    label: 'Semester 2',
+    collapsed: true,
+    preferredCourses: ['PRG1', 'PG1', 'DW2', 'SO2', 'WEB2']
+  },
+  {
+    code: 'SEM3',
+    label: 'Semester 3',
+    collapsed: true,
+    preferredCourses: ['PRG2', 'PG2', 'WEB3', 'CLOUD']
+  },
+  {
+    code: 'SEM4',
+    label: 'Semester 4',
+    collapsed: true,
+    preferredCourses: []
+  }
+]
+
+const VALID_SEMESTER_CODES = new Set<SemesterCode>(['SEM1', 'SEM2', 'SEM3', 'SEM4'])
+
+const unquoteYamlValue = (rawValue: string): string => {
+  const trimmed = rawValue.trim()
+
+  if (trimmed.length >= 2 && trimmed.startsWith('"') && trimmed.endsWith('"')) {
+    return trimmed.slice(1, -1).replace(/\\"/g, '"')
+  }
+
+  if (trimmed.length >= 2 && trimmed.startsWith("'") && trimmed.endsWith("'")) {
+    return trimmed.slice(1, -1).replace(/''/g, "'")
+  }
+
+  return trimmed
+}
+
+const parseFrontmatter = (markdownContent: string): FrontmatterData => {
+  const match = markdownContent.match(/^---\r?\n([\s\S]*?)\r?\n---/)
+
+  if (match === null) {
+    return {}
+  }
+
+  const data: FrontmatterData = {}
+  const lines = match[1].split(/\r?\n/)
+
+  for (const line of lines) {
+    const keyValueMatch = line.match(/^([a-zA-Z0-9_-]+):\s*(.*)$/)
+
+    if (keyValueMatch === null) {
+      continue
+    }
+
+    const key = keyValueMatch[1].trim()
+    const value = unquoteYamlValue(keyValueMatch[2])
+
+    if (key === 'titel' && value !== '') {
+      data.titel = value
+    } else if (key === 'semester' && value !== '') {
+      data.semester = value.toUpperCase()
+    }
+  }
+
+  return data
+}
+
+const formatSlugFallbackTitle = (slug: string): string => {
+  const cleaned = slug.replace(/[-_]+/g, ' ').trim()
+
+  if (cleaned === '') {
+    return slug
+  }
+
+  return `${cleaned.charAt(0).toUpperCase()}${cleaned.slice(1)}`
+}
+
+const resolveSemesterCode = (
+  courseCode: string,
+  detectedSemester?: string
+): SemesterCode => {
+  if (
+    detectedSemester !== undefined &&
+    VALID_SEMESTER_CODES.has(detectedSemester as SemesterCode)
+  ) {
+    return detectedSemester as SemesterCode
+  }
+
+  const matchedSemester = SEMESTERS.find((semester) => {
+    return semester.preferredCourses.includes(courseCode)
+  })
+
+  if (matchedSemester !== undefined) {
+    return matchedSemester.code
+  }
+
+  return 'SEM4'
+}
+
+const readCourseGroup = (
+  category: CategoryName,
+  courseFolderName: string,
+  courseDirPath: string
+): { semesterCode: SemesterCode; group: CourseSidebarGroup } | null => {
+  const entries = fs.readdirSync(courseDirPath, { withFileTypes: true })
+  const markdownFiles = entries.filter((entry) => {
+    return (
+      entry.isFile() &&
+      entry.name.toLowerCase().endsWith('.md') &&
+      entry.name.toLowerCase() !== 'index.md'
+    )
+  })
+
+  if (markdownFiles.length === 0) {
+    return null
+  }
+
+  const courseCode = courseFolderName.toUpperCase()
+  const courseFolderLower = courseFolderName.toLowerCase()
+  let detectedSemester: string | undefined
+
+  const items = markdownFiles.map((fileEntry) => {
+    const fullPath = path.join(courseDirPath, fileEntry.name)
+    const rawContent = fs.readFileSync(fullPath, 'utf8')
+    const frontmatter = parseFrontmatter(rawContent)
+    const slug = fileEntry.name.replace(/\.md$/i, '')
+
+    if (detectedSemester === undefined && frontmatter.semester !== undefined) {
+      detectedSemester = frontmatter.semester
+    }
+
+    return {
+      text: frontmatter.titel ?? formatSlugFallbackTitle(slug),
+      link: `/content/${category}/${courseFolderLower}/${slug}`
+    }
+  })
+
+  items.sort((a, b) => {
+    return a.text.localeCompare(b.text, 'nl')
+  })
+
+  return {
+    semesterCode: resolveSemesterCode(courseCode, detectedSemester),
+    group: {
+      code: courseCode,
+      items
+    }
+  }
+}
+
+const sortCoursesForSemester = (
+  courses: CourseSidebarGroup[],
+  preferredOrder: readonly string[]
+): CourseSidebarGroup[] => {
+  return [...courses].sort((a, b) => {
+    const indexA = preferredOrder.indexOf(a.code)
+    const indexB = preferredOrder.indexOf(b.code)
+
+    if (indexA !== -1 && indexB !== -1) {
+      return indexA - indexB
+    }
+
+    if (indexA !== -1) {
+      return -1
+    }
+
+    if (indexB !== -1) {
+      return 1
+    }
+
+    return a.code.localeCompare(b.code, 'nl')
+  })
+}
+
+const buildCategorySidebar = (category: CategoryName): DefaultTheme.SidebarItem[] => {
+  const categoryDir = path.join(CONTENT_ROOT, category)
+  const coursesBySemester = new Map<SemesterCode, CourseSidebarGroup[]>([
+    ['SEM1', []],
+    ['SEM2', []],
+    ['SEM3', []],
+    ['SEM4', []]
+  ])
+
+  if (fs.existsSync(categoryDir)) {
+    const subdirectories = fs
+      .readdirSync(categoryDir, { withFileTypes: true })
+      .filter((entry) => {
+        return entry.isDirectory()
+      })
+
+    for (const subdirectory of subdirectories) {
+      const courseDirPath = path.join(categoryDir, subdirectory.name)
+      const result = readCourseGroup(category, subdirectory.name, courseDirPath)
+
+      if (result === null) {
+        continue
+      }
+
+      coursesBySemester.get(result.semesterCode)?.push(result.group)
+    }
+  }
+
+  return SEMESTERS.map((semester) => {
+    const semesterCourses = coursesBySemester.get(semester.code) ?? []
+    const sortedCourses = sortCoursesForSemester(
+      semesterCourses,
+      semester.preferredCourses
+    )
+
+    const items: DefaultTheme.SidebarItem[] =
+      sortedCourses.length > 0
+        ? sortedCourses.map((course) => {
+            return {
+              text: course.code,
+              collapsed: true,
+              items: course.items
+            }
+          })
+        : [
+            {
+              text: 'Binnenkort beschikbaar...',
+              link: `/content/${category}/`
+            }
+          ]
+
+    return {
+      text: semester.label,
+      collapsed: semester.collapsed,
+      items
+    }
+  })
+}
 
 export default defineConfig({
   base: '/HoGent-DevDocs/',
@@ -15,6 +279,10 @@ export default defineConfig({
       { text: 'Errors Eerste Hulp', link: '/content/errors/' },
       { text: 'Starter-Kits', link: '/content/starter-kits/' }
     ],
+    sidebar: {
+      '/content/begrippen/': buildCategorySidebar('begrippen'),
+      '/content/errors/': buildCategorySidebar('errors')
+    },
     socialLinks: [
       { icon: 'github', link: 'https://github.com/' }
     ]
