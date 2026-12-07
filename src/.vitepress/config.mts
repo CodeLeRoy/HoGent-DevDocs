@@ -266,7 +266,7 @@ const buildCategorySidebar = (category: CategoryName): DefaultTheme.SidebarItem[
 
 export default defineConfig({
   base: '/HoGent-DevDocs/',
-  title: 'HoGent DevDocs',
+  title: 'HoGent Development Documents',
   description: 'Kennisbank Graduaat Programmeren — HoGent',
   lang: 'nl-BE',
   head: [
