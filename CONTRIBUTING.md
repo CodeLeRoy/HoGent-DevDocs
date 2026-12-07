@@ -92,7 +92,7 @@ Elk document in `src/content/` start met geldige **YAML-frontmatter** tussen `--
 
 ### 3.2 Sjabloon: Nieuw Begrip (`src/content/begrippen/<vak>/<slug>.md`)
 
-```markdown
+````markdown
 ---
 type: begrip
 slug: "dependency-injection"
@@ -123,13 +123,13 @@ public sealed class StudentService
     }
 }
 ```
-```
+````
 
 ### 3.3 Sjabloon: Nieuwe Error (`src/content/errors/<vak>/<slug>.md`)
 
 Gebruik voor errors altijd de vaste tweedelige structuur (`## Waarom gebeurt dit?` en `## Hoe los je het meteen op?`). Deze koppen krijgen op de website automatisch semantische kleurcodering (rood voor de fouttitel, amber voor de oorzaak en groen voor de oplossing).
 
-```markdown
+````markdown
 ---
 type: error
 slug: "prgb-null-reference"
@@ -158,7 +158,7 @@ Console.WriteLine(p.Naam);
 Persoon p = new Persoon { Naam = "Amina" };
 Console.WriteLine(p.Naam);
 ```
-```
+````
 
 ### 3.4 Sjabloon: Cheat Sheet of Werkwijzer
 
