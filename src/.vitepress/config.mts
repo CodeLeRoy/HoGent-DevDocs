@@ -408,12 +408,17 @@ export default defineConfig({
       provider: 'local'
     },
     nav: [
-      { text: 'Begrippen (A-Z)', link: '/content/begrippen/' },
-      { text: 'Cross-Course', link: '/content/cross-course/' },
-      { text: 'Errors Eerste Hulp', link: '/content/errors/' },
-      { text: 'Cheat Sheets', link: '/content/cheatsheets/' },
-      { text: 'Werkwijzers', link: '/content/werkwijzers/' },
-      { text: 'Starter-Kits', link: '/content/starter-kits/' }
+      { text: 'Begrippen', link: '/content/begrippen/' },
+      { text: 'Errors', link: '/content/errors/' },
+      {
+        text: 'Gidsen',
+        items: [
+          { text: 'Cross-Course & Rosetta Stone', link: '/content/cross-course/' },
+          { text: 'Cheat Sheets', link: '/content/cheatsheets/' },
+          { text: 'Werkwijzers', link: '/content/werkwijzers/' },
+          { text: 'Semester Starter-Kits', link: '/content/starter-kits/' }
+        ]
+      }
     ],
     sidebar: {
       '/content/begrippen/': buildCategorySidebar('begrippen'),

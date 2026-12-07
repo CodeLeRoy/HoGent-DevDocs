@@ -260,6 +260,23 @@ button:focus-visible {
 }
 
 /* ==========================================================================
+   Compacte topnavigatie op middelgrote desktopschermen
+   ========================================================================== */
+
+@media (min-width: 960px) and (max-width: 1360px) {
+  .VPNavBarMenuLink,
+  .VPNavBarMenuGroup .button {
+    padding: 0 10px;
+  }
+}
+
+@media (min-width: 960px) and (max-width: 1279px) {
+  .DocSearch-Button-Placeholder {
+    display: none;
+  }
+}
+
+/* ==========================================================================
    Print-vriendelijke weergave (A4 voor Cheat Sheets & Werkwijzers)
    ========================================================================== */
 
