@@ -1,7 +1,7 @@
 ---
 name: Nieuwe Bijdrage Voorstellen
 about: Stel een nieuw begrip, foutmelding, cheat sheet of verbetering voor
-title: "[DOCS] "
+title: "[DOC] "
 labels: ["documentation", "triage"]
 ---
 

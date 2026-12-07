@@ -1,6 +1,6 @@
 name: Nieuwe Error melden
 description: Dien een veelvoorkomende foutmelding (compiler, runtime, SQL, Docker of web) in voor Errors Eerste Hulp.
-title: "[ERROR] "
+title: "[DOC] "
 labels: ["documentation", "error"]
 body:
   - type: markdown

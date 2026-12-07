@@ -1,0 +1,46 @@
+name: Technische Taak / Chore
+description: Maak een taak aan voor CI/CD-workflows, dependencies, repository-configuratie of onderhoud.
+title: "[CHORE] "
+labels: ["chore"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gebruik dit formulier voor technische onderhoudstaken, CI/CD-configuratie, dependency-updates of repository-instellingen.
+
+  - type: input
+    id: doel
+    attributes:
+      label: Doel van de technische taak
+      description: Korte beschrijving van de configuratie-, CI- of onderhoudstaak.
+      placeholder: "Bijv. Update VitePress en Node.js versie in GitHub Actions workflows"
+    validations:
+      required: true
+
+  - type: input
+    id: gekoppeld_issue
+    attributes:
+      label: Gekoppelde User Story (optioneel)
+      description: Verwijs eventueel naar een bovenliggend issuenummer (bijv. #14).
+      placeholder: "#14"
+    validations:
+      required: false
+
+  - type: textarea
+    id: werkstappen
+    attributes:
+      label: Concrete werkstappen
+      description: Som de uit te voeren stappen kort op.
+      placeholder: |
+        - Stap 1: ...
+        - Stap 2: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: verificatie
+    attributes:
+      label: Verificatie
+      description: Hoe testen we dat deze taak geslaagd is (bijv. npm test slaagt, npm run docs:build slaagt, CI is groen)?
+    validations:
+      required: true

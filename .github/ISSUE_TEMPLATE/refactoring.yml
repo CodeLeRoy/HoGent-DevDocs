@@ -1,0 +1,34 @@
+name: Refactoring
+description: Stel een structurele verbetering van code, componenten, content-structuur of technische schuld voor zonder gedragsverandering.
+title: "[REF] "
+labels: ["refactor"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gebruik dit formulier om een refactoring of technische-schuldtaak vast te leggen voor maintainers.
+
+  - type: input
+    id: onderwerp
+    attributes:
+      label: Korte samenvatting van de refactoring
+      description: Welke module, component of content-structuur moet opgeschoond of geherstructureerd worden?
+      placeholder: "Bijv. Dedupliceer frontmatter-parser tussen config.mts en tests/content.test.js"
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivatie
+    attributes:
+      label: Motivatie & huidige knelpunten
+      description: Waarom is deze refactoring nodig (duplicatie, onderhoudbaarheid, complexiteit, performance)?
+    validations:
+      required: true
+
+  - type: textarea
+    id: aanpak
+    attributes:
+      label: Voorgestelde aanpak & verificatie
+      description: Beschrijf de gewenste eindsituatie en hoe we verifiëren dat bestaand gedrag intact blijft (bijv. npm test en npm run docs:build).
+    validations:
+      required: true

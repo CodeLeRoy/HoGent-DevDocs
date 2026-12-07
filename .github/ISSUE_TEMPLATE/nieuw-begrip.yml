@@ -1,6 +1,6 @@
 name: Nieuw Begrip aanvragen of aanleveren
 description: Stel een nieuw technisch begrip voor of lever direct een uitleg aan voor de Begrippenlijst (A-Z).
-title: "[BEGRIP] "
+title: "[DOC] "
 labels: ["documentation", "begrip"]
 body:
   - type: markdown

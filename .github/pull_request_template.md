@@ -1,12 +1,15 @@
 ## Beschrijving van de wijziging
 
 - **Gerelateerd Issue:** Closes #
-- **Samenvatting:** *Beschrijf kort welk begrip, welke error, gids of verbetering deze PR toevoegt of aanpast.*
+- **Opleidingsonderdeel & Semester:** *(bv. `PRG1` — `SEM2`, of `n.v.t.` bij platformonderhoud)*
+- **Samenvatting:** *Beschrijf kort welk begrip, welke error, cheat sheet, werkwijzer of verbetering deze PR toevoegt of aanpast.*
 
 ## PR-Checklist (Definition of Done)
 
-- [ ] **YAML-frontmatter klopt:** Verplichte velden (`type`, `slug`, `titel`, `vak`, `semester`) zijn ingevuld, `vak` komt overeen met de submap en `gerelateerde_vakken` bevat enkel geldige vakcodes (`PRGB`, `DW1`, `DB`, `SO1`, `WEB1`, `PRG1`, `DW2`, `SO2`, `WEB2`, `PRG2`, `WEB3`, `CLOUD`).
-- [ ] **Vue-escaping in Markdown:** Alle C#- en TypeScript-generics (zoals `` `List<T>` ``, `` `Task<T>` ``, `` `DbSet<T>` ``, `` `Array<T>` ``) staan in lopende tekst en tabellen tussen backticks `` `...` ``.
-- [ ] **Geen dode links:** Alle interne links naar `/content/begrippen/...`, `/content/errors/...`, `/content/cross-course/...` en `/content/starter-kits/...` verwijzen naar bestaande pagina's.
-- [ ] **Lokaal gevalideerd:** Zowel `npm test` als `npm run docs:build` slagen lokaal zonder fouten.
-- [ ] **Zero Secrets:** Er zijn geen wachtwoorden, tokens of lokale `.env`-bestanden gecommit.
+- [ ] PR-titel volgt `[FEAT|FIX|DOC|REF|CHORE] #<nr> - Korte omschrijving`
+- [ ] Branchnaam volgt `feat|fix|docs|refactor|chore/<nr>-korte-slug` (zonder `#`)
+- [ ] PR-beschrijving bevat `Closes #<nr>` of `Fixes #<nr>`
+- [ ] Als student-contributor heb ik uitsluitend `.md`-bestanden binnen `src/content/` aangepast en lokaal `npm test` gedraaid
+- [ ] YAML-frontmatter klopt (`type`, `slug`, `titel`, `vak`, `semester`, geldige vakcodes in `gerelateerde_vakken`)
+- [ ] C#- en TypeScript-generics (zoals `` `List<T>` ``, `` `Task<T>` ``, `` `DbSet<T>` ``) staan tussen backticks `` `...` `` en er zijn geen dode links of emoji's
+- [ ] Zowel `npm test` als `npm run docs:build` slagen lokaal en er zijn geen secrets of persoonlijke gegevens gecommit

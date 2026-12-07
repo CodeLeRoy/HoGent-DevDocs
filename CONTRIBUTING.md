@@ -35,28 +35,31 @@ Om zowel de vakinhoudelijke kwaliteit als de stabiliteit van het platform te waa
 
 Heb je nog geen ervaring met Git of wil je snel een ontbrekend begrip, foutmelding of correctie doorgeven? Gebruik de gestructureerde formulieren op [GitHub Issues](https://github.com/CodeLeRoy/HoGent-DevDocs/issues/new/choose):
 
-| Issue Template | Wanneer gebruiken? |
-| :--- | :--- |
-| **Nieuw Begrip aanvragen of aanleveren** | Je mist een term in de Begrippenlijst (A-Z) of wil direct een uitleg en voorbeeld voorstellen. |
-| **Nieuwe Error melden** | Je liep tijdens een labo of project vast op een terugkerende foutmelding en wil de oorzaak en oplossing delen. |
-| **Nieuwe Bijdrage Voorstellen** | Je wil een verbetering op bestaande leerstof, een nieuwe cheat sheet of een uitbreiding voorstellen. |
-| **Bug Report** | Je merkt een technisch probleem met de website zelf (lay-out, zoekfunctie, kapotte link of weergavefout). |
+| Issue Template | Prefix & Label | Wanneer gebruiken? |
+| :--- | :--- | :--- |
+| **Nieuw Begrip aanvragen of aanleveren** | `[DOC]` (`documentation`, `begrip`) | Je mist een term in de Begrippenlijst (A-Z) of wil direct een uitleg en voorbeeld voorstellen. |
+| **Nieuwe Error melden** | `[DOC]` (`documentation`, `error`) | Je liep tijdens een labo of project vast op een terugkerende foutmelding en wil de oorzaak en oplossing delen. |
+| **Nieuwe Bijdrage Voorstellen** | `[DOC]` (`documentation`, `triage`) | Je wil een verbetering op bestaande leerstof, een nieuwe cheat sheet of een uitbreiding voorstellen. |
+| **Bug Report** | `[BUG]` (`bug`) | Je merkt een technisch probleem met de website zelf (lay-out, zoekfunctie, kapotte link of weergavefout). |
+| **User Story** *(backlog)* | `[US]` (`user-story`) | Nieuwe functionaliteit met INVEST- en Gherkin-criteria (maintainers / lectoren). |
+| **Refactoring** *(backlog)* | `[REF]` (`refactor`) | Structurele code- of contentverbetering zonder gedragsverandering (maintainers). |
+| **Technische Taak / Chore** *(backlog)* | `[CHORE]` (`chore`) | CI/CD-workflows, dependencies en repository-configuratie (maintainers). |
 
 ### Optie B — Met Git & Pull Request (Docs-as-Code)
 
 Werk je graag rechtstreeks volgens de Docs-as-Code workflow? Volg dan deze 4 stappen:
 
 1. **Fork & maak een branch aan:**
-   Fork de repository op GitHub (of maak als collaborator een nieuwe branch vanaf een up-to-date `main`) met een duidelijke branchnaam in het formaat `content/<vakcode>-<onderwerp>`:
+   Fork de repository op GitHub (of maak als collaborator een nieuwe branch vanaf een up-to-date `main`) volgens het formaat `feat|fix|docs|refactor|chore/<nr>-korte-slug` (zonder `#` in de branchnaam; voor inhoudelijke studentbijdragen gebruik je `docs/<nr>-<vakcode>-<onderwerp>`):
    ```bash
    git checkout main
    git pull origin main
-   git checkout -b content/so1-polymorfisme
+   git checkout -b docs/14-so1-polymorfisme
    ```
 
 2. **Voeg een Markdown-bestand toe of pas bestaande inhoud aan:**
    Plaats nieuwe artikelen uitsluitend als `.md`-bestand in de juiste **lowercase** vak-submap onder `src/content/<categorie>/<vak>/` (bijvoorbeeld `src/content/begrippen/so1/polymorfisme.md` of `src/content/errors/db/db-error-1054-unknown-column.md`).
-   Gebruik `kebab-case` voor bestandsnamen en laat `slug` in de frontmatter exact overeenkomen met de bestandsnaam zonder `.md`.
+   Gebruik `kebab-case` voor bestandsnamen, laat `slug` in de frontmatter exact overeenkomen met de bestandsnaam zonder `.md`, en schrijf commits volgens `<type>(#<nr>): Engelse omschrijving in gebiedende wijs` (bijv. `docs(#14): add polymorphism concept for SO1`).
 
 3. **Valideer lokaal (`Vereist`):**
    Installeer de dependencies eenmalig met `npm ci` en controleer vóór het pushen dat zowel de validatietests als de volledige VitePress-build slagen:
@@ -67,7 +70,7 @@ Werk je graag rechtstreeks volgens de Docs-as-Code workflow? Volg dan deze 4 sta
    `npm test` controleert automatisch alle verplichte YAML-frontmattervelden, de overeenkomst tussen `vak` en vakmap, de geldigheid van `gerelateerde_vakken` en alle interne Markdown-links.
 
 4. **Open een Pull Request naar `main`:**
-   Push je branch en open een Pull Request tegen `main`. Vul de PR-checklist in en vermeld altijd duidelijk voor welk **opleidingsonderdeel** en **semester** je bijdrage bedoeld is, zodat de juiste lector kan reviewen.
+   Push je branch en open een Pull Request tegen `main` met titelformaat `[FEAT|FIX|DOC|REF|CHORE] #<nr> - Korte omschrijving` (bijv. `[DOC] #14 - Voeg begrip polymorfisme toe voor SO1`) en `Closes #<nr>` of `Fixes #<nr>` in de beschrijving. Vul de PR-checklist in en vermeld duidelijk voor welk **opleidingsonderdeel** en **semester** je bijdrage bedoeld is, zodat de juiste lector kan reviewen.
 
 ---
 
