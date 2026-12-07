@@ -1,15 +1,15 @@
 ---
-titel: "Errors Eerste Hulp"
+title: "Errors Eerste Hulp (A-Z)"
+description: "Interactief overzicht van veelvoorkomende compiler-, runtime-, SQL-, Docker- en frontend-foutmeldingen met directe oplossingen per semester en vak."
+aside: false
 ---
 
-# Errors Eerste Hulp
+<script setup>
+import { data as items } from './errors.data'
+</script>
 
-Loop je vast op een compiler-error, runtime-exception of SQL-foutmelding?
-Selecteer in de **linkerzijbalk** het bijhorende semester en vak, of plak de foutmelding rechtstreeks in de zoekbalk bovenaan (**`Ctrl + K`**).
+# Errors Eerste Hulp (A-Z)
 
-## Beschikbare vakken
+Krijg je een foutmelding in Visual Studio, PostgreSQL/MySQL, Docker, React of de browser? Zoek op foutcode, trefwoord of filter per semester en opleidingsonderdeel om meteen de oorzaak en oplossing te vinden.
 
-* **Semester 1:** `PRGB`, `DW1`, `DB`, `SO1`, `WEB1`
-* **Semester 2:** `PRG1`, `DW2`, `SO2`, `WEB2`
-* **Semester 3:** `PRG2`, `WEB3`, `CLOUD`
-* **Semester 4:** *Binnenkort beschikbaar*
+<CatalogTable :items="items" categoryLabel="errors" />

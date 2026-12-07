@@ -1,15 +1,15 @@
 ---
-titel: "Begrippenlijst (A-Z)"
+title: "Begrippenlijst (A-Z)"
+description: "Interactief A-Z overzicht van alle technische begrippen uit het Graduaat Programmeren (HoGent), filterbaar per semester, opleidingsonderdeel en trefwoord."
+aside: false
 ---
 
-# Jargon Buster — Begrippen per Semester
+<script setup>
+import { data as items } from './begrippen.data'
+</script>
 
-Welkom in de centrale begrippenlijst van het **Graduaat Programmeren (HoGent)**.
-Kies in de **linkerzijbalk** een semester (**Semester 1** t.e.m. **Semester 4**) en een opleidingsonderdeel, of gebruik **`Ctrl + K`** om razendsnel door alle definities en codevoorbeelden te zoeken.
+# Begrippenlijst (A-Z)
 
-## Overzicht per Semester
+Doorzoek en filter alle technische begrippen uit het Graduaat Programmeren (AJ1 & AJ2). Kies een semester, klik op een opleidingsonderdeel of filter direct op beginletter en trefwoord.
 
-* **Semester 1:** `PRGB`, `DW1`, `DB`, `SO1`, `WEB1`
-* **Semester 2:** `PRG1`, `DW2`, `SO2`, `WEB2`
-* **Semester 3:** `PRG2`, `WEB3`, `CLOUD`
-* **Semester 4:** *Binnenkort beschikbaar*
+<CatalogTable :items="items" categoryLabel="begrippen" />
