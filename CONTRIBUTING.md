@@ -203,7 +203,8 @@ Console.WriteLine(p.Naam);
 
 Elke Pull Request van een student doorloopt vier vaste kwaliteitsstappen voordat de inhoud live gaat op GitHub Pages:
 
-1. **Automatische CI- & Scope-check (`Vereist`):**
+1. **Automatische CI-, Naamgevings- & Scope-checks (`Vereist`):**
+   - De workflow **`Naming Convention Check`** (`naming-check.yml`) controleert bij elke Pull Request op `main` automatisch of de PR-titel (`[FEAT|FIX|DOC|REF|CHORE] #<nr> - ...`), de branchnaam (`feat|fix|docs|refactor|chore/<nr>-...`) en de issue-koppeling (`Closes #<nr>` / `Fixes #<nr>`) kloppen.
    - De workflow **`PR Scope Check`** (`scope-check`) controleert automatisch bij elke Pull Request van studenten/externe bijdragers dat uitsluitend `.md`-bestanden binnen `src/content/` zijn aangepast; PR's met wijzigingen buiten `src/content/` (zoals `src/.vitepress/`, `src/index.md`, `tests/`, `package.json` of `.github/`) worden automatisch geweigerd.
    - De workflow **`Docs & Schema CI`** draait automatisch `npm test` en `npm run docs:build`. Een PR met rode checks kan niet gemerged worden.
 2. **Inhoudelijke goedkeuring door een lector (`Vereist`):**

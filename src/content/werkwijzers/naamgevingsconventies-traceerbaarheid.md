@@ -103,20 +103,20 @@ Neem bovenaan de checklist in `.github/PULL_REQUEST_TEMPLATE.md` een vaste naamg
 - [ ] **Koppeling:** PR-beschrijving bevat `Closes #<nr>` of `Fixes #<nr>`
 ```
 
-### 4. Automatische Validatie via GitHub Actions (`.github/workflows/naming-check.yml`)
+### 4. Automatische Validatie via GitHub Actions (Actief in CI: `.github/workflows/naming-check.yml`)
 
-Voeg onderstaande workflow toe om bij elke Pull Request automatisch te controleren of zowel de **PR-titel** als de **branchnaam** aan de conventies voldoen:
+In **HoGent-DevDocs** draait `.github/workflows/naming-check.yml` als actief onderdeel van de CI-controles bij elke Pull Request op `main`. De workflow controleert automatisch de **PR-titel**, de **branchnaam** en de aanwezigheid van een **issue-koppeling** (`Closes #<nr>` / `Fixes #<nr>`) in de PR-beschrijving:
 
 ```yaml
 name: Naming Convention Check
 
 on:
   pull_request:
-    types: [opened, edited, synchronize, reopened]
+    branches: [ main ]
+    types: [ opened, edited, synchronize, reopened ]
 
 permissions:
   contents: read
-  pull-requests: read
 
 jobs:
   validate-naming:
@@ -125,26 +125,39 @@ jobs:
       - name: Check PR Title Format
         shell: bash
         env:
-          TITLE: ${{ github.event.pull_request.title }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
         run: |
-          if [[ ! "$TITLE" =~ ^\[(FEAT|FIX|DOC|REF|CHORE)\]\ #[0-9]+\ -\ .+$ ]]; then
-            echo "[FOUT] Ongeldige PR-titel: '$TITLE'"
-            echo "[OK] Verwacht formaat: [FEAT|FIX|DOC|REF|CHORE] #123 - Korte omschrijving"
+          if [[ ! "$PR_TITLE" =~ ^\[(FEAT|FIX|DOC|REF|CHORE)\]\ #[0-9]+\ -\ .+$ ]]; then
+            echo "[FOUT] Ongeldige PR-titel: '$PR_TITLE'"
+            echo "[OK] Verwacht formaat: [FEAT|FIX|DOC|REF|CHORE] #<nr> - Korte omschrijving"
             exit 1
           fi
-          echo "[OK] PR-titel voldoet aan de conventie: '$TITLE'"
+          echo "[OK] PR-titel is geldig: '$PR_TITLE'"
 
       - name: Check Branch Name Format
         shell: bash
         env:
-          BRANCH: ${{ github.head_ref }}
+          BRANCH_NAME: ${{ github.head_ref }}
         run: |
-          if [[ ! "$BRANCH" =~ ^(feat|fix|docs|refactor|chore)/[0-9]+-[a-z0-9-]+$ ]]; then
-            echo "[FOUT] Ongeldige branchnaam: '$BRANCH'"
-            echo "[OK] Verwacht formaat: feat|fix|docs|refactor|chore/123-korte-slug"
+          if [[ ! "$BRANCH_NAME" =~ ^(feat|fix|docs|refactor|chore)/[0-9]+-[a-z0-9-]+$ ]]; then
+            echo "[FOUT] Ongeldige branchnaam: '$BRANCH_NAME'"
+            echo "[OK] Verwacht formaat: feat|fix|docs|refactor|chore/<nr>-korte-slug"
             exit 1
           fi
-          echo "[OK] Branchnaam voldoet aan de conventie: '$BRANCH'"
+          echo "[OK] Branchnaam is geldig: '$BRANCH_NAME'"
+
+      - name: Check Issue Reference in PR Description
+        shell: bash
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          shopt -s nocasematch
+          if [[ ! "$PR_BODY" =~ (close|closes|closed|fix|fixes|fixed|resolve|resolves|resolved)[[:space:]]+#[0-9]+ ]]; then
+            echo "[FOUT] Geen issue-koppeling gevonden in PR-beschrijving."
+            echo "[OK] Voeg 'Closes #<nr>' of 'Fixes #<nr>' toe."
+            exit 1
+          fi
+          echo "[OK] Issue-koppeling gevonden in PR-beschrijving."
 ```
 
 ---

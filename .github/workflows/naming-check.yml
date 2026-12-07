@@ -1,0 +1,59 @@
+name: Naming Convention Check
+
+on:
+  pull_request:
+    branches: [ main ]
+    types: [ opened, edited, synchronize, reopened ]
+
+permissions:
+  contents: read
+
+jobs:
+  validate-naming:
+    name: Valideer PR-titel, branchnaam & issue-koppeling
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check PR Title Format
+        shell: bash
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$PR_TITLE" =~ ^\[(FEAT|FIX|DOC|REF|CHORE)\]\ #[0-9]+\ -\ .+$ ]]; then
+            echo "::error::[FOUT] Ongeldige PR-titel: '$PR_TITLE'"
+            echo "[FOUT] Ongeldige PR-titel: '$PR_TITLE'"
+            echo "[OK] Verwacht formaat: [FEAT|FIX|DOC|REF|CHORE] #<nr> - Korte omschrijving"
+            echo "[OK] Voorbeeld: [DOC] #12 - Voeg nieuw begrip toe voor SO1"
+            exit 1
+          fi
+          echo "[OK] PR-titel is geldig: '$PR_TITLE'"
+
+      - name: Check Branch Name Format
+        shell: bash
+        env:
+          BRANCH_NAME: ${{ github.head_ref }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$BRANCH_NAME" =~ ^(feat|fix|docs|refactor|chore)/[0-9]+-[a-z0-9-]+$ ]]; then
+            echo "::error::[FOUT] Ongeldige branchnaam: '$BRANCH_NAME'"
+            echo "[FOUT] Ongeldige branchnaam: '$BRANCH_NAME'"
+            echo "[OK] Verwacht formaat: feat|fix|docs|refactor|chore/<nr>-korte-slug"
+            echo "[OK] Voorbeeld: docs/12-nieuw-begrip-so1"
+            exit 1
+          fi
+          echo "[OK] Branchnaam is geldig: '$BRANCH_NAME'"
+
+      - name: Check Issue Reference in PR Description
+        shell: bash
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          set -euo pipefail
+          shopt -s nocasematch
+          if [[ ! "$PR_BODY" =~ (close|closes|closed|fix|fixes|fixed|resolve|resolves|resolved)[[:space:]]+#[0-9]+ ]]; then
+            echo "::error::[FOUT] Geen issue-koppeling gevonden in PR-beschrijving."
+            echo "[FOUT] Geen issue-koppeling gevonden in PR-beschrijving."
+            echo "[OK] Voeg een koppeling toe zoals 'Closes #12' of 'Fixes #12' in de PR-beschrijving."
+            exit 1
+          fi
+          echo "[OK] Issue-koppeling gevonden in PR-beschrijving."
