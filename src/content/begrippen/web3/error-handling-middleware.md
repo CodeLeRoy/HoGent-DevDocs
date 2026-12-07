@@ -5,7 +5,7 @@ titel: "Error-handling Middleware"
 beginletter: "E"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "Web Services"]
+gerelateerde_vakken: ["PRG1", "PRG2"]
 tags: ["express", "node", "backend", "middleware"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Azure Cosmos DB"
 beginletter: "C"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["SQL", "C#", "UML/ERD"]
+gerelateerde_vakken: ["DB", "PRG1", "SO1"]
 tags: ["nosql", "database", "azure", "document-store"]
 ---
 

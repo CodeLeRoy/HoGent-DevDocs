@@ -5,7 +5,7 @@ titel: "BSON (Binary JSON)"
 beginletter: "B"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["SQL", "HTML/JS/TS"]
+gerelateerde_vakken: ["DB", "WEB2"]
 tags: ["mongodb", "nosql", "data-formats"]
 ---
 

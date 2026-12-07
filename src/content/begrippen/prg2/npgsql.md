@@ -5,7 +5,7 @@ titel: "Npgsql"
 beginletter: "N"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["SQL", "C#"]
+gerelateerde_vakken: ["DB", "PRG1"]
 tags: ["postgresql", "database-driver", "data-access"]
 ---
 

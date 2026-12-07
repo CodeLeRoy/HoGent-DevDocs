@@ -5,7 +5,7 @@ titel: "Niet-Functionele Requirements"
 beginletter: "N"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Requirements & Analyse", "Security & System Administration", "SO1"]
+gerelateerde_vakken: ["SO1", "DW2"]
 tags: ["requirements", "kwaliteitscriteria", "analyse"]
 ---
 

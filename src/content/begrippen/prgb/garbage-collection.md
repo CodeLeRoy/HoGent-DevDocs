@@ -5,7 +5,7 @@ titel: "Garbage Collection"
 beginletter: "G"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "SYS"]
+gerelateerde_vakken: ["DW2"]
 tags: ["geheugenbeheer", "runtime", ".net"]
 ---
 

@@ -5,7 +5,7 @@ titel: "TryParse"
 beginletter: "T"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "WBD"]
+gerelateerde_vakken: ["WEB1"]
 tags: ["conversies", "robuustheid", "foutafhandeling"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Actor"
 beginletter: "A"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp 2", "Projectwerk 1"]
+gerelateerde_vakken: ["SO2"]
 tags: ["analyse", "use-case", "uml"]
 ---
 

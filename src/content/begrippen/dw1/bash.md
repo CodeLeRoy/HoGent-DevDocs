@@ -5,7 +5,7 @@ titel: "Bash (Bourne-Again Shell)"
 beginletter: "B"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["DevOps", "Web Services", "Git", "DW2", "Scripting"]
+gerelateerde_vakken: ["CLOUD", "PRG2", "DW2"]
 tags: ["linux", "cli", "shell", "scripting", "automatisatie"]
 ---
 

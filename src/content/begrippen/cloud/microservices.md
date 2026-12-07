@@ -5,7 +5,7 @@ titel: "Microservices"
 beginletter: "M"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["Architectuur", "C#"]
+gerelateerde_vakken: ["SO2", "PRG1"]
 tags: ["architectuur", "ontkoppeling", "schaalbaarheid", "rest"]
 ---
 

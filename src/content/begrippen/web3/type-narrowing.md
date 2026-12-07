@@ -5,7 +5,7 @@ titel: "Type Narrowing"
 beginletter: "T"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "Programmeren"]
+gerelateerde_vakken: ["PRG1", "PRGB"]
 tags: ["typescript", "type-safety", "type-guards"]
 ---
 

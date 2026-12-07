@@ -5,7 +5,7 @@ titel: "Model Binding"
 beginletter: "M"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["HTML/JS/TS", "C#"]
+gerelateerde_vakken: ["WEB2", "PRG1"]
 tags: ["asp.net-core", "routing", "validatie"]
 ---
 

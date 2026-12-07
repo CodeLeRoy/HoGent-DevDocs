@@ -5,7 +5,7 @@ titel: "Identiteit (Identity)"
 beginletter: "I"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis 2", "Databanken"]
+gerelateerde_vakken: ["PRG1", "DB"]
 tags: ["oop", "objecttheorie"]
 ---
 

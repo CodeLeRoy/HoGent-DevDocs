@@ -5,7 +5,7 @@ titel: "FAT32"
 beginletter: "F"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Hardware", "Besturingssystemen"]
+gerelateerde_vakken: []
 tags: ["bestandssystemen", "opslag", "usb"]
 ---
 

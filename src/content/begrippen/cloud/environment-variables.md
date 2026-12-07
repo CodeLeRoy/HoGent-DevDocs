@@ -5,7 +5,7 @@ titel: "Environment Variables (Omgevingsvariabelen)"
 beginletter: "E"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "Systeembeheer"]
+gerelateerde_vakken: ["PRG1", "DW2"]
 tags: ["configuratie", "azure", "deployment", "beveiliging"]
 ---
 

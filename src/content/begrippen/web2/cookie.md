@@ -5,7 +5,7 @@ titel: "Cookie"
 beginletter: "C"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["Web 3", "Backend Development", "Security"]
+gerelateerde_vakken: ["WEB3", "PRG2", "CLOUD"]
 tags: ["storage", "http", "netwerk", "beveiliging"]
 ---
 

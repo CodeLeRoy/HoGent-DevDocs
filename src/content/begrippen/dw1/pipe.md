@@ -5,7 +5,7 @@ titel: "Pipe (|)"
 beginletter: "P"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["DevOps", "Web Services", "DW2", "Scripting"]
+gerelateerde_vakken: ["CLOUD", "PRG2", "DW2"]
 tags: ["linux", "bash", "cli", "streams", "stdout", "stdin"]
 ---
 

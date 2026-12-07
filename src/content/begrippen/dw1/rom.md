@@ -5,7 +5,7 @@ titel: "ROM (Read-Only Memory)"
 beginletter: "R"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Hardware", "Computerarchitectuur"]
+gerelateerde_vakken: []
 tags: ["hardware", "firmware", "geheugen"]
 ---
 

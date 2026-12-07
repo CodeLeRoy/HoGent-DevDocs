@@ -5,7 +5,7 @@ titel: "Role-Based Access Control (RBAC)"
 beginletter: "R"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["SQL", "C#"]
+gerelateerde_vakken: ["DB", "PRG1"]
 tags: ["security", "autorisatie", "rollen", "toegangsbeheer"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Omgevingsvariabele"
 beginletter: "O"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis", "DevOps", "Web Development"]
+gerelateerde_vakken: ["PRGB", "CLOUD", "WEB1"]
 tags: ["windows", "cmd", "configuratie", "paden"]
 ---
 

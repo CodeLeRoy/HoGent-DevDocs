@@ -5,7 +5,7 @@ titel: "Finite State Machine (FSM)"
 beginletter: "F"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "Algoritmen"]
+gerelateerde_vakken: ["PRG1", "PRGB"]
 tags: ["MonoGame", "State Pattern", "Games"]
 ---
 

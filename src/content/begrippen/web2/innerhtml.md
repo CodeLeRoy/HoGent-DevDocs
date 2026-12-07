@@ -5,7 +5,7 @@ titel: "innerHTML"
 beginletter: "I"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["Web 1", "Web 3", "Security"]
+gerelateerde_vakken: ["WEB1", "WEB3", "CLOUD"]
 tags: ["dom", "tekst", "html", "manipulatie"]
 ---
 

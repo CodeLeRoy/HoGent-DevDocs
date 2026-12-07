@@ -5,7 +5,7 @@ titel: "Responsive Web Design"
 beginletter: "R"
 vak: "WEB1"
 semester: "SEM1"
-gerelateerde_vakken: ["Web 2", "UI/UX Design"]
+gerelateerde_vakken: ["WEB2"]
 tags: ["css", "responsive-design", "mobile-first"]
 ---
 

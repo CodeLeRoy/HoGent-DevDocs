@@ -5,7 +5,7 @@ titel: "staleTime"
 beginletter: "S"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Databanken", "Netwerken"]
+gerelateerde_vakken: ["DB", "DW2"]
 tags: ["tanstack-query", "caching", "react", "performance"]
 ---
 

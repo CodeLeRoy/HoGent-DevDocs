@@ -5,7 +5,7 @@ titel: "NaN (Not a Number)"
 beginletter: "N"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["C# Programmeren", "Databases"]
+gerelateerde_vakken: ["PRG1", "DB"]
 tags: ["numbers", "foutafhandeling", "types"]
 ---
 

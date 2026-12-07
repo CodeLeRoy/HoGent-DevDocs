@@ -5,7 +5,7 @@ titel: "Arrow Function"
 beginletter: "A"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["C# Programmeren", "Web 3", "Java"]
+gerelateerde_vakken: ["PRG1", "WEB3"]
 tags: ["functies", "syntaxis", "es6"]
 ---
 

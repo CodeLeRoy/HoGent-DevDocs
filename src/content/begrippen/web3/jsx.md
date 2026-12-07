@@ -5,7 +5,7 @@ titel: "JSX"
 beginletter: "J"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Web 1", "Web 2", "C# (XAML)"]
+gerelateerde_vakken: ["WEB1", "WEB2", "PRG1"]
 tags: ["react", "ui", "syntax", "declaratief"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Unit Test"
 beginletter: "U"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "Testing"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["kwaliteit", "xunit", "testing", "mocking"]
 ---
 

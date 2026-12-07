@@ -5,7 +5,7 @@ titel: "`List<T>`"
 beginletter: "L"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "WBD", "DBS"]
+gerelateerde_vakken: ["WEB1", "DB"]
 tags: ["collecties", "generics", "datastructuren"]
 ---
 

@@ -5,7 +5,7 @@ titel: "TRUNCATE TABLE"
 beginletter: "T"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp"]
+gerelateerde_vakken: ["SO1"]
 tags: ["ddl", "tabellen", "beheer"]
 ---
 

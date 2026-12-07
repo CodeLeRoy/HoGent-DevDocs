@@ -5,7 +5,7 @@ titel: "Clustered Index"
 beginletter: "C"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp", "Besturingssystemen"]
+gerelateerde_vakken: ["SO1", "DW1"]
 tags: ["indexen", "performantie", "opslag"]
 ---
 

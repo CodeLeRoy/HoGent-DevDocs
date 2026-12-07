@@ -5,7 +5,7 @@ titel: "Clear (en Clearfix)"
 beginletter: "C"
 vak: "WEB1"
 semester: "SEM1"
-gerelateerde_vakken: ["Web 2"]
+gerelateerde_vakken: ["WEB2"]
 tags: ["css", "floats", "layout"]
 ---
 

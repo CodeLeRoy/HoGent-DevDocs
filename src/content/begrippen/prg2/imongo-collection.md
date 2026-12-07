@@ -5,7 +5,7 @@ titel: "IMongoCollection<T>"
 beginletter: "I"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "SQL"]
+gerelateerde_vakken: ["PRG1", "DB"]
 tags: ["mongodb", "nosql", "collections"]
 ---
 

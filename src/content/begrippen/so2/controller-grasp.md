@@ -5,7 +5,7 @@ titel: "Controller (GRASP)"
 beginletter: "C"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "UML/ERD", "HTML/JS/TS"]
+gerelateerde_vakken: ["PRG1", "SO1", "WEB2"]
 tags: ["GRASP", "Architectuur", "Domeinmodel"]
 ---
 

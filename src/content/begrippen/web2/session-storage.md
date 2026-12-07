@@ -5,7 +5,7 @@ titel: "Session Storage"
 beginletter: "S"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["Web 3", "Backend Development"]
+gerelateerde_vakken: ["WEB3", "PRG2"]
 tags: ["storage", "sessie", "web-storage-api"]
 ---
 

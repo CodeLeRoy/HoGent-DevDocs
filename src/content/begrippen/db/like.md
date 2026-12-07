@@ -5,7 +5,7 @@ titel: "LIKE"
 beginletter: "L"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis (C#)", "Web Development"]
+gerelateerde_vakken: ["PRGB", "WEB1"]
 tags: ["filteren", "strings", "where"]
 ---
 

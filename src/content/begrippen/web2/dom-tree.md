@@ -5,7 +5,7 @@ titel: "DOM-tree (Document Object Model)"
 beginletter: "D"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["Web 1", "Web 3", "Data Structures"]
+gerelateerde_vakken: ["WEB1", "WEB3", "PRGB"]
 tags: ["dom", "architectuur", "browser"]
 ---
 

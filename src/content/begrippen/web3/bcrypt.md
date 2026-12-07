@@ -5,7 +5,7 @@ titel: "bcrypt"
 beginletter: "B"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Databanken", "Security Basics", "C#"]
+gerelateerde_vakken: ["DB", "DW2", "PRG1"]
 tags: ["beveiliging", "authenticatie", "node", "hashing"]
 ---
 

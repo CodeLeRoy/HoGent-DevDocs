@@ -5,7 +5,7 @@ titel: "HttpOnly Cookie"
 beginletter: "H"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Security Basics", "Web 2", "C#"]
+gerelateerde_vakken: ["DW2", "WEB2", "PRG1"]
 tags: ["security", "cookies", "jwt", "authenticatie"]
 ---
 

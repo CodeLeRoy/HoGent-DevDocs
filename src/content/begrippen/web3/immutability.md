@@ -5,7 +5,7 @@ titel: "Immutabiliteit"
 beginletter: "I"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Algoritmen", "C#", "Web 2"]
+gerelateerde_vakken: ["PRGB", "PRG1", "WEB2"]
 tags: ["react", "javascript", "state", "functioneel"]
 ---
 

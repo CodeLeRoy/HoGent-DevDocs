@@ -5,7 +5,7 @@ titel: "Batch script"
 beginletter: "B"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["DevOps", "Programmeren Basis"]
+gerelateerde_vakken: ["CLOUD", "PRGB"]
 tags: ["windows", "cmd", "scripting", "automatisering"]
 ---
 

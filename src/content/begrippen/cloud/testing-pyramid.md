@@ -5,7 +5,7 @@ titel: "Testing Pyramid"
 beginletter: "T"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["Testing", "C#"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["kwaliteit", "test-pyramid", "unit-tests", "integratietests"]
 ---
 

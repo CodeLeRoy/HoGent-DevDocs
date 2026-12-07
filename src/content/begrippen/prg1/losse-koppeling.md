@@ -5,7 +5,7 @@ titel: "Losse Koppeling (Loose Coupling)"
 beginletter: "L"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Software Architectuur", "Unit Testing"]
+gerelateerde_vakken: ["SO2"]
 tags: ["ontwerpprincipes", "losse-koppeling", "interfaces"]
 ---
 

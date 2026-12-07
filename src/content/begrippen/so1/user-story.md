@@ -5,7 +5,7 @@ titel: "User Story"
 beginletter: "U"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Projectwerk 1", "Softwareontwerp 2"]
+gerelateerde_vakken: ["SO2"]
 tags: ["scrum", "agile", "analyse"]
 ---
 

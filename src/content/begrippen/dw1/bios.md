@@ -5,7 +5,7 @@ titel: "BIOS"
 beginletter: "B"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Besturingssystemen", "Computerarchitectuur"]
+gerelateerde_vakken: []
 tags: ["hardware", "firmware", "booten"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Bit"
 beginletter: "B"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis", "Computerarchitectuur"]
+gerelateerde_vakken: ["PRGB"]
 tags: ["talstelsels", "hardware", "data"]
 ---
 

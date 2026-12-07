@@ -5,7 +5,7 @@ titel: "Test-Driven Development (TDD)"
 beginletter: "T"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Unit Testing", "Software Engineering", "Agile"]
+gerelateerde_vakken: ["SO2", "SO1"]
 tags: ["tdd", "testing", "red-green-refactor", "agile"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Data Binding (WPF & .NET MAUI)"
 beginletter: "D"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["WPF", "Web Development (Frontend)", "SO2", "C#", "HTML/JS/TS"]
+gerelateerde_vakken: ["WEB1", "SO2", "PRG2", "WEB2"]
 tags: ["wpf", "maui", "xaml", "databinding", "datacontext", "mvvm"]
 ---
 

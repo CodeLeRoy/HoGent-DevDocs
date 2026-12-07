@@ -5,7 +5,7 @@ titel: "INotifyPropertyChanged"
 beginletter: "I"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["C#"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["MAUI", "MVVM", "Events"]
 ---
 

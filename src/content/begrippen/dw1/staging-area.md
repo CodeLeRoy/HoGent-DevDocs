@@ -5,7 +5,7 @@ titel: "Staging Area"
 beginletter: "S"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis", "Project Werk"]
+gerelateerde_vakken: ["PRGB", "SO1"]
 tags: ["git", "versiebeheer", "index"]
 ---
 

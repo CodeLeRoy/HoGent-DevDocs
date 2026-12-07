@@ -5,7 +5,7 @@ titel: "CREATE TABLE"
 beginletter: "C"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp", "Programmeren Basis (C#)"]
+gerelateerde_vakken: ["SO1", "PRGB"]
 tags: ["ddl", "tabellen", "schema"]
 ---
 

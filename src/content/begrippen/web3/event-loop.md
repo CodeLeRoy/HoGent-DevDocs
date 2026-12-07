@@ -5,7 +5,7 @@ titel: "Event Loop"
 beginletter: "E"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Besturingssystemen", "Computerarchitectuur"]
+gerelateerde_vakken: ["DW1"]
 tags: ["node", "javascript", "concurrency", "asynchroon"]
 ---
 

@@ -5,7 +5,7 @@ titel: "State Pattern (GoF)"
 beginletter: "S"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "Architectuur"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["Design Patterns", "GoF", "State"]
 ---
 

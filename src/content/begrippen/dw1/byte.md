@@ -5,7 +5,7 @@ titel: "Byte"
 beginletter: "B"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis", "Databasebeheer"]
+gerelateerde_vakken: ["PRGB", "DB"]
 tags: ["talstelsels", "geheugen", "data"]
 ---
 

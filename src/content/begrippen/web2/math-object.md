@@ -5,7 +5,7 @@ titel: "Math (random, floor, ceil, round)"
 beginletter: "M"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["C# Programmeren", "Java"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["numbers", "wiskunde", "ingebouwde-objecten"]
 ---
 

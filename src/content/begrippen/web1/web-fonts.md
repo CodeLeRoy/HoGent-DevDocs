@@ -5,7 +5,7 @@ titel: "Web Fonts (@font-face)"
 beginletter: "W"
 vak: "WEB1"
 semester: "SEM1"
-gerelateerde_vakken: ["Web 2", "UI Design"]
+gerelateerde_vakken: ["WEB2"]
 tags: ["css", "typography", "web-fonts"]
 ---
 

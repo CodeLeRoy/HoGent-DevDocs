@@ -5,7 +5,7 @@ titel: "Secret Management & User Secrets"
 beginletter: "S"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["Git", "C#"]
+gerelateerde_vakken: ["DW1", "PRG1"]
 tags: ["security", "secrets", "user-secrets", "configuratie"]
 ---
 

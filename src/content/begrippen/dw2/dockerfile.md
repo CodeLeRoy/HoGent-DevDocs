@@ -5,7 +5,7 @@ titel: "Dockerfile"
 beginletter: "D"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["DevOps", "Fullstack Development", "CLOUD"]
+gerelateerde_vakken: ["CLOUD", "PRG2"]
 tags: ["docker", "containers", "iac", "build"]
 ---
 

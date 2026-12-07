@@ -5,7 +5,7 @@ titel: "Domeinregel (Business Rule)"
 beginletter: "D"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Databanken", "Programmeren Basis 2"]
+gerelateerde_vakken: ["DB", "PRG1"]
 tags: ["analyse", "requirements"]
 ---
 

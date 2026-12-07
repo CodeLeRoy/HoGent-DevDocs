@@ -5,7 +5,7 @@ titel: "Default Gateway"
 beginletter: "D"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Netwerken", "Cloud Infrastructure"]
+gerelateerde_vakken: ["CLOUD"]
 tags: ["netwerken", "routing", "ip", "verkeer"]
 ---
 

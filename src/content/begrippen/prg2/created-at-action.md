@@ -5,7 +5,7 @@ titel: "CreatedAtAction"
 beginletter: "C"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["C#"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["http-status", "rest", "controllers"]
 ---
 

@@ -5,7 +5,7 @@ titel: "AddScoped"
 beginletter: "A"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "SO2"]
+gerelateerde_vakken: ["PRG1", "SO2"]
 tags: ["dependency-injection", "architectuur", "lifecycle"]
 ---
 

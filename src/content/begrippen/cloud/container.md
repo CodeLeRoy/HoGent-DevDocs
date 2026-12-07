@@ -5,7 +5,7 @@ titel: "Container (Docker)"
 beginletter: "C"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["Systeembeheer", "DevOps"]
+gerelateerde_vakken: ["DW2"]
 tags: ["docker", "virtualisatie", "isolatie"]
 ---
 

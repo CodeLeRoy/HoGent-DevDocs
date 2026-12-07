@@ -5,7 +5,7 @@ titel: "Array"
 beginletter: "A"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "WBD", "DBS", "WEB2", "C# Programmeren", "Java", "Web 3"]
+gerelateerde_vakken: ["WEB1", "DB", "WEB2", "PRG1", "WEB3"]
 tags: ["datastructuren", "geheugen", "collecties", "basis"]
 ---
 

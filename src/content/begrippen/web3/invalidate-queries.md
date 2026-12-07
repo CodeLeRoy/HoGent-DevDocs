@@ -5,7 +5,7 @@ titel: "invalidateQueries"
 beginletter: "I"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Databanken", "C#"]
+gerelateerde_vakken: ["DB", "PRG1"]
 tags: ["tanstack-query", "react", "caching", "server-state"]
 ---
 

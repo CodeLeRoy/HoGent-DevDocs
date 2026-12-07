@@ -5,7 +5,7 @@ titel: "Signed versus Unsigned"
 beginletter: "S"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis", "Databasebeheer"]
+gerelateerde_vakken: ["PRGB", "DB"]
 tags: ["datatypes", "talstelsels", "bits", "csharp"]
 ---
 

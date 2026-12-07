@@ -5,7 +5,7 @@ titel: "Autorisatie"
 beginletter: "A"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "SQL"]
+gerelateerde_vakken: ["PRG1", "DB"]
 tags: ["security", "rbac", "claims", "policies"]
 ---
 

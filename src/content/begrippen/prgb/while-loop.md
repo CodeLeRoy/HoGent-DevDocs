@@ -5,7 +5,7 @@ titel: "While-loop"
 beginletter: "W"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "WBD"]
+gerelateerde_vakken: ["WEB1"]
 tags: ["controlestructuren", "iteratie", "lussen"]
 ---
 

@@ -5,7 +5,7 @@ titel: "UDP (User Datagram Protocol)"
 beginletter: "U"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Netwerken", "Multimedia"]
+gerelateerde_vakken: ["WEB1"]
 tags: ["netwerken", "transportlaag", "streaming", "dns"]
 ---
 

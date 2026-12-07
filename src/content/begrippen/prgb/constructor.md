@@ -5,7 +5,7 @@ titel: "Constructor"
 beginletter: "C"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "WBD", "UML", "SO1", "Programmeren Basis 1", "Programmeren Basis 2"]
+gerelateerde_vakken: ["WEB1", "SO1", "PRG1"]
 tags: ["oop", "klassen", "initialisatie", "uml"]
 ---
 

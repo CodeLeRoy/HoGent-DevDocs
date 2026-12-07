@@ -5,7 +5,7 @@ titel: "Backreference"
 beginletter: "B"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Programmeren C#", "Webdevelopment JS"]
+gerelateerde_vakken: ["PRGB", "WEB2"]
 tags: ["regex", "pcre", "string-manipulation"]
 ---
 

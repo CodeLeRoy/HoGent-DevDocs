@@ -5,7 +5,7 @@ titel: "Azure Key Vault"
 beginletter: "K"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["DevOps", "C#"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["security", "secrets", "azure", "encryptie"]
 ---
 

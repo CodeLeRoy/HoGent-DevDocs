@@ -5,7 +5,7 @@ titel: "High Cohesion (GRASP)"
 beginletter: "H"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "Architectuur"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["GRASP", "Kwaliteit", "Clean Code"]
 ---
 

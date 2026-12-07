@@ -5,7 +5,7 @@ titel: "RDBMS"
 beginletter: "R"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp", "Programmeren Gevorderd (C#)"]
+gerelateerde_vakken: ["SO1", "PRG1"]
 tags: ["architectuur", "basisconcepten", "beheer"]
 ---
 

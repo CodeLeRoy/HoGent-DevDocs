@@ -5,7 +5,7 @@ titel: "Query<T> (Dapper)"
 beginletter: "Q"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["SQL", "C#"]
+gerelateerde_vakken: ["DB", "PRG1"]
 tags: ["dapper", "data-access", "generics"]
 ---
 

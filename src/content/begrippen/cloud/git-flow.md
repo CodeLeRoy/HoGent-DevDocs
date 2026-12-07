@@ -5,7 +5,7 @@ titel: "Git Flow & Feature Branching"
 beginletter: "G"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["Git"]
+gerelateerde_vakken: ["DW1"]
 tags: ["versiebeheer", "samenwerking", "agile", "branches"]
 ---
 

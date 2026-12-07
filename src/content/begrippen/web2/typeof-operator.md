@@ -5,7 +5,7 @@ titel: "typeof"
 beginletter: "T"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["C# Programmeren", "TypeScript"]
+gerelateerde_vakken: ["PRG1", "WEB3"]
 tags: ["datatypes", "operators", "types"]
 ---
 

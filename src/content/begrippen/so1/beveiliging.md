@@ -5,7 +5,7 @@ titel: "Beveiliging (Security)"
 beginletter: "B"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Web 1", "Databanken", "Digitale Werkomgeving"]
+gerelateerde_vakken: ["WEB1", "DB", "DW1"]
 tags: ["kwaliteitsfactoren", "security"]
 ---
 

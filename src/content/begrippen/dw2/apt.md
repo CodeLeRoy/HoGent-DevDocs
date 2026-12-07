@@ -5,7 +5,7 @@ titel: "APT (Advanced Packaging Tool)"
 beginletter: "A"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Programmeren", "DevOps"]
+gerelateerde_vakken: ["PRGB", "CLOUD"]
 tags: ["linux", "ubuntu", "package-management", "cli"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Integratietest (Integration Test)"
 beginletter: "I"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "Testing"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["kwaliteit", "test-pyramid", "webapplicationfactory", "api"]
 ---
 

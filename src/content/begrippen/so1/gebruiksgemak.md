@@ -5,7 +5,7 @@ titel: "Gebruiksgemak (Usability)"
 beginletter: "G"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Web 1", "Digitale Werkomgeving"]
+gerelateerde_vakken: ["WEB1", "DW1"]
 tags: ["kwaliteitsfactoren", "ux"]
 ---
 

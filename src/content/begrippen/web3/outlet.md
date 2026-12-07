@@ -5,7 +5,7 @@ titel: "Outlet (React Router)"
 beginletter: "O"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Web 1", "C# (ASP.NET MVC)"]
+gerelateerde_vakken: ["WEB1", "PRG2"]
 tags: ["react-router", "routing", "layout", "composability"]
 ---
 

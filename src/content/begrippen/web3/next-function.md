@@ -5,7 +5,7 @@ titel: "NextFunction"
 beginletter: "N"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "Design Patterns"]
+gerelateerde_vakken: ["PRG1", "SO2"]
 tags: ["express", "middleware", "flow-control"]
 ---
 

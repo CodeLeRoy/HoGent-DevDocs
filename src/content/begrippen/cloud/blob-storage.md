@@ -5,7 +5,7 @@ titel: "Azure Blob Storage"
 beginletter: "B"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["SQL", "C#"]
+gerelateerde_vakken: ["DB", "PRG1"]
 tags: ["storage", "azure", "object-storage", "files"]
 ---
 

@@ -5,7 +5,7 @@ titel: "ASCII"
 beginletter: "A"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis", "Web Development"]
+gerelateerde_vakken: ["PRGB", "WEB1"]
 tags: ["talstelsels", "encodings", "karakters"]
 ---
 

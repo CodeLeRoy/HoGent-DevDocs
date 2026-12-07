@@ -5,7 +5,7 @@ titel: "Functionele Requirements"
 beginletter: "F"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Requirements & Analyse", "Agile / Scrum", "SO1"]
+gerelateerde_vakken: ["SO1"]
 tags: ["requirements", "analyse", "specificaties"]
 ---
 

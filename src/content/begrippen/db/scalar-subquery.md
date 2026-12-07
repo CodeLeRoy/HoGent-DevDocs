@@ -5,7 +5,7 @@ titel: "Scalar Subquery"
 beginletter: "S"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis (C#)"]
+gerelateerde_vakken: ["PRGB"]
 tags: ["subqueries", "select", "querying"]
 ---
 

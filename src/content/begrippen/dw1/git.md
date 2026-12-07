@@ -5,7 +5,7 @@ titel: "Git"
 beginletter: "G"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis", "Project Werk", "DevOps", "DW2", "Software Engineering", "Project"]
+gerelateerde_vakken: ["PRGB", "SO1", "CLOUD", "DW2", "SO2"]
 tags: ["versiebeheer", "vcs", "dvcs", "samenwerking", "git"]
 ---
 

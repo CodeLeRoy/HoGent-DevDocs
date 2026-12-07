@@ -5,7 +5,7 @@ titel: "ObservableCollection"
 beginletter: "O"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["WPF", "C#", "SO2"]
+gerelateerde_vakken: ["PRG2", "SO2"]
 tags: ["wpf", "maui", "mvvm", "databinding", "collections"]
 ---
 

@@ -5,7 +5,7 @@ titel: "LIMIT"
 beginletter: "L"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Frontend Web", "Programmeren Basis (C#)"]
+gerelateerde_vakken: ["WEB1", "PRGB"]
 tags: ["select", "paginatie", "querying"]
 ---
 

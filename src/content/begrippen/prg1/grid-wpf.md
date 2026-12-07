@@ -5,7 +5,7 @@ titel: "Grid (WPF)"
 beginletter: "G"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["WPF", "Web Development (CSS Grid)"]
+gerelateerde_vakken: ["WEB1"]
 tags: ["wpf", "xaml", "layout", "grid"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Break"
 beginletter: "B"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "WBD"]
+gerelateerde_vakken: ["WEB1"]
 tags: ["controlestructuren", "lussen", "keywords"]
 ---
 

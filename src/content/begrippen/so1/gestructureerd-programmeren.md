@@ -5,7 +5,7 @@ titel: "Gestructureerd programmeren"
 beginletter: "G"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis 1"]
+gerelateerde_vakken: ["PRGB"]
 tags: ["paradigma", "control-flow"]
 ---
 

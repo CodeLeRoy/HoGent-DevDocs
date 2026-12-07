@@ -5,7 +5,7 @@ titel: "One-to-Many Relatie (1:M)"
 beginletter: "O"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Databanken"]
+gerelateerde_vakken: ["DB"]
 tags: ["erd", "databanken", "relaties"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Azure App Service"
 beginletter: "A"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["DevOps", "C#"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["azure", "deployment", "hosting", "paas"]
 ---
 

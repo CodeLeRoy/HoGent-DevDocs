@@ -5,7 +5,7 @@ titel: "USE"
 beginletter: "U"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Digitale Werkomgeving"]
+gerelateerde_vakken: ["DW1"]
 tags: ["beheer", "schema", "mysql-shell"]
 ---
 

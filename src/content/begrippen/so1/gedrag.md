@@ -5,7 +5,7 @@ titel: "Gedrag (Behavior / Methoden)"
 beginletter: "G"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis 1", "Programmeren Basis 2"]
+gerelateerde_vakken: ["PRGB", "PRG1"]
 tags: ["oop", "uml", "klassen"]
 ---
 

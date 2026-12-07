@@ -5,7 +5,7 @@ titel: "Law of Demeter"
 beginletter: "L"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Object-Oriented Programming", "Clean Code"]
+gerelateerde_vakken: []
 tags: ["ontwerpprincipes", "losse-koppeling", "law-of-demeter"]
 ---
 

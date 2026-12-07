@@ -5,7 +5,7 @@ titel: "Using-statement"
 beginletter: "U"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "DBS"]
+gerelateerde_vakken: ["DB"]
 tags: ["resources", "geheugenbeheer", "keywords"]
 ---
 

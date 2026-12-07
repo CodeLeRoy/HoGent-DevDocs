@@ -5,7 +5,7 @@ titel: "Node vs. Element"
 beginletter: "N"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["Web 1", "Data Structures", "Web 3"]
+gerelateerde_vakken: ["WEB1", "PRGB", "WEB3"]
 tags: ["dom", "architectuur", "nodes"]
 ---
 

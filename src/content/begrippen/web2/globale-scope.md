@@ -5,7 +5,7 @@ titel: "Globale Scope"
 beginletter: "G"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["C# Programmeren", "Clean Code", "Web 3"]
+gerelateerde_vakken: ["PRG1", "WEB3"]
 tags: ["scope", "variabelen", "architectuur"]
 ---
 

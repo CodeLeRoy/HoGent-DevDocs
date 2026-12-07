@@ -5,7 +5,7 @@ titel: "React Hook Form"
 beginletter: "R"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Web 2", "UI/UX"]
+gerelateerde_vakken: ["WEB2", "WEB1"]
 tags: ["react", "formulieren", "performance", "state"]
 ---
 

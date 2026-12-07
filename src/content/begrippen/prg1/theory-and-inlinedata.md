@@ -5,7 +5,7 @@ titel: "Theory & InlineData (xUnit)"
 beginletter: "T"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Unit Testing", "C#"]
+gerelateerde_vakken: ["PRG2"]
 tags: ["testing", "xunit", "datagedreven-testen"]
 ---
 

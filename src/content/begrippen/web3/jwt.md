@@ -5,7 +5,7 @@ titel: "JSON Web Token (JWT)"
 beginletter: "J"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Security Basics", "Web Services", "C#", "CLOUD"]
+gerelateerde_vakken: ["DW2", "PRG2", "PRG1", "CLOUD"]
 tags: ["security", "authenticatie", "tokens", "node"]
 ---
 

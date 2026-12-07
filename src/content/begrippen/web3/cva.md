@@ -5,7 +5,7 @@ titel: "Class Variance Authority (CVA)"
 beginletter: "C"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Web 1", "UI/UX Design"]
+gerelateerde_vakken: ["WEB1"]
 tags: ["react", "styling", "tailwind", "design-system"]
 ---
 

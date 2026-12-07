@@ -5,7 +5,7 @@ titel: "Transient vs. Singleton Lifecycle"
 beginletter: "T"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "Architectuur"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["IoC", "DI", "Levenscyclus"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Event Bubbling"
 beginletter: "E"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["Web 3", "Desktop GUI Programming"]
+gerelateerde_vakken: ["WEB3", "PRG1"]
 tags: ["events", "dom", "architectuur"]
 ---
 

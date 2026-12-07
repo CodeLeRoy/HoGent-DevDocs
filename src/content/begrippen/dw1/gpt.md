@@ -5,7 +5,7 @@ titel: "GPT (GUID Partition Table)"
 beginletter: "G"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Hardware", "Besturingssystemen"]
+gerelateerde_vakken: []
 tags: ["opslag", "partitietabel", "uefi"]
 ---
 

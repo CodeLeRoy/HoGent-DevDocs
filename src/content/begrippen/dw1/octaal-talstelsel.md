@@ -5,7 +5,7 @@ titel: "Octaal talstelsel"
 beginletter: "O"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Besturingssystemen", "Beveiliging"]
+gerelateerde_vakken: ["CLOUD"]
 tags: ["talstelsels", "linux", "permissies"]
 ---
 

@@ -5,7 +5,7 @@ titel: "localeCompare"
 beginletter: "L"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["C# Programmeren", "Java", "Databases"]
+gerelateerde_vakken: ["PRG1", "DB"]
 tags: ["strings", "sorteren", "methods"]
 ---
 

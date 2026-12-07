@@ -5,7 +5,7 @@ titel: "WPF (Windows Presentation Foundation)"
 beginletter: "W"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "Desktop Development", "GUI Design"]
+gerelateerde_vakken: ["PRG2", "SO2"]
 tags: ["wpf", "gui", "desktop", "xaml"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Auto-increment"
 beginletter: "A"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp", "Programmeren Basis (C#)"]
+gerelateerde_vakken: ["SO1", "PRGB"]
 tags: ["sleutels", "constraints", "ddl"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Encapsulatie (Netwerken)"
 beginletter: "E"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Netwerken", "Software Engineering"]
+gerelateerde_vakken: ["SO2"]
 tags: ["netwerken", "tcp-ip", "osi", "protocollen"]
 ---
 

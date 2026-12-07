@@ -5,7 +5,7 @@ titel: "Method"
 beginletter: "M"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "WBD", "UML"]
+gerelateerde_vakken: ["WEB1", "SO1"]
 tags: ["functies", "gedrag", "modulariteit"]
 ---
 

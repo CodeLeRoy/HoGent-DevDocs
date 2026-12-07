@@ -5,7 +5,7 @@ titel: "HashSet"
 beginletter: "H"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "DBS"]
+gerelateerde_vakken: ["DB"]
 tags: ["collecties", "generics", "wiskunde"]
 ---
 

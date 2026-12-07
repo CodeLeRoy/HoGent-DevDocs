@@ -5,7 +5,7 @@ titel: "VirtualBox"
 beginletter: "V"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Besturingssystemen", "Digitale Werkomgeving 1"]
+gerelateerde_vakken: ["DW1"]
 tags: ["virtualisatie", "hypervisor", "vm", "ubuntu"]
 ---
 

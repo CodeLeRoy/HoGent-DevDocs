@@ -5,7 +5,7 @@ titel: "Props (React)"
 beginletter: "P"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "Object-Oriented Programming"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["react", "componenten", "dataflow", "typescript"]
 ---
 

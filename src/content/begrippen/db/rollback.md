@@ -5,7 +5,7 @@ titel: "ROLLBACK"
 beginletter: "R"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Git", "Programmeren Gevorderd (C#)"]
+gerelateerde_vakken: ["DW1", "PRG1"]
 tags: ["transacties", "acid", "herstel"]
 ---
 

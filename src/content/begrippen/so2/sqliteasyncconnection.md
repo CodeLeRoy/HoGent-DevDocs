@@ -5,7 +5,7 @@ titel: "SQLiteAsyncConnection"
 beginletter: "S"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["SQL", "C#"]
+gerelateerde_vakken: ["DB", "PRG1"]
 tags: ["Opslag", "SQLite", "Database"]
 ---
 

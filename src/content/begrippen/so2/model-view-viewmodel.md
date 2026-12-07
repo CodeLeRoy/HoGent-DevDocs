@@ -5,7 +5,7 @@ titel: "Model-View-ViewModel (MVVM)"
 beginletter: "M"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "HTML/JS/TS"]
+gerelateerde_vakken: ["PRG1", "WEB2"]
 tags: ["MAUI", "MVVM", "Architectuur"]
 ---
 

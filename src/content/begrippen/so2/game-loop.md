@@ -5,7 +5,7 @@ titel: "Game Loop (MonoGame)"
 beginletter: "G"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "HTML/JS/TS"]
+gerelateerde_vakken: ["PRG1", "WEB2"]
 tags: ["MonoGame", "Loop", "Real-time"]
 ---
 

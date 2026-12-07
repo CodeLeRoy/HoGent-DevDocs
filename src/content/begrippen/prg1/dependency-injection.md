@@ -5,7 +5,7 @@ titel: "Dependency Injection (DI)"
 beginletter: "D"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Software Architectuur", "Unit Testing", "C#", "SO2", "Architectuur", "PRG2"]
+gerelateerde_vakken: ["SO2", "PRG2"]
 tags: ["ontwerpprincipes", "dependency-injection", "losse-koppeling", "maui", "ioc", "design-patterns", "solid"]
 ---
 

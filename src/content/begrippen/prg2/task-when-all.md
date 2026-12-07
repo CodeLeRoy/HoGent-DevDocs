@@ -5,7 +5,7 @@ titel: "Task.WhenAll"
 beginletter: "T"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "HTML/JS/TS"]
+gerelateerde_vakken: ["PRG1", "WEB2"]
 tags: ["asynchroon", "parallel", "concurrency"]
 ---
 

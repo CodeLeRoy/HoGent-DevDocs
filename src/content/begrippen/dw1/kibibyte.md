@@ -5,7 +5,7 @@ titel: "Kibibyte (KiB)"
 beginletter: "K"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Hardware", "Netwerken"]
+gerelateerde_vakken: ["DW2"]
 tags: ["talstelsels", "eenheden", "iec"]
 ---
 

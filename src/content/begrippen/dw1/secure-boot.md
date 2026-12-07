@@ -5,7 +5,7 @@ titel: "Secure Boot"
 beginletter: "S"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Beveiliging", "Besturingssystemen"]
+gerelateerde_vakken: ["CLOUD"]
 tags: ["uefi", "beveiliging", "booten"]
 ---
 

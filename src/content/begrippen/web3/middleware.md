@@ -5,7 +5,7 @@ titel: "Middleware (Express)"
 beginletter: "M"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["C# ASP.NET", "Web Services", "CLOUD"]
+gerelateerde_vakken: ["PRG2", "CLOUD"]
 tags: ["express", "node", "backend", "pipeline", "aspnet-core"]
 ---
 

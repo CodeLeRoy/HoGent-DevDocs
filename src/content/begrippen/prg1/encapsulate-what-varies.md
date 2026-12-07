@@ -5,7 +5,7 @@ titel: "Encapsulate What Varies"
 beginletter: "E"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Object-Oriented Programming", "Design Patterns"]
+gerelateerde_vakken: ["SO2"]
 tags: ["ontwerpprincipes", "encapsulatie", "polymorfisme"]
 ---
 

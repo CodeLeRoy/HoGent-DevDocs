@@ -5,7 +5,7 @@ titel: "Delegate"
 beginletter: "D"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "JavaScript / TypeScript"]
+gerelateerde_vakken: ["PRG2", "WEB3"]
 tags: ["csharp", "delegates", "typesafety", "callbacks"]
 ---
 

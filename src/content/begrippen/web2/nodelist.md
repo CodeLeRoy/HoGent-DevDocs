@@ -5,7 +5,7 @@ titel: "NodeList"
 beginletter: "N"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["C# Programmeren", "Web 3"]
+gerelateerde_vakken: ["PRG1", "WEB3"]
 tags: ["dom", "collecties", "selectie"]
 ---
 

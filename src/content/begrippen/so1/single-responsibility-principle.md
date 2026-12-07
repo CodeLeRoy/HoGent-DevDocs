@@ -5,7 +5,7 @@ titel: "Single Responsibility Principle (SRP)"
 beginletter: "S"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis 2", "Softwareontwerp 2", "PRG1", "Ontwerpprincipes (SOLID)", "C#"]
+gerelateerde_vakken: ["PRG1", "SO2"]
 tags: ["oop", "ontwerpprincipes", "solid", "srp", "clean-code"]
 ---
 

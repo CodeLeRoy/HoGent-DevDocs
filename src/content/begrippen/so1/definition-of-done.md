@@ -5,7 +5,7 @@ titel: "Definition of Done (DoD)"
 beginletter: "D"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Projectwerk 1", "Softwareontwerp 2"]
+gerelateerde_vakken: ["SO2"]
 tags: ["scrum", "agile", "kwaliteitsfactoren"]
 ---
 

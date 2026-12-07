@@ -5,7 +5,7 @@ titel: "textContent"
 beginletter: "T"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["Web 1", "Web 3"]
+gerelateerde_vakken: ["WEB1", "WEB3"]
 tags: ["dom", "tekst", "properties"]
 ---
 

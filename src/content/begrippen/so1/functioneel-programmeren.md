@@ -5,7 +5,7 @@ titel: "Functioneel programmeren (FP)"
 beginletter: "F"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis 2", "Web 2"]
+gerelateerde_vakken: ["PRG1", "WEB2"]
 tags: ["paradigma", "fp"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Func Delegate"
 beginletter: "F"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "LINQ"]
+gerelateerde_vakken: ["PRG2"]
 tags: ["csharp", "delegates", "generics", "linq"]
 ---
 

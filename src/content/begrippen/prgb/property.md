@@ -5,7 +5,7 @@ titel: "Property"
 beginletter: "P"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "UML", "WBD", "SO1", "Programmeren Basis 1", "Programmeren Basis 2"]
+gerelateerde_vakken: ["SO1", "WEB1", "PRG1"]
 tags: ["oop", "encapsulation", "csharp", "uml"]
 ---
 

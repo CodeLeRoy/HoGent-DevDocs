@@ -5,7 +5,7 @@ titel: "User-Defined Function (UDF)"
 beginletter: "U"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis (C#)", "Softwareontwerp"]
+gerelateerde_vakken: ["PRGB", "SO1"]
 tags: ["functies", "berekeningen", "udf"]
 ---
 

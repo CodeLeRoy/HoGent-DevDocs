@@ -5,7 +5,7 @@ titel: "Container (Docker)"
 beginletter: "C"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["DevOps", "Fullstack Development"]
+gerelateerde_vakken: ["CLOUD", "PRG2"]
 tags: ["docker", "virtualisatie", "containers", "deployment"]
 ---
 

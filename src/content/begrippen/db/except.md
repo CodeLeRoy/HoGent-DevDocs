@@ -5,7 +5,7 @@ titel: "EXCEPT"
 beginletter: "E"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Wiskunde voor IT", "Programmeren Gevorderd (C#)"]
+gerelateerde_vakken: ["DW1", "PRG1"]
 tags: ["verzamelingen", "select", "operatoren"]
 ---
 

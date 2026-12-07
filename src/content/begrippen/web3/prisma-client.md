@@ -5,7 +5,7 @@ titel: "Prisma Client"
 beginletter: "P"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Databanken", "C# (Entity Framework)", "SQL"]
+gerelateerde_vakken: ["DB", "PRG2"]
 tags: ["prisma", "orm", "database", "crud", "typescript"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Dependency (Afhankelijkheid)"
 beginletter: "D"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis 2", "Softwareontwerp 2"]
+gerelateerde_vakken: ["PRG1", "SO2"]
 tags: ["uml", "klassendiagram", "relaties"]
 ---
 

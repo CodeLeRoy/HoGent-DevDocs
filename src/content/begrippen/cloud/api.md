@@ -5,7 +5,7 @@ titel: "API (Application Programming Interface)"
 beginletter: "A"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "HTML/JS/TS"]
+gerelateerde_vakken: ["PRG1", "WEB2"]
 tags: ["architectuur", "rest", "http", "contracten"]
 ---
 

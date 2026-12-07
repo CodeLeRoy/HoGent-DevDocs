@@ -5,7 +5,7 @@ titel: "Metamodel"
 beginletter: "M"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Gevorderd 1"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["theorie", "oop"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Multicast Delegate"
 beginletter: "M"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "WPF"]
+gerelateerde_vakken: ["PRG2"]
 tags: ["csharp", "delegates", "events"]
 ---
 

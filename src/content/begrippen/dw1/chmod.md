@@ -5,7 +5,7 @@ titel: "chmod"
 beginletter: "C"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["DevOps", "Web Services"]
+gerelateerde_vakken: ["CLOUD", "PRG2"]
 tags: ["linux", "bash", "beveiliging", "permissies"]
 ---
 

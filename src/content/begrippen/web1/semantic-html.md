@@ -5,7 +5,7 @@ titel: "Semantic HTML"
 beginletter: "S"
 vak: "WEB1"
 semester: "SEM1"
-gerelateerde_vakken: ["Web 2", "Toegankelijkheid & SEO"]
+gerelateerde_vakken: ["WEB2"]
 tags: ["html", "semantics", "accessibility"]
 ---
 

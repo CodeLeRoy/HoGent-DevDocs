@@ -5,7 +5,7 @@ titel: "OpenAPI / Swagger"
 beginletter: "O"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["HTML/JS/TS"]
+gerelateerde_vakken: ["WEB2"]
 tags: ["documentatie", "rest", "tools"]
 ---
 

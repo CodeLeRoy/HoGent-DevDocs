@@ -5,7 +5,7 @@ titel: "Pure Fabrication (GRASP)"
 beginletter: "P"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "Architectuur", "SQL"]
+gerelateerde_vakken: ["PRG1", "DB"]
 tags: ["GRASP", "Patterns", "Architectuur"]
 ---
 

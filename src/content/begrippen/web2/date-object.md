@@ -5,7 +5,7 @@ titel: "Date"
 beginletter: "D"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["C# Programmeren", "SQL", "Web 3"]
+gerelateerde_vakken: ["PRG1", "DB", "WEB3"]
 tags: ["datatypes", "objecten", "tijd"]
 ---
 

@@ -5,7 +5,7 @@ titel: "DTO (Data Transfer Object) / Contract"
 beginletter: "D"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "UML/ERD"]
+gerelateerde_vakken: ["PRG1", "SO1"]
 tags: ["api", "architectuur", "contracten", "mapping"]
 ---
 

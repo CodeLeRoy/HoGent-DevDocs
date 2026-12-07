@@ -5,7 +5,7 @@ titel: "Reference Type"
 beginletter: "R"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "SYS"]
+gerelateerde_vakken: ["DW2"]
 tags: ["geheugen", "pointers", "datatypes"]
 ---
 

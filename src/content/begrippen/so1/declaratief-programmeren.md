@@ -5,7 +5,7 @@ titel: "Declaratief programmeren"
 beginletter: "D"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Databanken", "Web 1"]
+gerelateerde_vakken: ["DB", "WEB1"]
 tags: ["paradigma", "sql"]
 ---
 

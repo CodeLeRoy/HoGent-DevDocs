@@ -5,7 +5,7 @@ titel: "Validatie (Validation)"
 beginletter: "V"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Projectwerk 1", "Softwareontwerp 2"]
+gerelateerde_vakken: ["SO2"]
 tags: ["kwaliteitsfactoren", "testen", "analyse"]
 ---
 

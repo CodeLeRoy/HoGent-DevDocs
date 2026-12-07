@@ -5,7 +5,7 @@ titel: "Attribuut"
 beginletter: "A"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Databanken", "Programmeren Basis 1"]
+gerelateerde_vakken: ["DB", "PRGB"]
 tags: ["erd", "databanken", "uml"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Navigeerbaarheid (Navigability)"
 beginletter: "N"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis 2"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["uml", "klassendiagram", "koppeling"]
 ---
 

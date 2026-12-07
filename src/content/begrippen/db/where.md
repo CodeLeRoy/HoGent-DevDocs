@@ -5,7 +5,7 @@ titel: "WHERE"
 beginletter: "W"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis (C#)", "Frontend Web"]
+gerelateerde_vakken: ["PRGB", "WEB1"]
 tags: ["where", "filteren", "select"]
 ---
 

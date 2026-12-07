@@ -5,7 +5,7 @@ titel: "FQDN (Fully Qualified Domain Name)"
 beginletter: "F"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Webtechnologie", "Cloud"]
+gerelateerde_vakken: ["WEB1", "CLOUD"]
 tags: ["dns", "netwerken", "domeinen"]
 ---
 

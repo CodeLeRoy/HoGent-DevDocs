@@ -5,7 +5,7 @@ titel: "Low Coupling (GRASP)"
 beginletter: "L"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "Architectuur", "Git", "PRG1"]
+gerelateerde_vakken: ["PRG1", "DW1"]
 tags: ["GRASP", "Kwaliteit", "Clean Code"]
 ---
 

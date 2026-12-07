@@ -5,7 +5,7 @@ titel: "Foreign Key (FK)"
 beginletter: "F"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp", "Programmeren Gevorderd (C#)", "SO1", "Databanken"]
+gerelateerde_vakken: ["SO1", "PRG1"]
 tags: ["relaties", "integriteit", "constraints", "erd", "databanken"]
 ---
 

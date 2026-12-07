@@ -5,7 +5,7 @@ titel: "Arrange-Act-Assert (AAA)"
 beginletter: "A"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Unit Testing", "Software Engineering"]
+gerelateerde_vakken: ["SO2"]
 tags: ["testing", "xunit", "aaa", "best-practices"]
 ---
 

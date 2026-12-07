@@ -5,7 +5,7 @@ titel: "UNION (en UNION ALL)"
 beginletter: "U"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Wiskunde voor IT", "Programmeren Basis (C#)"]
+gerelateerde_vakken: ["DW1", "PRGB"]
 tags: ["verzamelingen", "select", "operatoren"]
 ---
 

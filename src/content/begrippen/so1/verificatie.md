@@ -5,7 +5,7 @@ titel: "Verificatie (Verification)"
 beginletter: "V"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis 2", "Projectwerk 1"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["kwaliteitsfactoren", "testen"]
 ---
 

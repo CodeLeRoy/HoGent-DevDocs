@@ -5,7 +5,7 @@ titel: "Adresbus"
 beginletter: "A"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Computerarchitectuur", "Programmeren Gevorderd"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["hardware", "moederbord", "cpu", "geheugen"]
 ---
 

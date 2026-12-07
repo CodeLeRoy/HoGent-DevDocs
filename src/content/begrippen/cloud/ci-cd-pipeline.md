@@ -5,7 +5,7 @@ titel: "CI/CD Pipeline"
 beginletter: "C"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["Git", "Testing"]
+gerelateerde_vakken: ["DW1", "PRG1"]
 tags: ["devops", "automatisering", "github-actions", "deployment"]
 ---
 

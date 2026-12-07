@@ -5,7 +5,7 @@ titel: "event.target vs. event.currentTarget"
 beginletter: "E"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["Web 3", "C# Programmeren"]
+gerelateerde_vakken: ["WEB3", "PRG1"]
 tags: ["events", "dom", "event-handling"]
 ---
 

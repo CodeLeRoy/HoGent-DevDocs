@@ -5,7 +5,7 @@ titel: "Feature-first Architectuur"
 beginletter: "F"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Software Architecture", "UML/Analyse"]
+gerelateerde_vakken: ["SO2", "SO1"]
 tags: ["architectuur", "react", "express", "projectstructuur"]
 ---
 

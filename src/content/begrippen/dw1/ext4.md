@@ -5,7 +5,7 @@ titel: "ext4"
 beginletter: "E"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Besturingssystemen", "DevOps"]
+gerelateerde_vakken: ["CLOUD"]
 tags: ["bestandssystemen", "linux", "opslag"]
 ---
 

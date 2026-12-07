@@ -5,7 +5,7 @@ titel: "Context (React)"
 beginletter: "C"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "Software Architecture"]
+gerelateerde_vakken: ["PRG1", "SO2"]
 tags: ["react", "state-management", "hooks", "dependency-injection"]
 ---
 

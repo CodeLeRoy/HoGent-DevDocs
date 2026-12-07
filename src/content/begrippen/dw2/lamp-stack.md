@@ -5,7 +5,7 @@ titel: "LAMP-stack"
 beginletter: "L"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Webtechnologie", "Databases"]
+gerelateerde_vakken: ["WEB1", "DB"]
 tags: ["linux", "apache", "mysql", "php", "webserver"]
 ---
 

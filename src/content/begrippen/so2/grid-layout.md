@@ -5,7 +5,7 @@ titel: "Grid (MAUI Layout)"
 beginletter: "G"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["HTML/JS/TS", "C#", "PRG1"]
+gerelateerde_vakken: ["WEB2", "PRG1"]
 tags: ["MAUI", "UI", "XAML"]
 ---
 

@@ -5,7 +5,7 @@ titel: "StreamReader"
 beginletter: "S"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "SYS", "DBS"]
+gerelateerde_vakken: ["DW2", "DB"]
 tags: ["file-io", "streams", "system-io"]
 ---
 

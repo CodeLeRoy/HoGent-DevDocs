@@ -5,7 +5,7 @@ titel: "Destructuring"
 beginletter: "D"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Web 2", "Python", "C#"]
+gerelateerde_vakken: ["WEB2", "PRGB", "PRG1"]
 tags: ["javascript", "es6", "clean-code"]
 ---
 

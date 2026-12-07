@@ -5,7 +5,7 @@ titel: "Abstracte klasse"
 beginletter: "A"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis 2", "Programmeren Gevorderd 1", "SO2", "C#", "UML/ERD"]
+gerelateerde_vakken: ["PRG1", "SO2"]
 tags: ["oop", "uml", "overerving", "polymorfisme"]
 ---
 

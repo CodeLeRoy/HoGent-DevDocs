@@ -5,7 +5,7 @@ titel: "ConfigurationBuilder"
 beginletter: "C"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "Cloud & DevOps"]
+gerelateerde_vakken: ["PRG2", "CLOUD"]
 tags: ["configuratie", "json", "appsettings"]
 ---
 

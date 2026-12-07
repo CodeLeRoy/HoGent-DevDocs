@@ -5,7 +5,7 @@ titel: "Viewport Meta Tag"
 beginletter: "V"
 vak: "WEB1"
 semester: "SEM1"
-gerelateerde_vakken: ["Web 2", "Mobile Development"]
+gerelateerde_vakken: ["WEB2", "SO2"]
 tags: ["html", "responsive-design", "mobile"]
 ---
 

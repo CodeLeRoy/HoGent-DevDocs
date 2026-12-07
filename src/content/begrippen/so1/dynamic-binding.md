@@ -5,7 +5,7 @@ titel: "Dynamic Binding (Laattijdige binding)"
 beginletter: "D"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis 2", "Programmeren Gevorderd 1"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["oop", "polymorfisme", "metamodel"]
 ---
 

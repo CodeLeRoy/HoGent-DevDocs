@@ -5,7 +5,7 @@ titel: "EF Core Migrations"
 beginletter: "E"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["SQL", "Git"]
+gerelateerde_vakken: ["DB", "DW1"]
 tags: ["ef-core", "code-first", "cli"]
 ---
 

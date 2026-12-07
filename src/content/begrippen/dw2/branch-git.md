@@ -5,7 +5,7 @@ titel: "Branch (Git)"
 beginletter: "B"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Project", "Versiebeheer Git"]
+gerelateerde_vakken: ["SO1", "DW1"]
 tags: ["git", "workflow", "collaboration"]
 ---
 

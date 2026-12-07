@@ -5,7 +5,7 @@ titel: "Information Expert (GRASP)"
 beginletter: "I"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "UML/ERD"]
+gerelateerde_vakken: ["PRG1", "SO1"]
 tags: ["GRASP", "Verantwoordelijkheid", "OO"]
 ---
 

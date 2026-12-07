@@ -5,7 +5,7 @@ titel: "HttpClient & IHttpClientFactory"
 beginletter: "H"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "HTML/JS/TS"]
+gerelateerde_vakken: ["PRG1", "WEB2"]
 tags: ["networking", "rest", "open-data", "dependency-injection"]
 ---
 

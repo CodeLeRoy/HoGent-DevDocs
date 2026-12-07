@@ -5,7 +5,7 @@ titel: "Datatypes"
 beginletter: "D"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis (C#)", "Frontend Web"]
+gerelateerde_vakken: ["PRGB", "WEB1"]
 tags: ["ddl", "basisconcepten", "tabellen"]
 ---
 

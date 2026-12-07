@@ -5,7 +5,7 @@ titel: "EXISTS"
 beginletter: "E"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis (C#)"]
+gerelateerde_vakken: ["PRGB"]
 tags: ["subqueries", "filteren", "performantie"]
 ---
 

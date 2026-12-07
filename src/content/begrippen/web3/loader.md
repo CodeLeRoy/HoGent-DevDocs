@@ -5,7 +5,7 @@ titel: "Loader (React Router)"
 beginletter: "L"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Web 2", "C# ASP.NET"]
+gerelateerde_vakken: ["WEB2", "PRG2"]
 tags: ["react-router", "routing", "data-fetching"]
 ---
 

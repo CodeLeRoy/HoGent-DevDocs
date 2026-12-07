@@ -5,7 +5,7 @@ titel: "DbContext"
 beginletter: "D"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["SQL", "C#", "UML/ERD"]
+gerelateerde_vakken: ["DB", "PRG1", "SO1"]
 tags: ["ef-core", "orm", "database"]
 ---
 

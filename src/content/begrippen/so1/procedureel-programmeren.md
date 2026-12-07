@@ -5,7 +5,7 @@ titel: "Procedureel programmeren"
 beginletter: "P"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis 1"]
+gerelateerde_vakken: ["PRGB"]
 tags: ["paradigma", "functies"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Poort (Transportlaag)"
 beginletter: "P"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Netwerken", "Backend Development"]
+gerelateerde_vakken: ["PRG2"]
 tags: ["netwerken", "tcp", "udp", "poorten"]
 ---
 

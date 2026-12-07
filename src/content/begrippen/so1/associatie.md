@@ -5,7 +5,7 @@ titel: "Associatie"
 beginletter: "A"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis 2", "Databanken", "SO2", "UML/ERD", "C#"]
+gerelateerde_vakken: ["PRG1", "DB", "SO2"]
 tags: ["uml", "klassendiagram", "relaties", "oop"]
 ---
 

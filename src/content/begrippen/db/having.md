@@ -5,7 +5,7 @@ titel: "HAVING"
 beginletter: "H"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis (C#)"]
+gerelateerde_vakken: ["PRGB"]
 tags: ["filteren", "group-by", "aggregaten"]
 ---
 

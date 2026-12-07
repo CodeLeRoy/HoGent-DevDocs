@@ -5,7 +5,7 @@ titel: "ALTER TABLE"
 beginletter: "A"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp", "Git"]
+gerelateerde_vakken: ["SO1", "DW1"]
 tags: ["ddl", "tabellen", "beheer"]
 ---
 

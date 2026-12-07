@@ -5,7 +5,7 @@ titel: "Crow's Foot-notatie"
 beginletter: "C"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Databanken"]
+gerelateerde_vakken: ["DB"]
 tags: ["erd", "notaties", "databanken"]
 ---
 

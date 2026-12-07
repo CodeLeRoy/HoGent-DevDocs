@@ -5,7 +5,7 @@ titel: "MBR (Master Boot Record)"
 beginletter: "M"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Besturingssystemen", "Hardware"]
+gerelateerde_vakken: []
 tags: ["opslag", "partitietabel", "bios"]
 ---
 

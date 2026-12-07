@@ -5,7 +5,7 @@ titel: "Interface"
 beginletter: "I"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "UML", "WBD", "SO1", "Programmeren Basis 2", "Programmeren Gevorderd 1", "SO2", "C#", "TypeScript", "UML/ERD"]
+gerelateerde_vakken: ["SO1", "WEB1", "PRG1", "SO2", "WEB3"]
 tags: ["oop", "polymorfisme", "architectuur", "uml", "contract"]
 ---
 

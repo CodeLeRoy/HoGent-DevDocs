@@ -5,7 +5,7 @@ titel: "Where (LINQ)"
 beginletter: "W"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "SQL Server", "LINQ"]
+gerelateerde_vakken: ["PRG2", "DB"]
 tags: ["linq", "filtering", "csharp"]
 ---
 

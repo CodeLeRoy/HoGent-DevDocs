@@ -5,7 +5,7 @@ titel: "PostgreSQL"
 beginletter: "P"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["SQL"]
+gerelateerde_vakken: ["DB"]
 tags: ["relationeel", "database", "sql"]
 ---
 

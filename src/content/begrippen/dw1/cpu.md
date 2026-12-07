@@ -5,7 +5,7 @@ titel: "CPU (Central Processing Unit)"
 beginletter: "C"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Computerarchitectuur", "Programmeren Basis"]
+gerelateerde_vakken: ["PRGB"]
 tags: ["hardware", "processor", "verwerking"]
 ---
 

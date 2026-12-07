@@ -5,7 +5,7 @@ titel: "Claim"
 beginletter: "C"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["C#"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["security", "identity", "jwt", "autorisatie"]
 ---
 

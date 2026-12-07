@@ -5,7 +5,7 @@ titel: "Generics (TypeScript)"
 beginletter: "G"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "Programmeren Gevorderd"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["typescript", "type-safety", "herbruikbaarheid"]
 ---
 

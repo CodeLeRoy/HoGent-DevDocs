@@ -5,7 +5,7 @@ titel: "VLAN (Virtual Local Area Network)"
 beginletter: "V"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Netwerken", "Security"]
+gerelateerde_vakken: ["CLOUD"]
 tags: ["netwerken", "segmentatie", "switches"]
 ---
 

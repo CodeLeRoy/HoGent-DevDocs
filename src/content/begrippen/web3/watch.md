@@ -5,7 +5,7 @@ titel: "Watch (React Hook Form)"
 beginletter: "W"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Web 2", "C# (MVVM)"]
+gerelateerde_vakken: ["WEB2", "SO2"]
 tags: ["react-hook-form", "formulieren", "reactiviteit"]
 ---
 

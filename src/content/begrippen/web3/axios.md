@@ -5,7 +5,7 @@ titel: "Axios"
 beginletter: "A"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Web 2", "C#"]
+gerelateerde_vakken: ["WEB2", "PRG1"]
 tags: ["react", "data-fetching", "http", "api"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Reguliere Expressie (RegEx)"
 beginletter: "R"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Programmeren C#", "Webtechnologie"]
+gerelateerde_vakken: ["PRGB", "WEB1"]
 tags: ["regex", "pcre", "validatie", "tekstverwerking"]
 ---
 

@@ -5,7 +5,7 @@ titel: "DNS (Domain Name System)"
 beginletter: "D"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Webtechnologie", "Cloud"]
+gerelateerde_vakken: ["WEB1", "CLOUD"]
 tags: ["netwerken", "domeinen", "fqdn", "resolutie"]
 ---
 

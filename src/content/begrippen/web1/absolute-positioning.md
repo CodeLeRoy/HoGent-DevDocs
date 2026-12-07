@@ -5,7 +5,7 @@ titel: "Absolute Positioning"
 beginletter: "A"
 vak: "WEB1"
 semester: "SEM1"
-gerelateerde_vakken: ["Web 2", "User Experience"]
+gerelateerde_vakken: ["WEB2"]
 tags: ["css", "layout", "positioning"]
 ---
 

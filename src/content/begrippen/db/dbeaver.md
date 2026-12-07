@@ -5,7 +5,7 @@ titel: "DBeaver"
 beginletter: "D"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp", "Digitale Werkomgeving"]
+gerelateerde_vakken: ["SO1", "DW1"]
 tags: ["tools", "gui", "beheer"]
 ---
 

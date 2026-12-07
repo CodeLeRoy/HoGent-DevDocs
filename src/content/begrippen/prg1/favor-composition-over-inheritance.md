@@ -5,7 +5,7 @@ titel: "Favor Composition Over Inheritance"
 beginletter: "F"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Object-Oriented Programming", "UML"]
+gerelateerde_vakken: ["SO1"]
 tags: ["ontwerpprincipes", "compositie", "overerving"]
 ---
 

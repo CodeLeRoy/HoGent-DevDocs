@@ -5,7 +5,7 @@ titel: "SWAP"
 beginletter: "S"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Besturingssystemen", "Cloud"]
+gerelateerde_vakken: ["DW1", "CLOUD"]
 tags: ["linux", "geheugen", "performance", "azure"]
 ---
 

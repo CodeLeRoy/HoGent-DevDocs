@@ -5,7 +5,7 @@ titel: "Cachegeheugen"
 beginletter: "C"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Computerarchitectuur", "Programmeren Gevorderd", "Web Development"]
+gerelateerde_vakken: ["PRG1", "WEB1"]
 tags: ["hardware", "cpu", "geheugen", "performantie"]
 ---
 

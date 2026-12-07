@@ -5,7 +5,7 @@ titel: "a2enmod / a2ensite"
 beginletter: "A"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Webtechnologie", "Fullstack Development"]
+gerelateerde_vakken: ["WEB1", "PRG2"]
 tags: ["linux", "apache", "webserver", "azure"]
 ---
 

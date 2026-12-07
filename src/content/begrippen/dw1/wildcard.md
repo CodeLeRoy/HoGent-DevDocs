@@ -5,7 +5,7 @@ titel: "Wildcard"
 beginletter: "W"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis", "Databasebeheer", "DevOps"]
+gerelateerde_vakken: ["PRGB", "DB", "CLOUD"]
 tags: ["cli", "cmd", "bash", "bestandsbeheer"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Shell Navigation (.NET MAUI)"
 beginletter: "S"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "HTML/JS/TS"]
+gerelateerde_vakken: ["PRG1", "WEB2"]
 tags: ["MAUI", "Navigatie", "Routing"]
 ---
 

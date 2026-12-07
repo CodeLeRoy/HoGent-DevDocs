@@ -5,7 +5,7 @@ titel: "Scaffolding (EF Core Reverse Engineering)"
 beginletter: "S"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["SQL", "C#"]
+gerelateerde_vakken: ["DB", "PRG1"]
 tags: ["ef-core", "database-first", "cli"]
 ---
 

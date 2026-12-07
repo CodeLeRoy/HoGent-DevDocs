@@ -5,7 +5,7 @@ titel: "Headings (Koppen)"
 beginletter: "H"
 vak: "WEB1"
 semester: "SEM1"
-gerelateerde_vakken: ["Web 2", "SEO & Content"]
+gerelateerde_vakken: ["WEB2"]
 tags: ["html", "typography", "semantics"]
 ---
 

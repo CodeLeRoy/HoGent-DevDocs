@@ -5,7 +5,7 @@ titel: "Data Transfer Object (DTO)"
 beginletter: "D"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Web Services (REST)", "Software Architectuur"]
+gerelateerde_vakken: ["PRG2", "SO2"]
 tags: ["dto", "architectuur", "data-transfer"]
 ---
 

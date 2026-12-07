@@ -5,7 +5,7 @@ titel: "Data Access Object (DAO)"
 beginletter: "D"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["SQL Server", "Software Architectuur"]
+gerelateerde_vakken: ["DB", "SO2"]
 tags: ["architectuur", "dao", "data-access", "crud"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Discriminated Union"
 beginletter: "D"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "Algoritmen & Datastructuren"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["typescript", "type-safety", "patronen"]
 ---
 

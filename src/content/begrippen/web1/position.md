@@ -5,7 +5,7 @@ titel: "Position"
 beginletter: "P"
 vak: "WEB1"
 semester: "SEM1"
-gerelateerde_vakken: ["Web 2"]
+gerelateerde_vakken: ["WEB2"]
 tags: ["css", "positioning", "layout"]
 ---
 

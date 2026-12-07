@@ -5,7 +5,7 @@ titel: "Yarn"
 beginletter: "Y"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Computer Systems", "Web 2", "Git"]
+gerelateerde_vakken: ["DW1", "WEB2"]
 tags: ["tooling", "package-manager", "node", "dependencies"]
 ---
 

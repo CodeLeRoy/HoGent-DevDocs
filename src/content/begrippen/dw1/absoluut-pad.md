@@ -5,7 +5,7 @@ titel: "Absoluut pad"
 beginletter: "A"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis", "Web Development", "Databasebeheer"]
+gerelateerde_vakken: ["PRGB", "WEB1", "DB"]
 tags: ["bestandsbeheer", "windows", "linux", "paden"]
 ---
 

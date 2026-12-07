@@ -5,7 +5,7 @@ titel: "HTTP (Hypertext Transfer Protocol)"
 beginletter: "H"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["Netwerken", "Web 3", "Backend Development"]
+gerelateerde_vakken: ["DW2", "WEB3", "PRG2"]
 tags: ["netwerk", "protocollen", "client-server"]
 ---
 

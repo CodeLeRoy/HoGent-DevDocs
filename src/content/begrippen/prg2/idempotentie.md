@@ -5,7 +5,7 @@ titel: "Idempotentie"
 beginletter: "I"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["SQL"]
+gerelateerde_vakken: ["DB"]
 tags: ["rest", "http", "api-ontwerp"]
 ---
 

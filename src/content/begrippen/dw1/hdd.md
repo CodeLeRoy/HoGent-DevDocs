@@ -5,7 +5,7 @@ titel: "HDD (Hard Disk Drive)"
 beginletter: "H"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Hardware", "Computerarchitectuur"]
+gerelateerde_vakken: []
 tags: ["hardware", "opslag", "storage"]
 ---
 

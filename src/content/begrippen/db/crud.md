@@ -5,7 +5,7 @@ titel: "CRUD"
 beginletter: "C"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp", "Programmeren Basis (C#)", "Web Development"]
+gerelateerde_vakken: ["SO1", "PRGB", "WEB1"]
 tags: ["basisconcepten", "architectuur", "dml"]
 ---
 

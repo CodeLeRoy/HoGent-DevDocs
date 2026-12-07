@@ -5,7 +5,7 @@ titel: "Pull Request (PR)"
 beginletter: "P"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Project", "Versiebeheer Git", "CLOUD"]
+gerelateerde_vakken: ["SO1", "DW1", "CLOUD"]
 tags: ["github", "git", "code-review", "collaboration"]
 ---
 

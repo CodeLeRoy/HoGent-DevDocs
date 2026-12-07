@@ -5,7 +5,7 @@ titel: "Entiteit (Entity)"
 beginletter: "E"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Databanken"]
+gerelateerde_vakken: ["DB"]
 tags: ["erd", "databanken"]
 ---
 

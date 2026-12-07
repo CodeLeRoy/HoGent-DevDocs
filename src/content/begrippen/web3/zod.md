@@ -5,7 +5,7 @@ titel: "Zod"
 beginletter: "Z"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "Databanken", "Software Architecture"]
+gerelateerde_vakken: ["PRG1", "DB", "SO2"]
 tags: ["validatie", "typescript", "schemas", "fullstack"]
 ---
 

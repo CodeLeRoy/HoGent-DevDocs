@@ -5,7 +5,7 @@ titel: "Scalar & OpenAPI"
 beginletter: "S"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["HTML/JS/TS", "C#"]
+gerelateerde_vakken: ["WEB2", "PRG1"]
 tags: ["api", "documentatie", "openapi", "scalar"]
 ---
 

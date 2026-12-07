@@ -5,7 +5,7 @@ titel: "Multipliciteit (Kardinaliteit)"
 beginletter: "M"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Databanken", "Softwareontwerp 2"]
+gerelateerde_vakken: ["DB", "SO2"]
 tags: ["erd", "uml", "relaties"]
 ---
 

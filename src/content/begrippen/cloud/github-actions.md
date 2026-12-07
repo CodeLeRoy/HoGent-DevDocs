@@ -5,7 +5,7 @@ titel: "GitHub Actions"
 beginletter: "G"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["Git", "DevOps"]
+gerelateerde_vakken: ["DW1"]
 tags: ["ci-cd", "automatisering", "workflows", "yaml"]
 ---
 

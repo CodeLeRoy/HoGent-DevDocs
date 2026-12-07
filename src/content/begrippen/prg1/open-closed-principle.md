@@ -5,7 +5,7 @@ titel: "Open/Closed Principle (OCP)"
 beginletter: "O"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Ontwerpprincipes (SOLID)", "C#"]
+gerelateerde_vakken: ["SO2", "PRG2"]
 tags: ["solid", "ocp", "ontwerpprincipes"]
 ---
 

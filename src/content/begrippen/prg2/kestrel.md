@@ -5,7 +5,7 @@ titel: "Kestrel"
 beginletter: "K"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["C#"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["hosting", "webserver", "asp.net-core"]
 ---
 

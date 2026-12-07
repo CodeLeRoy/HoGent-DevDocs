@@ -1,0 +1,81 @@
+name: Nieuwe Error melden
+description: Dien een veelvoorkomende foutmelding (compiler, runtime, SQL, Docker of web) in voor Errors Eerste Hulp.
+title: "[ERROR] "
+labels: ["documentation", "error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bedankt om mee te bouwen aan **HoGent DevDocs**! Vul de velden hieronder zo concreet mogelijk in zodat medestudenten deze fout direct kunnen oplossen.
+
+  - type: input
+    id: titel
+    attributes:
+      label: Titel van de error / foutmelding
+      description: Korte, herkenbare omschrijving in mensentaal (bijv. "Aanroep op een object dat null is").
+      placeholder: "Bijv. NullReferenceException bij niet-geïnitialiseerd object"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: vak
+    attributes:
+      label: Opleidingsonderdeel
+      description: Kies het vak waarin deze fout het vaakst voorkomt.
+      options:
+        - PRGB
+        - DW1
+        - DB
+        - SO1
+        - WEB1
+        - PRG1
+        - DW2
+        - SO2
+        - WEB2
+        - PRG2
+        - WEB3
+        - CLOUD
+    validations:
+      required: true
+
+  - type: dropdown
+    id: semester
+    attributes:
+      label: Semester
+      description: Kies het semester waarin dit opleidingsonderdeel gegeven wordt.
+      options:
+        - SEM1
+        - SEM2
+        - SEM3
+        - SEM4
+    validations:
+      required: true
+
+  - type: textarea
+    id: foutmelding
+    attributes:
+      label: Exacte foutmelding & stacktrace
+      description: Plak de letterlijke foutcode of melding uit de compiler, terminal, browserconsole of databank.
+      placeholder: |
+        System.NullReferenceException: Object reference not set to an instance of an object.
+    validations:
+      required: true
+
+  - type: textarea
+    id: oplossing
+    attributes:
+      label: Oorzaak & oplossing / codevoorbeeld
+      description: Leg kort uit waarom deze fout optreedt en geef een foutief vs. verbeterd codevoorbeeld.
+      placeholder: |
+        ### Waarom gebeurt dit?
+        ...
+
+        ### Hoe los je het op?
+        ```csharp
+        // ❌ FOUT
+        ...
+        // ✅ GOED
+        ...
+        ```
+    validations:
+      required: true

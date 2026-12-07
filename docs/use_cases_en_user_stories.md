@@ -1,8 +1,8 @@
 # Use Case Model & User Stories
 
-![HoGent](https://img.shields.io/badge/HoGent-Graduaat%20Programmeren-181717?style=flat-square) ![Docs](https://img.shields.io/badge/Docs--as--Code-VitePress-2ea44f?style=flat-square) ![Status](https://img.shields.io/badge/Status-Voltooid-0082C8?style=flat-square)
+![HoGent](https://img.shields.io/badge/HoGent-Graduaat%20Programmeren-000000?style=flat-square) ![Docs](https://img.shields.io/badge/Docs--as--Code-VitePress%20v1.6.4-004b87?style=flat-square) ![Status](https://img.shields.io/badge/Status-Actueel-e6007e?style=flat-square)
 
-*Overzicht van systeemactoren, use cases en geprioriteerde user stories (INVEST & Gherkin) — Kerndoel: Heldere functionele scope voor de HoGent-DevDocs kennisbank*
+*Overzicht van systeemactoren, use cases, user stories (INVEST & Gherkin) en de actuele traceability matrix van **HoGent DevDocs**.*
 
 ---
 
@@ -10,25 +10,25 @@
 
 | Actor | Rol & Verantwoordelijkheid | Primair Doel |
 | :--- | :--- | :--- |
-| **Student (AJ1 & AJ2)** | Primaire eindgebruiker binnen het Graduaat Programmeren (Semester 1 t.e.m. 4). | Snel vakjargon (A–Z), foutmeldingen ("Rode Tekst"), cross-course conventies en Starter-Kit handleidingen opzoeken. |
-| **Student-Contributor / Peer-Tutor** | Gevorderde student of peer-tutor die ontbrekende begrippen, veelvoorkomende errors of verduidelijkingen toevoegt via Git. | Laagdrempelig nieuwe Markdown-artikels of correcties indienen via een GitHub Pull Request volgens vaste frontmatter-schema's. |
-| **Lector / Vakverantwoordelijke** | Docent en domeinexpert voor één of meerdere opleidingsonderdelen (`PRGB`, `DW1`, `DB`, `SO1`, `WEB1`, `PG1`, `PG2`, `DW2`, `SO2`, `WEB2`, `WEB3`, `CLOUD`, `WPP`). | Vakoverschrijdende afspraken borgen, naamgevingsconventies (`.editorconfig`, ERD vs. UML) beheren en PR's met één klik inhoudelijk goedkeuren. |
-| **GitHub Actions CI Bot** | Geautomatiseerde CI/CD-pipeline op GitHub (`node --test` & VitePress SSG build). | Elke commit en Pull Request automatisch valideren op JSON-schema's (`begrip.schema.json`, `error.schema.json`) en dode links, en bij merge publiceren naar GitHub Pages. |
+| **Student (AJ1 & AJ2)** | Primaire eindgebruiker binnen het Graduaat Programmeren (`SEM1` t.e.m. `SEM4`). | Snel begrippen (A–Z), foutmeldingen (*Errors Eerste Hulp*), Cross-Course vergelijkingen en Semester Starter-Kits opzoeken. |
+| **Student-Contributor / Peer-Tutor** | Student of peer-tutor die nieuwe begrippen, veelvoorkomende errors of verbeteringen indient. | Laagdrempelig bijdragen via de GitHub Issue Forms (`nieuwe-error.yml`, `nieuw-begrip.yml`) of een Pull Request met de PR-checklist. |
+| **Lector / Code Owner (`@CodeLeRoy`)** | Vakverantwoordelijke en repository-eigenaar (automatisch toegewezen via `.github/CODEOWNERS`). | Inhoudelijke juistheid en vakoverschrijdende standaarden bewaken en gevalideerde PR's met één klik mergen. |
+| **GitHub Actions CI/CD** | Geautomatiseerde pipelines (`docs-ci.yml` en `deploy-pages.yml`). | Elke push en PR valideren via `npm test` (`tests/content.test.js`) en `npm run docs:build`, en bij merge naar `main` automatisch publiceren naar GitHub Pages. |
 
 ```mermaid
 flowchart LR
     Student(("Student\n(AJ1 & AJ2)"))
     Contributor(("Student-Contributor /\nPeer-Tutor"))
-    Lector(("Lector /\nVakverantwoordelijke"))
-    CIBot(("GitHub Actions\nCI Bot"))
+    Lector(("Lector /\nCode Owner"))
+    CIBot(("GitHub Actions\nCI/CD"))
 
-    subgraph "Systeemgrens: HoGent DevDocs (VitePress & GitHub Pages)"
-        UC1(["UC1: Begrippen & Foutmeldingen Direct Opzoeken (Ctrl + K / MiniSearch)"])
-        UC2(["UC2: Filteren op Opleidingsonderdeel & Beginletter (A-Z)"])
-        UC3(["UC3: Cross-Course Conventies & Diagramregels Vergelijken (Rosetta Stone / ERD vs. UML)"])
-        UC4(["UC4: Starter-Kit Documentatie & Installatiegidsen Raadplegen"])
-        UC5(["UC5: Nieuwe Content Bijdragen via GitHub Pull Request"])
-        UC6(["UC6: Geautomatiseerde Schema-validatie & Publicatie naar GitHub Pages"])
+    subgraph "Systeemgrens: HoGent DevDocs (VitePress v1.6.4 & GitHub Pages)"
+        UC1(["UC1: Begrippen & Errors Direct Opzoeken (Ctrl + K / MiniSearch)"])
+        UC2(["UC2: Interactief Filteren in A-Z Overzichten (CatalogTable & PageBadges)"])
+        UC3(["UC3: Cross-Course & Rosetta Stone Vergelijken"])
+        UC4(["UC4: Semester Starter-Kits Raadplegen (SEM1, SEM2, SEM3)"])
+        UC5(["UC5: Nieuwe Content Aanvragen of Indienen (Issue Forms & Pull Requests)"])
+        UC6(["UC6: Geautomatiseerde Validatie & Publicatie (docs-ci & deploy-pages)"])
     end
 
     Student --> UC1
@@ -51,250 +51,133 @@ flowchart LR
 
 ## 2. Use Cases
 
-### UC1: Begrippen & Foutmeldingen Direct Opzoeken (`Ctrl + K` / MiniSearch)
-
+### UC1: Begrippen & Errors Direct Opzoeken (`Ctrl + K` / MiniSearch)
 * **Primaire actor:** Student (AJ1 & AJ2)
-* **Precondities:** De student heeft de gepubliceerde HoGent DevDocs webapplicatie geopend in een moderne webbrowser; de lokale VitePress MiniSearch-index is geladen in het browsergeheugen.
-* **Postcondities:** De student heeft binnen enkele seconden de verklaring in mensentaal van een programmeerbegrip of de oorzaak en oplossing (fix) van een specifieke foutmelding gevonden.
+* **Precondities:** De student opent HoGent DevDocs op GitHub Pages (`/HoGent-DevDocs/`) of lokaal; de VitePress lokale MiniSearch-index is geladen.
+* **Postcondities:** De student bereikt binnen seconden de juiste begrippenkaart of foutoplossing.
 * **Hoofdscenario:**
-  1. De student drukt op de sneltoets `Ctrl + K` (of `Cmd + K` op macOS) of klikt op de zoekbalk in de bovenste navigatiebalk.
-  2. Het systeem opent onmiddellijk het modale zoekvenster met focus op het invoerveld.
-  3. De student typt een zoekterm, vakjargon (bv. `"Foreign Key"`, `"Polymorfisme"`) of een exacte foutmelding uit de terminal/IDE (bv. `"NullReferenceException"`, `"CS0103"`, `"EADDRINUSE"`).
-  4. De client-side MiniSearch-engine doorzoekt realtime de titels, synoniemen, vakcodes en inhoud van `src/content/begrippen/` en `src/content/errors/` zonder netwerkvertraging.
-  5. Het systeem toont een gegroepeerde lijst met de meest relevante treffers, inclusief sectie-aanduiding en gemarkeerde trefwoorden.
-  6. De student selecteert het gewenste resultaat met de pijltjestoetsen en drukt op `Enter`.
-  7. Het systeem navigeert direct naar het artikel met de mensentaal-uitleg, gekoppelde vakcodes en concrete codevoorbeelden of stappenplannen om de fout op te lossen.
-* **Alternatief scenario (0 zoekresultaten):**
-  * 4a. Indien geen enkel document matcht met de ingevoerde zoekterm, toont het zoekvenster een duidelijke melding (*"Geen resultaten gevonden voor [zoekterm]"*) met een suggestie om de spelling te controleren of het ontbrekende begrip aan te vragen via GitHub.
+  1. De student drukt op `Ctrl + K` (of klikt op de zoekbalk) en typt een term (bijv. `"Dependency Injection"`, `"Index"`) of foutmelding (bijv. `"NullReferenceException"`, `"CORS"`).
+  2. MiniSearch doorzoekt client-side alle begrippen, errors, cross-course gidsen en starter-kits.
+  3. De student opent het resultaat en ziet bovenaan de pagina automatisch de **`PageBadges`** (categorie, semester, kleurgecodeerde vakcode en klikbare gerelateerde vakcodes).
 
-### UC2: Filteren op Opleidingsonderdeel & Beginletter (A–Z)
-
+### UC2: Interactief Filteren in A–Z Overzichten (`CatalogTable` & `PageBadges`)
 * **Primaire actor:** Student (AJ1 & AJ2)
-* **Precondities:** De student bevindt zich op de overzichtspagina van de Jargon Buster (`src/content/begrippen/`) of Eerste Hulp bij Rode Tekst (`src/content/errors/`).
-* **Postcondities:** De zichtbare lijst van begrippen of foutmeldingen is gefilterd op het geselecteerde opleidingsonderdeel (vakcode) en/of de gekozen beginletter.
+* **Precondities:** De student navigeert naar `/content/begrippen/` (`411` begrippen) of `/content/errors/` (`98` errors), gevoed door de build-time data loaders (`begrippen.data.ts` en `errors.data.ts`).
+* **Postcondities:** De overzichtstabel toont enkel de items die voldoen aan de gekozen combinatie van semester, vakcode, beginletter en zoekterm.
 * **Hoofdscenario:**
-  1. De student opent de overzichtspagina **Begrippen (A–Z)** (`/content/begrippen/`).
-  2. Het systeem toont alle gepubliceerde begrippen alfabetisch, voorzien van een interactieve vakcode-filterbalk (`PRGB`, `DW1`, `DB`, `SO1`, `WEB1`, `PG1`, `PG2`, `DW2`, `SO2`, `WEB2`, `WEB3`, `CLOUD`, `WPP`) en een alfabetische snelkiezer (`A` t.e.m. `Z`).
-  3. De student selecteert een specifieke vakcode (bv. `DB` voor Databanken of `PRGB` voor Programmeren Basis).
-  4. Het systeem filtert de lijst client-side op basis van de `courses`-array in de YAML frontmatter van elk begrip.
-  5. De student klikt aanvullend op een beginletter in de A–Z balk (bv. `N` voor *Normalisatie*).
-  6. Het systeem scrollt of filtert direct naar de begrippen onder de letter `N` die gekoppeld zijn aan het gekozen vak en toont per item de korte samenvatting en vakbadges.
+  1. `CatalogTable.vue` toont live tellers voor het totaal aantal items, klikbare **Semester-pills** (`Alle`, `Semester 1` t.e.m. `Semester 4`), klikbare **Vak-badges** (`PRGB`, `DW1`, `DB`, `SO1`, `WEB1`, `PRG1`, `DW2`, `SO2`, `WEB2`, `PRG2`, `WEB3`, `CLOUD`), een realtime zoekveld en een **A–Z letterbalk**.
+  2. De student klikt op een semester-pill, vak-badge of beginletter (of komt binnen via een klikbare `PageBadges`-link met `?vak=DB` of `?semester=SEM1`).
+  3. De tabel filtert realtime zonder paginaherlading; bij `0` resultaten verschijnt een duidelijke melding met een resetknop.
+  4. Elke rij linkt via VitePress `withBase(item.url)` naar de juiste detailpagina op zowel `localhost` als `/HoGent-DevDocs/`.
 
-### UC3: Cross-Course Conventies & Diagramregels Vergelijken (Rosetta Stone / ERD vs. UML)
-
-* **Primaire actor:** Student (AJ1 & AJ2), Lector / Vakverantwoordelijke
-* **Precondities:** De gebruiker navigeert naar de sectie **Cross-Course** (`/content/cross-course/`).
-* **Postcondities:** De gebruiker heeft inzicht in het verband tussen verschillende programmeertalen, naamgevingsregels (`.editorconfig`) en modelleringstechnieken (ERD in `DB` versus UML Klassendiagrammen in `SO1`/`SO2` en C#-implementatie in `PRGB`/`PG1`/`PG2`).
+### UC3: Cross-Course & Rosetta Stone Vergelijken
+* **Primaire actor:** Student (AJ1 & AJ2), Lector
+* **Precondities:** De gebruiker opent `/content/cross-course/`.
 * **Hoofdscenario:**
-  1. De student selecteert in het hoofdmenu **Cross-Course** (`src/content/cross-course/`).
-  2. Het systeem presenteert drie kernoverzichten:
-     * **Rosetta Stone vergelijkingstabellen:** Side-by-side conceptvergelijking tussen C# (`PRGB`/`PG1`/`PG2`), JavaScript/TypeScript (`WEB1`/`WEB2`/`WEB3`) en SQL (`DB`).
-     * **Uniforme Naamgevingsconventies & `.editorconfig`:** Overzicht van `PascalCase`, `camelCase`, `_camelCase` en `snake_case` regels per taal en laag.
-     * **ERD vs. UML Cheatsheet:** Visuele Mermaid-vergelijking van hoe een domeinconcept (bv. 1-op-veel relatie, tussentabel, kardinaliteit en zichtbaarheid `+`/`-`) wordt gemodelleerd in `DB` (3NF ERD) tegenover `SO1`/`SO2` (UML `classDiagram`).
-  3. De student wisselt tussen de tabbladen of tabellen om te controleren hoe een concept uit het ene vak exact vertaald wordt naar een ander vak.
-  4. Indien gewenst downloadt of kopieert de student de standaard `.editorconfig`-configuratie voor gebruik in zijn eigen Visual Studio / VS Code project.
+  1. De linkerzijbalk toont de vier vakoverschrijdende gidsen: *Overzicht & Huisstijl*, *Rosetta Stone: C# vs. SQL vs. TS*, *ERD vs. UML & EF Core* en *Request-Response Architectuur*.
+  2. De gebruiker vergelijkt naamgevingsconventies, collecties, nullability, LINQ/SQL/TS-pijplijnen, `Task<T>` vs. `Promise<T>`, datamodellering en de volledige end-to-end HTTP-flow, met rechtstreekse links naar achterliggende begrippen en errors.
 
-### UC4: Starter-Kit Documentatie & Installatiegidsen Raadplegen
-
+### UC4: Semester Starter-Kits Raadplegen (`SEM1`, `SEM2`, `SEM3`)
 * **Primaire actor:** Student (AJ1 & AJ2)
-* **Precondities:** De student start aan een nieuw semester of het Werkplekproject (`WPP`) en moet de officiële HoGent Starter-Kit voor zijn traject configureren.
-* **Postcondities:** De student heeft de juiste Starter-Kit (`AJ1-S1`, `AJ1-S2` of `AJ2`) foutloos geïnstalleerd, kent de mappenstructuur en weet welke commando's en extensies vereist zijn.
+* **Precondities:** De student start aan een nieuw semester en opent `/content/starter-kits/`.
 * **Hoofdscenario:**
-  1. De student klikt in de hoofdnavigatie op **Starter-Kits** (`/content/starter-kits/`).
-  2. Het systeem toont een keuzematrix op basis van het studietraject:
-     * **Starter-Kit AJ1-S1:** Focus op `PRGB`, `DW1`, `DB`, `SO1` en `WEB1` (basis CLI, Git, HTML/CSS/JS, C# console & relationele databanken).
-     * **Starter-Kit AJ1-S2:** Focus op `PG1`, `DW2`, `SO2` en `WEB2` (OOP, testen, frontend frameworks en geavanceerde Git-workflows).
-     * **Starter-Kit AJ2:** Focus op `PG2`, `WEB3`, `CLOUD` en `WPP` (full-stack architectuur, Docker, CI/CD en cloud deployment).
-  3. De student kiest de gids voor zijn huidige traject.
-  4. Het systeem toont de stapsgewijze installatie-instructies, vereiste SDK-versies, standaard scripts en veelvoorkomende setup-problemen (met directe links naar relevante pagina's in `src/content/errors/`).
-  5. De student voert de stappen lokaal uit en verifieert zijn werkomgeving aan de hand van de ingebouwde checklist.
+  1. De student bekijkt eerst de algemene Git & GitHub basis-checklist op `/content/starter-kits/`.
+  2. Vervolgens kiest de student de gids voor zijn semester (`sem1-starter-kit`, `sem2-starter-kit` of `sem3-starter-kit`) met tooling-checklist, aanbevolen mappenstructuur, kopieerbare `.gitignore`, `docker-compose.yml` (SEM3) en veelvoorkomende opstartfouten gelinkt naar `/content/errors/`.
 
-### UC5: Nieuwe Content Bijdragen via GitHub Pull Request
-
-* **Primaire actor:** Student-Contributor / Peer-Tutor (met Lector als reviewer)
-* **Precondities:** De contributor heeft een GitHub-account en heeft de documentatie in `docs/werkwijzers/` geraadpleegd.
-* **Postcondities:** Een nieuw of verbeterd Markdown-bestand met geldige YAML frontmatter is ingediend als Pull Request en na goedkeuring door een lector gemerged in de `main`-branch.
+### UC5: Nieuwe Content Aanvragen of Indienen (Issue Forms & Pull Requests)
+* **Primaire actor:** Student-Contributor / Peer-Tutor (met `@CodeLeRoy` als Code Owner)
 * **Hoofdscenario:**
-  1. De contributor klikt onderaan een bestaande pagina op *"Bewerk deze pagina op GitHub"* of maakt in een feature-branch (`feature/add-begrip-dependency-injection`) een nieuw `.md`-bestand aan in `src/content/begrippen/` of `src/content/errors/`.
-  2. De contributor vult bovenaan het bestand de verplichte YAML frontmatter in conform `src/schemas/begrip.schema.json` of `src/schemas/error.schema.json` (zoals `title`, `slug`, `category`, `courses`, `semester` en `summary`).
-  3. De contributor schrijft de inhoud volgens het standaardtemplate (mensentaal-definitie, praktijkvoorbeeld en gerelateerde begrippen; of oorzaak, foutboodschap en stap-voor-stap oplossing bij een error).
-  4. De contributor draait lokaal `npm test` (`node --test tests/**/*.test.js`) om te verifiëren dat alle frontmatter en interne links valide zijn, en opent vervolgens een Pull Request op GitHub.
-  5. De Lector ontvangt een melding, bekijkt de diff en ziet dat de geautomatiseerde GitHub Actions checks groen staan.
-  6. De Lector keurt de Pull Request goed en merget deze met één klik naar `main`.
+  1. Een student zonder Git-ervaring meldt een ontbrekend begrip of foutmelding via de gestructureerde GitHub Issue Forms (`.github/ISSUE_TEMPLATE/nieuwe-error.yml` of `nieuw-begrip.yml`).
+  2. Een contributor maakt een feature-branch, voegt een Markdown-bestand toe in `src/content/begrippen/<vak>/` of `src/content/errors/<vak>/`, vult de verplichte YAML-frontmatter in (met officiële vakcodes in `gerelateerde_vakken`), verifieert lokaal met `npm test` en `npm run docs:build`, en opent een Pull Request op basis van `.github/PULL_REQUEST_TEMPLATE.md`.
+  3. GitHub wijst automatisch `@CodeLeRoy` toe als reviewer via `.github/CODEOWNERS`.
 
-### UC6: Geautomatiseerde Schema-validatie & Publicatie naar GitHub Pages
-
-* **Primaire actor:** GitHub Actions CI Bot
-* **Precondities:** Er wordt een Pull Request geopend/bijgewerkt of een commit gepusht naar de `main`-branch van de GitHub-repository.
-* **Postcondities:** Alle Markdown-documenten zijn gevalideerd tegen de JSON-schema's en gecontroleerd op dode links; bij een push naar `main` staat de nieuwe statische VitePress-build live op GitHub Pages.
+### UC6: Geautomatiseerde Validatie & Publicatie (`docs-ci.yml` & `deploy-pages.yml`)
+* **Primaire actor:** GitHub Actions CI/CD
 * **Hoofdscenario:**
-  1. GitHub detecteert een `pull_request` of `push` event en start de CI/CD-workflow.
-  2. De GitHub Actions runner checkt de repository uit en installeert de Node.js-afhankelijkheden.
-  3. De runner voert `npm test` (`node --test tests/**/*.test.js`) uit:
-     * Elk bestand in `src/content/begrippen/**/*.md` wordt gevalideerd tegen `src/schemas/begrip.schema.json`.
-     * Elk bestand in `src/content/errors/**/*.md` wordt gevalideerd tegen `src/schemas/error.schema.json`.
-     * Alle vakcodes worden getoetst aan de toegestane lijst (`PRGB`, `DW1`, `DB`, `SO1`, `WEB1`, `PG1`, `PG2`, `DW2`, `SO2`, `WEB2`, `WEB3`, `CLOUD`, `WPP`).
-     * Alle interne Markdown-links tussen artikels en werkwijzers worden gecontroleerd op bestaan.
-  4. De runner voert `npm run docs:build` (`vitepress build src`) uit om te garanderen dat de statische bundel en de MiniSearch-zoekindex foutloos compileren.
-  5. Indien de trigger een merge naar `main` betreft en alle checks slagen, uploadt de workflow het gegenereerde `src/.vitepress/dist`-artefact en publiceert dit automatisch naar **GitHub Pages**.
-* **Alternatief scenario (Validatiefout in frontmatter of dode link):**
-  * 3a. Indien een verplicht YAML-veld ontbreekt, een ongeldige vakcode is ingevoerd of een interne link naar een niet-bestaand bestand verwijst, faalt de testrunner met een expliciete foutmelding (inclusief bestandsnaam en regel/veld) en blokkeert GitHub het mergen van de Pull Request.
+  1. Bij elke push en Pull Request naar `main` draait `.github/workflows/docs-ci.yml` (`Docs & Schema CI`) op Node.js 22:
+     - `npm test` (`tests/content.test.js`): controleert frontmatter, vak-submappen, geldigheid van `gerelateerde_vakken` en dode interne links.
+     - `npm run docs:build`: verifieert de build-time data loaders, dynamische sidebar, Vue SFC-compilatie en statische sitegeneratie.
+  2. Bij een merge naar `main` bouwt `.github/workflows/deploy-pages.yml` de site en publiceert `src/.vitepress/dist` automatisch naar GitHub Pages.
 
 ---
 
 ## 3. User Stories (INVEST & Gherkin)
 
-### US-01: Razendsnel Jargon Opzoeken in Mensentaal (Student AJ1 & AJ2)
-
-* **Als** eerstejaarsstudent in het Graduaat Programmeren (`AJ1`),
-* **wil ik** via `Ctrl + K` onmiddellijk een technisch begrip kunnen opzoeken en een uitleg in begrijpelijke mensentaal krijgen,
-* **zodat** ik tijdens hoorcolleges en labo's van `PRGB`, `DW1`, `DB`, `SO1` en `WEB1` niet vastloop op onbekend vakjargon.
+### US-01: Razendsnel Jargon & Errors Opzoeken (`Ctrl + K` en A–Z Tabel)
+* **Als** student in het Graduaat Programmeren (`AJ1` of `AJ2`),
+* **wil ik** zowel via `Ctrl + K` als via een interactieve A–Z tabel kunnen zoeken en filteren op semester, vakcode en beginletter,
+* **zodat** ik tijdens labo's en examenvoorbereiding binnen seconden de juiste uitleg of foutoplossing vind.
 
 ```gherkin
-Scenario: Succesvol opzoeken van een bestaand begrip via sneltoets (Happy Path)
-  Given de student bevindt zich op een willekeurige pagina van HoGent DevDocs
-  And de lokale MiniSearch-zoekindex is geladen in de browser
-  When de student op "Ctrl + K" drukt en de zoekterm "Foreign Key" invoert
-  Then toont het zoekvenster direct het resultaat "Foreign Key (Vreemde Sleutel)" uit "src/content/begrippen/"
-  And ziet de student bij het openen van het resultaat een uitleg in mensentaal, de gekoppelde vakcodes ["DB", "SO1", "PG1"] en een concreet voorbeeld
+Scenario: Filteren in de Begrippenlijst via vak-badge en beginletter (Happy Path)
+  Given de student bevindt zich op "/content/begrippen/"
+  When de student klikt op de semester-pill "Semester 1", de vak-badge "DB" en de letter "I"
+  Then toont CatalogTable het begrip "Index" met een klikbare link naar "/HoGent-DevDocs/content/begrippen/db/database-index"
+  And worden de zichtbare tellers live bijgewerkt
 
-Scenario: Zoekopdracht levert geen resultaten op (Edge Case - 0 zoekresultaten)
-  Given het modale zoekvenster is geopend via "Ctrl + K"
-  When de student een onbestaande term "QuantumBlockchainCompiler99" invoert
-  Then toont het systeem duidelijk de melding "Geen resultaten gevonden"
-  And crasht de zoekinterface niet en blijft het zoekveld actief voor een nieuwe invoer
+Scenario: Combinatie van filters levert 0 resultaten op (Edge Case)
+  Given de student heeft een zoekterm ingevoerd waarvoor geen items matchen
+  Then toont CatalogTable een duidelijke lege melding en een knop "Alle filters resetten"
 ```
 
-### US-02: Eerste Hulp bij Rode Tekst / Foutmeldingen Oplossen (Student AJ1 & AJ2)
-
-* **Als** student die tijdens het programmeren een cryptische foutmelding in de terminal of compiler krijgt,
-* **wil ik** de exacte foutcode of fouttekst kunnen plakken in de sectie *Eerste Hulp bij Rode Tekst*,
-* **zodat** ik direct begrijp wat de oorzaak is en welke concrete stappen ik moet uitvoeren om de fout op te lossen.
+### US-02: Doorklikken via Automatische Metadata-Badges op Detailpagina's
+* **Als** student die een begrip of foutmelding leest,
+* **wil ik** bovenaan de pagina direct zien tot welk semester, vak en welke gerelateerde vakken het artikel behoort,
+* **zodat** ik met één klik naar het gefilterde overzicht van dat vak kan springen.
 
 ```gherkin
-Scenario: Opzoeken van een veelvoorkomende C# of Node.js foutmelding (Happy Path)
-  Given de student krijgt in zijn IDE een "NullReferenceException" tijdens een labo voor "PRGB" of "PG1"
-  When de student in DevDocs zoekt op "NullReferenceException" en het artikel in "src/content/errors/" opent
-  Then toont de pagina drie duidelijk gescheiden onderdelen: "Wat betekent deze fout?", "Typische oorzaak (met foutief codevoorbeeld)" en "Hoe los je dit op? (met verbeterd codevoorbeeld)"
-  And zijn de gerelateerde vakcodes ("PRGB", "PG1", "PG2") zichtbaar in de artikelheader
-
-Scenario: Filteren van foutmeldingen op programmeeromgeving of vakcode
-  Given de student bevindt zich op het overzicht "/content/errors/"
-  When de student filtert op het vak "DW1" (Digitale Werkomgeving 1)
-  Then worden enkel foutmeldingen getoond die relevant zijn voor Git, CLI en werkomgevingen (zoals "fatal: not a git repository" of "merge conflict")
+Scenario: Klikken op een gerelateerde vakcode op een begrippenpagina
+  Given de student leest "/content/begrippen/db/database-index"
+  Then toont PageBadges bovenaan de pagina de badges "Begrip", "Semester 1", "DB" en de gerelateerde vakcodes
+  When de student klikt op een vak-badge met "?vak=SO1"
+  Then opent "/content/begrippen/" met het vakfilter "SO1" automatisch geactiveerd
 ```
 
-### US-03: Filteren op Vakcode en Beginletter A–Z (Student AJ1 & AJ2)
-
-* **Als** student die zich voorbereidt op een toets of examen van een specifiek opleidingsonderdeel,
-* **wil ik** de begrippenlijst kunnen filteren op één vakcode (bv. `SO1` of `CLOUD`) en op beginletter (`A–Z`),
-* **zodat** ik gericht alle relevante termen voor dat ene vak kan herhalen zonder afgeleid te worden door leerstof uit andere semesters.
+### US-03: Cross-Course Conventies & End-to-End Architectuur Begrijpen
+* **Als** student die vakken uit AJ1 en AJ2 combineert in een project,
+* **wil ik** in één sectie de Rosetta Stone (C# vs. SQL vs. TS), ERD vs. UML & EF Core en de volledige Request-Response flow kunnen raadplegen,
+* **zodat** ik naamgeving, modellering en API-architectuur consequent toepas over alle vakken heen.
 
 ```gherkin
-Scenario: Gecombineerd filteren op opleidingsonderdeel en beginletter (Happy Path)
-  Given de student bevindt zich op de Jargon Buster overzichtspagina "/content/begrippen/"
-  When de student de vakfilter "DB" activeert en op de beginletter "N" klikt
-  Then toont het overzicht uitsluitend begrippen die starten met de letter "N" én waarvan de frontmatter-eigenschap "courses" de waarde "DB" bevat (zoals "Normalisatie (1NF, 2NF, 3NF)" en "NULL-waarde")
-
-Scenario: Combinatie van vakfilter en beginletter bevat geen items (Edge Case)
-  Given de student heeft op "/content/begrippen/" de vakfilter "WEB1" geselecteerd
-  When de student op de beginletter "Q" klikt waarvoor geen WEB1-begrippen bestaan
-  Then toont het systeem een vriendelijke lege status "Geen begrippen gevonden voor WEB1 onder de letter Q" met een knop "Filters wissen"
+Scenario: Raadplegen van de Rosetta Stone en doorklikken naar begrippen
+  Given de student opent "/content/cross-course/rosetta-stone-csharp-sql-ts"
+  When de student de tabel voor filteren, sorteren en projecteren bekijkt
+  Then ziet de student zij-aan-zij voorbeelden voor C# LINQ, SQL en TypeScript met werkende links naar "/content/begrippen/" en "/content/errors/"
 ```
 
-### US-04: Cross-Course Rosetta Stone & ERD vs. UML Vergelijken (Student AJ1 & AJ2)
-
-* **Als** student die gelijktijdig `DB`, `SO1`, `PRGB` en `WEB1` volgt,
-* **wil ik** in één overzicht (Rosetta Stone & ERD vs. UML cheatsheet) zien hoe hetzelfde concept in elk vak genoemd, getekend en geprogrammeerd wordt,
-* **zodat** ik geen notaties door elkaar haal (zoals `snake_case` tabellen in `DB` versus `PascalCase` klassen in `SO1`/`PRGB`).
+### US-04: Vliegende Start met Semester Starter-Kits
+* **Als** student aan de start van `SEM1`, `SEM2` of `SEM3`,
+* **wil ik** een kant-en-klare opstartgids met tooling, mappenstructuur, `.gitignore`, `docker-compose.yml` en opstartfouten,
+* **zodat** mijn ontwikkelomgeving vanaf week 1 foutloos staat.
 
 ```gherkin
-Scenario: Vergelijken van ERD-notatie (DB) met UML Klassendiagram (SO1/SO2) en C# (PRGB/PG1)
-  Given de student opent het artikel "ERD vs. UML Cheatsheet" in "/content/cross-course/"
-  When de student de sectie over associaties en naamgeving raadpleegt
-  Then ziet de student naast elkaar het Mermaid "erDiagram" (met PK/FK en kraaienpootnotatie voor "DB"), het Mermaid "classDiagram" (met "+/-" zichtbaarheid en navigatie-eigenschappen voor "SO1"/"SO2") en de bijhorende C#-klasse conform ".editorconfig"
+Scenario: Opzetten van een SEM3 Full-Stack project
+  Given de student opent "/content/starter-kits/sem3-starter-kit"
+  Then vindt de student een kopieerbare "docker-compose.yml" met gepinde PostgreSQL-tag, ".env.example", ".gitignore" en directe links naar veelvoorkomende Docker/CORS/EF Core fouten
 ```
 
-### US-05: Starter-Kit Handleidingen Raadplegen per Traject (Student AJ1 & AJ2)
-
-* **Als** student aan de start van `AJ1-S1`, `AJ1-S2` of `AJ2`,
-* **wil ik** een stap-voor-stap handleiding voor mijn specifieke HoGent Starter-Kit kunnen volgen,
-* **zodat** mijn ontwikkelomgeving, linters en projectstructuur vanaf dag één overeenkomen met de eisen van de opleiding en het Werkplekproject (`WPP`).
-
-```gherkin
-Scenario: Raadplegen van de Starter-Kit gids voor het juiste semester (Happy Path)
-  Given de student navigeert naar "/content/starter-kits/"
-  When de student kiest voor "Starter-Kit AJ1-S2"
-  Then toont de pagina de exacte vereisten, installatiecommando's en configuratie voor de vakken "PG1", "DW2", "SO2" en "WEB2"
-  And bevat de pagina werkende snelkoppelingen naar veelvoorkomende installatiefouten in "/content/errors/"
-```
-
-### US-06: Nieuw Begrip of Foutmelding Indienen via Pull Request (Student-Contributor / Peer-Tutor)
-
-* **Als** Student-Contributor of Peer-Tutor,
-* **wil ik** via een standaard Markdown-sjabloon en duidelijke werkwijzer (`docs/werkwijzers/`) een nieuw begrip of error-artikel kunnen indienen als Pull Request,
-* **zodat** ik medestudenten kan helpen met actuele praktijkvoorbeelden zonder dat ik database-toegang of complexe backend-kennis nodig heb.
+### US-05: Gestructureerd Bijdragen & Geautomatiseerde Kwaliteitsbewaking
+* **Als** bijdrager of Code Owner (`@CodeLeRoy`),
+* **wil ik** dat nieuwe errors/begrippen via gestructureerde Issue Forms binnenkomen en elke Pull Request automatisch op frontmatter, geldige vakcodes en dode links wordt gecontroleerd,
+* **zodat** de kennisbank altijd foutloos blijft en met één klik gepubliceerd kan worden.
 
 ```gherkin
-Scenario: Indienen van een nieuw begrip met geldige YAML frontmatter (Happy Path)
-  Given de contributor maakt een nieuw bestand "src/content/begrippen/idempotentie.md" aan in een feature-branch
-  And voorziet het bestand van geldige YAML frontmatter met "title", "slug", "courses: ['DB', 'WEB2', 'CLOUD']", "semester: 2" en "summary"
-  When de contributor lokaal "npm test" uitvoert en een Pull Request opent
-  Then slagen alle schema- en linkvalidaties zonder fouten
-  And is het artikel klaar voor een 1-klik review door een lector
-```
-
-### US-07: Geautomatiseerde JSON-Schema & Dode-Link Validatie (GitHub Actions CI Bot)
-
-* **Als** GitHub Actions CI Bot,
-* **wil ik** bij elke Pull Request automatisch alle Markdown-bestanden valideren tegen `src/schemas/begrip.schema.json` en `src/schemas/error.schema.json` én controleren op dode links,
-* **zodat** foutieve frontmatter, onbestaande vakcodes of gebroken verwijzingen nooit op de live GitHub Pages omgeving terechtkomen.
-
-```gherkin
-Scenario: Pull Request bevat een artikel met ontbrekende frontmatter of ongeldige vakcode (Edge Case)
-  Given een contributor dient een Pull Request in met een wijziging in "src/content/errors/cors-blocked.md"
-  And in de YAML frontmatter ontbreekt het verplichte veld "summary" of staat een ongeldige vakcode "JAVA101"
-  When de GitHub Actions CI workflow "node --test tests/**/*.test.js" uitvoert
-  Then faalt de CI-check met een specifieke foutmelding die wijst naar "src/content/errors/cors-blocked.md" en het geschonden JSON-schema "src/schemas/error.schema.json"
-  And wordt de merge-knop op GitHub geblokkeerd totdat de frontmatter is gecorrigeerd
-
-Scenario: Pull Request bevat een dode interne Markdown-link (Edge Case)
-  Given een artikel in "src/content/begrippen/" bevat een link naar "/content/errors/onbestaande-fout.md"
-  When de link-validatietest in "tests/" wordt uitgevoerd
-  Then rapporteert de testrunner een gebroken link en keert terug met exit-code 1
-```
-
-### US-08: Laagdrempelige Inhoudelijke Review & 1-Klik Publicatie (Lector / Vakverantwoordelijke)
-
-* **Als** Lector of Vakverantwoordelijke,
-* **wil ik** op een ingediende Pull Request in één oogopslag zien dat alle technische validaties (`tests/*.test.js` en `vitepress build`) groen zijn,
-* **zodat** ik mij enkel hoef te focussen op de didactische juistheid en met één klik op *Merge* de kennisbank live kan bijwerken.
-
-```gherkin
-Scenario: Lector keurt een gevalideerde Pull Request goed en publiceert naar GitHub Pages (Happy Path)
-  Given een Pull Request voor het vak "SO2" heeft een groene status voor alle GitHub Actions checks
-  When de lector de inhoudelijke tekst goedkeurt en op "Merge pull request" klikt
-  Then bouwt de deploy-workflow automatisch de statische VitePress-site en vernieuwt de MiniSearch-index
-  And staat de nieuwe content binnen enkele minuten live op de publieke GitHub Pages URL
+Scenario: Pull Request met ongeldige vakcode in gerelateerde_vakken of dode link (Edge Case)
+  Given een PR voegt een artikel toe met "gerelateerde_vakken: ['ONBEKEND']" of een link naar "/content/begrippen/db/bestaat-niet"
+  When GitHub Actions "docs-ci.yml" de opdracht "npm test" uitvoert
+  Then faalt "tests/content.test.js" met het exacte bestand en regelnummer en blokkeert CI de merge
 ```
 
 ---
 
 ## 4. Traceability Matrix
 
-| ID / Vakcode | Artefact / Opleidingsonderdeel | Implementatie in Repository (`src/content/` & `docs/`) | Schema & Geautomatiseerde Validatie (`src/schemas/` & `tests/`) |
+| Vakcode / Onderdeel | Opleidingsonderdeel / Functionaliteit | Content & Implementatie | Validatie & CI |
 | :--- | :--- | :--- | :--- |
-| **PRGB** | Programmeren Basis (AJ1-S1 — C# fundamentals, variabelen, controleflow, methodes) | `src/content/begrippen/`, `src/content/errors/`, `src/content/cross-course/` (Rosetta Stone C# & `.editorconfig`), `src/content/starter-kits/` (AJ1-S1) | `src/schemas/begrip.schema.json`, `src/schemas/error.schema.json` (`courses` enum `PRGB`), `tests/*.test.js` |
-| **DW1** | Digitale Werkomgeving 1 (AJ1-S1 — CLI, Git, GitHub, IDE configuratie) | `src/content/begrippen/`, `src/content/errors/` (Git/CLI errors), `src/content/starter-kits/` (AJ1-S1), `docs/werkwijzers/` (Git/PR workflow) | `src/schemas/begrip.schema.json`, `src/schemas/error.schema.json` (`courses` enum `DW1`), `tests/*.test.js` |
-| **DB** | Databanken (AJ1-S1 — Relationeel model, SQL, 3NF, ERD) | `src/content/begrippen/`, `src/content/errors/` (SQL constraint & syntax errors), `src/content/cross-course/` (ERD vs. UML & Rosetta Stone SQL) | `src/schemas/begrip.schema.json`, `src/schemas/error.schema.json` (`courses` enum `DB`), `tests/*.test.js` |
-| **SO1** | Software Ontwerp 1 (AJ1-S1 — Analyse, Use Cases, INVEST/Gherkin, UML Klassendiagrammen) | `src/content/begrippen/`, `src/content/cross-course/` (ERD vs. UML cheatsheet & naamgevingsconventies), `docs/use_cases_en_user_stories.md` | `src/schemas/begrip.schema.json` (`courses` enum `SO1`), `tests/*.test.js` |
-| **WEB1** | Web 1 (AJ1-S1 — Semantische HTML5, Moderne CSS3, Basis JavaScript DOM) | `src/content/begrippen/`, `src/content/errors/` (Browser console & DOM errors), `src/content/cross-course/` (Rosetta Stone JS), `src/content/starter-kits/` (AJ1-S1) | `src/schemas/begrip.schema.json`, `src/schemas/error.schema.json` (`courses` enum `WEB1`), `tests/*.test.js` |
-| **PG1** | Programmeren Gevorderd 1 (AJ1-S2 — OOP in C#, overerving, interfaces, collecties, unit testing) | `src/content/begrippen/`, `src/content/errors/` (OOP & xUnit runtime/compile errors), `src/content/cross-course/` (ERD vs. UML naar C#), `src/content/starter-kits/` (AJ1-S2) | `src/schemas/begrip.schema.json`, `src/schemas/error.schema.json` (`courses` enum `PG1`), `tests/*.test.js` |
-| **DW2** | Digitale Werkomgeving 2 (AJ1-S2 — Geavanceerde Git branching, CI/CD, linting, automatisatie) | `src/content/begrippen/`, `src/content/errors/` (Merge conflicts, pipeline errors), `src/content/starter-kits/` (AJ1-S2), `docs/werkwijzers/` | `src/schemas/begrip.schema.json`, `src/schemas/error.schema.json` (`courses` enum `DW2`), `tests/*.test.js` |
-| **SO2** | Software Ontwerp 2 (AJ1-S2 — Meerlagenarchitectuur, C4-model, ontwerpprincipes) | `src/content/begrippen/`, `src/content/cross-course/` (Architectuur & ERD vs. UML), `docs/c4_architectuur_en_datamodel.md` | `src/schemas/begrip.schema.json` (`courses` enum `SO2`), `tests/*.test.js` |
-| **WEB2** | Web 2 (AJ1-S2 — Asynchroon JS/TS, Fetch API, REST consumptie, SPA state) | `src/content/begrippen/`, `src/content/errors/` (CORS, HTTP 4xx/5xx, Promise/async errors), `src/content/cross-course/` (Rosetta Stone TS/JS), `src/content/starter-kits/` (AJ1-S2) | `src/schemas/begrip.schema.json`, `src/schemas/error.schema.json` (`courses` enum `WEB2`), `tests/*.test.js` |
-| **PG2** | Programmeren Gevorderd 2 (AJ2 — ASP.NET Core Web API, EF Core, Async/Await, Dependency Injection) | `src/content/begrippen/`, `src/content/errors/` (EF Core, DI & API exceptions), `src/content/cross-course/`, `src/content/starter-kits/` (AJ2) | `src/schemas/begrip.schema.json`, `src/schemas/error.schema.json` (`courses` enum `PG2`), `tests/*.test.js` |
-| **WEB3** | Web 3 (AJ2 — Full-stack moderne webframeworks, React/TypeScript authenticatie) | `src/content/begrippen/`, `src/content/errors/` (Component state, hydration & build errors), `src/content/starter-kits/` (AJ2) | `src/schemas/begrip.schema.json`, `src/schemas/error.schema.json` (`courses` enum `WEB3`), `tests/*.test.js` |
-| **CLOUD** | Cloudontwikkeling (AJ2 — Docker containers, Azure Cloud, Key Vault, stateless deployment) | `src/content/begrippen/`, `src/content/errors/` (Docker build/network & cloud deployment errors), `src/content/starter-kits/` (AJ2) | `src/schemas/begrip.schema.json`, `src/schemas/error.schema.json` (`courses` enum `CLOUD`), `tests/*.test.js` |
-| **WPP** | Werkplekproject (AJ2 — Integratie van alle vakken volgens Vertical Slices & Docs-as-Code) | `src/content/cross-course/`, `src/content/starter-kits/` (AJ2), `docs/` & `docs/werkwijzers/` | `src/schemas/begrip.schema.json`, `src/schemas/error.schema.json` (`courses` enum `WPP`), `tests/*.test.js` |
-| **CORE-SSG** | VitePress Zoek- & Navigatieplatform (UC1–UC6) | `src/.vitepress/config.mts`, `src/content/**/*.md`, `package.json` | `npm test` (`node --test tests/**/*.test.js`) & `npm run docs:build` (`vitepress build src`) |
+| **SEM1 (`PRGB`, `DW1`, `DB`, `SO1`, `WEB1`)** | AJ1 Semester 1 kernvakken | `src/content/begrippen/{prgb,dw1,db,so1,web1}/`, `src/content/errors/{prgb,dw1,db,so1,web1}/`, `src/content/starter-kits/sem1-starter-kit.md` | `tests/content.test.js` + `docs-ci.yml` |
+| **SEM2 (`PRG1`, `DW2`, `SO2`, `WEB2`)** | AJ1 Semester 2 kernvakken | `src/content/begrippen/{prg1,dw2,so2,web2}/`, `src/content/errors/{prg1,dw2,so2,web2}/`, `src/content/starter-kits/sem2-starter-kit.md` | `tests/content.test.js` + `docs-ci.yml` |
+| **SEM3 (`PRG2`, `WEB3`, `CLOUD`)** | AJ2 Semester 3 kernvakken | `src/content/begrippen/{prg2,web3,cloud}/`, `src/content/errors/{prg2,web3,cloud}/`, `src/content/starter-kits/sem3-starter-kit.md` | `tests/content.test.js` + `docs-ci.yml` |
+| **SEM4** | AJ2 Semester 4 *(voorbereid)* | Dynamische sidebar placeholder in `src/.vitepress/config.mts` + `SEM4`-ondersteuning in loaders en `tests/content.test.js` | `tests/content.test.js` + `npm run docs:build` |
+| **Cross-Course** | Huisstijl, Rosetta Stone, ERD vs. UML & EF Core, Request-Response | `src/content/cross-course/{index,rosetta-stone-csharp-sql-ts,erd-vs-uml-en-orm,request-response-architectuur}.md` | Dead-link test in `tests/content.test.js` + `docs-ci.yml` |
+| **Platform & UX** | VitePress v1.6.4, Data Loaders, `CatalogTable`, `PageBadges`, HOGENT-huisstijl | `src/.vitepress/config.mts`, `src/.vitepress/theme/{index.ts,custom.css,catalogLoader.ts}`, `components/{CatalogTable,PageBadges}.vue`, `src/public/{logo-pos,logo-neg,favicon}.svg` | `npm run docs:build` + `deploy-pages.yml` |
+| **Governance** | Samenwerking, review & templates | `.github/CODEOWNERS`, `.github/ISSUE_TEMPLATE/{nieuwe-error,nieuw-begrip}.yml`, `.github/PULL_REQUEST_TEMPLATE.md`, `.github/workflows/{docs-ci,deploy-pages}.yml` | GitHub Actions (`docs-ci.yml` & `deploy-pages.yml`) |

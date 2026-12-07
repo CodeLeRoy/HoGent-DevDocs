@@ -5,7 +5,7 @@ titel: "ADO.NET"
 beginletter: "A"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["SQL Server", "C#"]
+gerelateerde_vakken: ["DB", "PRG2"]
 tags: ["ado-net", "database", "sqlclient", "data-access"]
 ---
 

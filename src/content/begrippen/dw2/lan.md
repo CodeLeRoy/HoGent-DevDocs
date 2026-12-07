@@ -5,7 +5,7 @@ titel: "LAN (Local Area Network)"
 beginletter: "L"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Netwerken"]
+gerelateerde_vakken: []
 tags: ["netwerken", "infrastructuur", "hardware"]
 ---
 

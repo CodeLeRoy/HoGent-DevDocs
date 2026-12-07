@@ -5,7 +5,7 @@ titel: "Partition Key (Partitiesleutel)"
 beginletter: "P"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["SQL", "UML/ERD"]
+gerelateerde_vakken: ["DB", "SO1"]
 tags: ["nosql", "cosmos-db", "schaalbaarheid", "sharding"]
 ---
 

@@ -1,0 +1,82 @@
+name: Nieuw Begrip aanvragen of aanleveren
+description: Stel een nieuw technisch begrip voor of lever direct een uitleg aan voor de Begrippenlijst (A-Z).
+title: "[BEGRIP] "
+labels: ["documentation", "begrip"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mis je een term in de **Begrippenlijst (A-Z)** van **HoGent DevDocs**? Vul dit formulier in om het begrip aan te vragen of meteen uit te schrijven.
+
+  - type: input
+    id: term
+    attributes:
+      label: Term / Begrip
+      description: De naam van het technische begrip (bijv. "Dependency Injection", "Foreign Key", "Immutability").
+      placeholder: "Bijv. Dependency Injection"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: vak
+    attributes:
+      label: Hoofdvak (Opleidingsonderdeel)
+      description: Kies het vak waarin dit begrip primair geïntroduceerd wordt.
+      options:
+        - PRGB
+        - DW1
+        - DB
+        - SO1
+        - WEB1
+        - PRG1
+        - DW2
+        - SO2
+        - WEB2
+        - PRG2
+        - WEB3
+        - CLOUD
+    validations:
+      required: true
+
+  - type: dropdown
+    id: semester
+    attributes:
+      label: Semester
+      description: Kies het semester waarin het hoofdvak valt.
+      options:
+        - SEM1
+        - SEM2
+        - SEM3
+        - SEM4
+    validations:
+      required: true
+
+  - type: textarea
+    id: uitleg
+    attributes:
+      label: Uitleg in mensentaal
+      description: Geef een heldere, beknopte definitie die ook voor eerstejaarsstudenten direct begrijpelijk is.
+      placeholder: "Wat betekent dit begrip en waarom is het belangrijk?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: codevoorbeeld
+    attributes:
+      label: Codevoorbeeld (optioneel)
+      description: Voeg een kort, realistisch codevoorbeeld toe in C#, SQL, TypeScript, HTML/CSS of Bash.
+      placeholder: |
+        ```csharp
+        // Voorbeeldcode
+        ```
+    validations:
+      required: false
+
+  - type: input
+    id: gerelateerde_vakken
+    attributes:
+      label: Gerelateerde vakken (optioneel)
+      description: Gebruik officiële vakcodes gescheiden door komma's (PRGB, DW1, DB, SO1, WEB1, PRG1, DW2, SO2, WEB2, PRG2, WEB3, CLOUD).
+      placeholder: "Bijv. PRG1, SO2, WEB3"
+    validations:
+      required: false

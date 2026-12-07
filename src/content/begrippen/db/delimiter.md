@@ -5,7 +5,7 @@ titel: "DELIMITER"
 beginletter: "D"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Shell Scripting"]
+gerelateerde_vakken: ["DW1"]
 tags: ["stored-procedures", "triggers", "mysql-shell"]
 ---
 

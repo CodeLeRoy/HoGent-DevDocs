@@ -5,7 +5,7 @@ titel: "Action Delegate"
 beginletter: "A"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "Web Development"]
+gerelateerde_vakken: ["PRG2", "WEB1"]
 tags: ["csharp", "delegates", "functional-programming", "callbacks"]
 ---
 

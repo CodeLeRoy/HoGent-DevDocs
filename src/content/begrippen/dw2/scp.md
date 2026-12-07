@@ -5,7 +5,7 @@ titel: "SCP (Secure Copy Protocol)"
 beginletter: "S"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Systeembeheer", "Security & Cloud"]
+gerelateerde_vakken: ["CLOUD"]
 tags: ["ssh", "linux", "bestandsoverdracht", "security"]
 ---
 

@@ -5,7 +5,7 @@ titel: "DHCP (Dynamic Host Configuration Protocol)"
 beginletter: "D"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Netwerken", "Systeembeheer"]
+gerelateerde_vakken: []
 tags: ["netwerken", "ip-configuratie", "automatisatie"]
 ---
 

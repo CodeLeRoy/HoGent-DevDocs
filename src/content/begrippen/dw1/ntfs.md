@@ -5,7 +5,7 @@ titel: "NTFS"
 beginletter: "N"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Besturingssystemen", "Beveiliging"]
+gerelateerde_vakken: ["CLOUD"]
 tags: ["bestandssystemen", "windows", "beveiliging"]
 ---
 

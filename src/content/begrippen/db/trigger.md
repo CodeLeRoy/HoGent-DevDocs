@@ -5,7 +5,7 @@ titel: "Trigger"
 beginletter: "T"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Gevorderd (C#)", "Softwareontwerp"]
+gerelateerde_vakken: ["PRG1", "SO1"]
 tags: ["triggers", "automatisering", "auditing"]
 ---
 

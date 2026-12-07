@@ -5,7 +5,7 @@ titel: "xUnit Framework"
 beginletter: "X"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Unit Testing", "C#", "DevOps"]
+gerelateerde_vakken: ["PRG2", "CLOUD"]
 tags: ["xunit", "testing", "dotnet", "quality"]
 ---
 

@@ -5,7 +5,7 @@ titel: "State (useState)"
 beginletter: "S"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Web 2", "C# (WPF/Blazor)"]
+gerelateerde_vakken: ["WEB2", "PRG1"]
 tags: ["react", "state-management", "hooks", "reactiviteit"]
 ---
 

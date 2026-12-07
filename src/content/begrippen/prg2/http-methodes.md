@@ -5,7 +5,7 @@ titel: "HTTP Methodes (Verbs)"
 beginletter: "H"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["HTML/JS/TS", "SQL"]
+gerelateerde_vakken: ["WEB2", "DB"]
 tags: ["rest", "http", "standaarden"]
 ---
 

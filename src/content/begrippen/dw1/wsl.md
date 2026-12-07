@@ -5,7 +5,7 @@ titel: "WSL (Windows Subsystem for Linux)"
 beginletter: "W"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["DevOps", "Web Services", "Project Werk"]
+gerelateerde_vakken: ["CLOUD", "PRG2", "SO1"]
 tags: ["windows", "linux", "virtualisatie", "bash"]
 ---
 

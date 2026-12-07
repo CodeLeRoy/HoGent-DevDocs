@@ -5,7 +5,7 @@ titel: "SqlBulkCopy"
 beginletter: "S"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["ADO.NET", "SQL Server"]
+gerelateerde_vakken: ["DB"]
 tags: ["ado-net", "database", "bulk-copy", "performance"]
 ---
 

@@ -5,7 +5,7 @@ titel: "XAML (Extensible Application Markup Language)"
 beginletter: "X"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["WPF", "Web & Markup Technologies", "SO2", "HTML/JS/TS", "XML"]
+gerelateerde_vakken: ["WEB1", "SO2", "WEB2", "PRG2"]
 tags: ["xaml", "wpf", "maui", "ui", "declaratief"]
 ---
 

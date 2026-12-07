@@ -5,7 +5,7 @@ titel: "Gelaagde Architectuur"
 beginletter: "G"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Software Architectuur", "C#", "SQL Server"]
+gerelateerde_vakken: ["SO2", "PRG2", "DB"]
 tags: ["architectuur", "n-tier", "lagen", "separation-of-concerns"]
 ---
 

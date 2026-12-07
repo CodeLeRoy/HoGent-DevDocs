@@ -5,7 +5,7 @@ titel: "Custom Attribuut (data-*)"
 beginletter: "C"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["Web 1", "Web 3", "UML/ERD"]
+gerelateerde_vakken: ["WEB1", "WEB3", "SO1"]
 tags: ["dom", "html5", "data", "attributen"]
 ---
 

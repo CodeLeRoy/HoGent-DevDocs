@@ -5,7 +5,7 @@ titel: "PowerShell"
 beginletter: "P"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["DevOps", "Programmeren Gevorderd"]
+gerelateerde_vakken: ["CLOUD", "PRG1"]
 tags: ["windows", "cli", "scripting", "dotnet"]
 ---
 

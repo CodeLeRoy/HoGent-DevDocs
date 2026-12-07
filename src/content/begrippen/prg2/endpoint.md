@@ -5,7 +5,7 @@ titel: "Endpoint"
 beginletter: "E"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["HTML/JS/TS"]
+gerelateerde_vakken: ["WEB2"]
 tags: ["rest", "routing", "http"]
 ---
 

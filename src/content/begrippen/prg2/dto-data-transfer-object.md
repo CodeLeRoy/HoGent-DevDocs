@@ -5,7 +5,7 @@ titel: "DTO (Data Transfer Object)"
 beginletter: "D"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "HTML/JS/TS", "PRG1"]
+gerelateerde_vakken: ["PRG1", "WEB2"]
 tags: ["architectuur", "rest", "beveiliging"]
 ---
 

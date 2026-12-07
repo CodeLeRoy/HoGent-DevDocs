@@ -5,7 +5,7 @@ titel: "SSD (Solid State Drive)"
 beginletter: "S"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Hardware", "Computerarchitectuur"]
+gerelateerde_vakken: []
 tags: ["hardware", "opslag", "performantie"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Index"
 beginletter: "I"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp", "Datastructuren"]
+gerelateerde_vakken: ["SO1", "PRG1"]
 tags: ["performantie", "zoekbomen", "optimalisatie"]
 ---
 

@@ -5,7 +5,7 @@ titel: "System Sequence Diagram (SSD)"
 beginletter: "S"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["UML/ERD", "Analysetechnieken"]
+gerelateerde_vakken: ["SO1"]
 tags: ["UML", "SSD", "Analyse"]
 ---
 

@@ -5,7 +5,7 @@ titel: "ORDER BY"
 beginletter: "O"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis (C#)", "Frontend Web"]
+gerelateerde_vakken: ["PRGB", "WEB1"]
 tags: ["select", "sorteren", "querying"]
 ---
 

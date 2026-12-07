@@ -5,7 +5,7 @@ titel: "Number.parseInt en parseFloat"
 beginletter: "N"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["C# Programmeren", "Databases", "Web 1"]
+gerelateerde_vakken: ["PRG1", "DB", "WEB1"]
 tags: ["datatypes", "conversie", "numbers"]
 ---
 

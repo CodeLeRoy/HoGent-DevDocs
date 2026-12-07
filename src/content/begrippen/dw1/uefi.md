@@ -5,7 +5,7 @@ titel: "UEFI"
 beginletter: "U"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Hardware", "Besturingssystemen"]
+gerelateerde_vakken: []
 tags: ["firmware", "uefi", "booten", "beveiliging"]
 ---
 

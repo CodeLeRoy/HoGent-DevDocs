@@ -5,7 +5,7 @@ titel: "useEffect"
 beginletter: "U"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Web 2", "Besturingssystemen"]
+gerelateerde_vakken: ["WEB2", "DW1"]
 tags: ["react", "hooks", "side-effects", "lifecycle"]
 ---
 

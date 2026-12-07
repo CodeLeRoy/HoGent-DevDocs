@@ -5,7 +5,7 @@ titel: "TCP (Transmission Control Protocol)"
 beginletter: "T"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Netwerken", "Webtechnologie"]
+gerelateerde_vakken: ["WEB1"]
 tags: ["netwerken", "transportlaag", "betrouwbaarheid", "protocollen"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Code Coverage"
 beginletter: "C"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Unit Testing", "DevOps & CI/CD"]
+gerelateerde_vakken: ["CLOUD"]
 tags: ["testing", "quality-assurance", "visual-studio"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Local Storage"
 beginletter: "L"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["Web 3", "Mobile Development", "Databases"]
+gerelateerde_vakken: ["WEB3", "SO2", "DB"]
 tags: ["storage", "persistentie", "web-storage-api"]
 ---
 

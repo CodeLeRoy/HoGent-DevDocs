@@ -5,7 +5,7 @@ titel: "Key Prop"
 beginletter: "K"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Algoritmen", "Web 2"]
+gerelateerde_vakken: ["PRGB", "WEB2"]
 tags: ["react", "rendering", "performance", "lijsten"]
 ---
 

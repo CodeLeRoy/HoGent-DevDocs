@@ -5,7 +5,7 @@ titel: "Dapper"
 beginletter: "D"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["SQL", "C#"]
+gerelateerde_vakken: ["DB", "PRG1"]
 tags: ["orm", "data-access", "performance"]
 ---
 

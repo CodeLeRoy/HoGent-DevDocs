@@ -5,7 +5,7 @@ titel: "Input Element"
 beginletter: "I"
 vak: "WEB1"
 semester: "SEM1"
-gerelateerde_vakken: ["Web 2", "Full-Stack Development"]
+gerelateerde_vakken: ["WEB2", "PRG2"]
 tags: ["html", "forms", "user-input"]
 ---
 

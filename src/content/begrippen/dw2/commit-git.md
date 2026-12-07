@@ -5,7 +5,7 @@ titel: "Commit (Git)"
 beginletter: "C"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Project", "Versiebeheer Git", "DB"]
+gerelateerde_vakken: ["SO1", "DW1", "DB"]
 tags: ["git", "vcs", "tracking"]
 ---
 

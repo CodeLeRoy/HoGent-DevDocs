@@ -5,7 +5,7 @@ titel: "ObservableProperty"
 beginletter: "O"
 vak: "SO2"
 semester: "SEM2"
-gerelateerde_vakken: ["C#"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["MAUI", "CommunityToolkit.Mvvm", "Source Generator"]
 ---
 

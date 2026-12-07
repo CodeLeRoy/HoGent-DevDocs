@@ -5,7 +5,7 @@ titel: "Instructieset (ISA)"
 beginletter: "I"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Computerarchitectuur", "Programmeren Gevorderd"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["cpu", "hardware", "x86", "arm"]
 ---
 

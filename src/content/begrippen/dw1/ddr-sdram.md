@@ -5,7 +5,7 @@ titel: "DDR SDRAM"
 beginletter: "D"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Computerarchitectuur"]
+gerelateerde_vakken: []
 tags: ["hardware", "ram", "geheugen"]
 ---
 

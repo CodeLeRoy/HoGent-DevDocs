@@ -5,7 +5,7 @@ titel: "RAM (Random Access Memory)"
 beginletter: "R"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Computerarchitectuur", "Programmeren Basis"]
+gerelateerde_vakken: ["PRGB"]
 tags: ["hardware", "geheugen", "performantie"]
 ---
 

@@ -5,7 +5,7 @@ titel: "ACID-principes"
 beginletter: "A"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp", "Programmeren Gevorderd (C#)"]
+gerelateerde_vakken: ["SO1", "PRG1"]
 tags: ["transacties", "integriteit", "architectuur"]
 ---
 

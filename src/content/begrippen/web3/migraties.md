@@ -5,7 +5,7 @@ titel: "Migraties (Prisma Migrate)"
 beginletter: "M"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Databanken", "C# (Entity Framework)", "Git"]
+gerelateerde_vakken: ["DB", "PRG2", "DW1"]
 tags: ["prisma", "databanken", "sql", "orm"]
 ---
 

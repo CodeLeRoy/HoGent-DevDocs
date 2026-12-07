@@ -5,7 +5,7 @@ titel: "LINQ (Language Integrated Query)"
 beginletter: "L"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["C#", "SQL Server"]
+gerelateerde_vakken: ["PRG2", "DB"]
 tags: ["linq", "collections", "queries", "csharp"]
 ---
 

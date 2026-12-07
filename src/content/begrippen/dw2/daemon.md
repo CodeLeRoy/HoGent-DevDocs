@@ -5,7 +5,7 @@ titel: "Daemon"
 beginletter: "D"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Besturingssystemen", "Backend Development"]
+gerelateerde_vakken: ["DW1", "PRG2"]
 tags: ["linux", "services", "systemd", "processen"]
 ---
 

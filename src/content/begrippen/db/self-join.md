@@ -5,7 +5,7 @@ titel: "Self-Join"
 beginletter: "S"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp", "Datastructuren"]
+gerelateerde_vakken: ["SO1", "PRG1"]
 tags: ["joins", "relaties", "aliassen"]
 ---
 

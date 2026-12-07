@@ -5,7 +5,7 @@ titel: "DESCRIBE"
 beginletter: "D"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp"]
+gerelateerde_vakken: ["SO1"]
 tags: ["inspectie", "metadata", "schema"]
 ---
 

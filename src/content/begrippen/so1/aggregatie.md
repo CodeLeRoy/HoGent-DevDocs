@@ -5,7 +5,7 @@ titel: "Aggregatie"
 beginletter: "A"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis 2", "Softwareontwerp 2", "SO2", "UML/ERD", "C#", "SQL"]
+gerelateerde_vakken: ["PRG1", "SO2", "DB"]
 tags: ["uml", "klassendiagram", "relaties", "oop"]
 ---
 

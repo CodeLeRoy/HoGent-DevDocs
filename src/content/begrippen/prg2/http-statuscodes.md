@@ -5,7 +5,7 @@ titel: "HTTP Statuscodes"
 beginletter: "H"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["HTML/JS/TS"]
+gerelateerde_vakken: ["WEB2"]
 tags: ["http", "rest", "error-handling"]
 ---
 

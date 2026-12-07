@@ -5,7 +5,7 @@ titel: "Cross Join"
 beginletter: "C"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Wiskunde voor IT", "Softwareontwerp"]
+gerelateerde_vakken: ["DW1", "SO1"]
 tags: ["joins", "verzamelingen", "select"]
 ---
 

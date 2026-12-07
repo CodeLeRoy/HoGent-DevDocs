@@ -5,7 +5,7 @@ titel: "[ApiController]"
 beginletter: "A"
 vak: "PRG2"
 semester: "SEM3"
-gerelateerde_vakken: ["C#"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["asp.net-core", "annotations", "routing"]
 ---
 

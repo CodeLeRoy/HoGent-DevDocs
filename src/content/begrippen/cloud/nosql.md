@@ -5,7 +5,7 @@ titel: "NoSQL"
 beginletter: "N"
 vak: "CLOUD"
 semester: "SEM3"
-gerelateerde_vakken: ["SQL", "UML/ERD"]
+gerelateerde_vakken: ["DB", "SO1"]
 tags: ["database", "cosmos-db", "document-store", "schaalbaarheid"]
 ---
 

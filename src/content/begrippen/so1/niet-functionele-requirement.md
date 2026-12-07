@@ -5,7 +5,7 @@ titel: "Niet-functionele requirement (System Requirement)"
 beginletter: "N"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Projectwerk 1", "Web 1"]
+gerelateerde_vakken: ["WEB1"]
 tags: ["analyse", "requirements", "kwaliteitsfactoren"]
 ---
 

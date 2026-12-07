@@ -5,7 +5,7 @@ titel: "Format-Hex"
 beginletter: "F"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis", "Beveiliging"]
+gerelateerde_vakken: ["PRGB", "CLOUD"]
 tags: ["powershell", "hexadecimaal", "encodings", "analyse"]
 ---
 

@@ -5,7 +5,7 @@ titel: "NAT (Network Address Translation)"
 beginletter: "N"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Netwerken", "Cloud"]
+gerelateerde_vakken: ["CLOUD"]
 tags: ["netwerken", "routing", "ipv4", "firewall"]
 ---
 

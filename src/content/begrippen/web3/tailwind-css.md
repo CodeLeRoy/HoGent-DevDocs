@@ -5,7 +5,7 @@ titel: "Tailwind CSS"
 beginletter: "T"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Web 1", "UI/UX"]
+gerelateerde_vakken: ["WEB1"]
 tags: ["styling", "css", "utility-first", "frontend"]
 ---
 

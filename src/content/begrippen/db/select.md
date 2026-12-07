@@ -5,7 +5,7 @@ titel: "SELECT"
 beginletter: "S"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis (C#)", "Web Development"]
+gerelateerde_vakken: ["PRGB", "WEB1"]
 tags: ["select", "dql", "crud"]
 ---
 

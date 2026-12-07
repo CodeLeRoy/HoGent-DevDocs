@@ -5,7 +5,7 @@ titel: "JSON (JavaScript Object Notation)"
 beginletter: "J"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["Backend Development", "C# Programmeren", "Databases"]
+gerelateerde_vakken: ["PRG2", "PRG1", "DB"]
 tags: ["data", "serialisatie", "formaten"]
 ---
 

@@ -5,7 +5,7 @@ titel: "UPDATE"
 beginletter: "U"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp", "Programmeren Basis (C#)"]
+gerelateerde_vakken: ["SO1", "PRGB"]
 tags: ["dml", "crud", "wijzigen"]
 ---
 

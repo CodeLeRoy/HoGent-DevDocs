@@ -5,7 +5,7 @@ titel: "Time Element"
 beginletter: "T"
 vak: "WEB1"
 semester: "SEM1"
-gerelateerde_vakken: ["Web 2", "Databases"]
+gerelateerde_vakken: ["WEB2", "DB"]
 tags: ["html", "semantics", "metadata"]
 ---
 

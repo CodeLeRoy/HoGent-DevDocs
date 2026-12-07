@@ -5,7 +5,7 @@ titel: "Systemctl"
 beginletter: "S"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Systeembeheer", "DevOps"]
+gerelateerde_vakken: ["CLOUD"]
 tags: ["linux", "systemd", "daemons", "services"]
 ---
 

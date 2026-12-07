@@ -5,7 +5,7 @@ titel: "sort"
 beginletter: "S"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["C# Programmeren", "Algoritmen", "Web 3"]
+gerelateerde_vakken: ["PRG1", "PRGB", "WEB3"]
 tags: ["arrays", "sorteren", "methods"]
 ---
 

@@ -5,7 +5,7 @@ titel: "QueryKey (TanStack Query)"
 beginletter: "Q"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Databanken", "Algoritmen"]
+gerelateerde_vakken: ["DB", "PRGB"]
 tags: ["tanstack-query", "react", "caching", "server-state"]
 ---
 

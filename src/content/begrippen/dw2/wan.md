@@ -5,7 +5,7 @@ titel: "WAN (Wide Area Network)"
 beginletter: "W"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Netwerken", "Cloud"]
+gerelateerde_vakken: ["CLOUD"]
 tags: ["netwerken", "internet", "infrastructuur"]
 ---
 

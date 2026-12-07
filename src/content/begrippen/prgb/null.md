@@ -5,7 +5,7 @@ titel: "Null / NULL"
 beginletter: "N"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "DBS", "WBD", "DB", "Programmeren Basis (C#)", "Web Development"]
+gerelateerde_vakken: ["DB", "WEB1"]
 tags: ["reference-types", "geheugen", "exceptions", "basisconcepten", "datatypes", "filteren"]
 ---
 

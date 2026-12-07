@@ -5,7 +5,7 @@ titel: "Variabele"
 beginletter: "V"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "WBD", "DBS"]
+gerelateerde_vakken: ["WEB1", "DB"]
 tags: ["basis", "geheugen", "declaratie"]
 ---
 

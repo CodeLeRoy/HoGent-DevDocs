@@ -5,7 +5,7 @@ titel: "Wireframe & Mockup"
 beginletter: "W"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Web 1", "Projectwerk 1"]
+gerelateerde_vakken: ["WEB1"]
 tags: ["analyse", "ui", "ux"]
 ---
 

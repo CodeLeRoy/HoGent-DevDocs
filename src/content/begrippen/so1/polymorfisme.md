@@ -5,7 +5,7 @@ titel: "Polymorfisme (Polymorphism / GRASP)"
 beginletter: "P"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Basis 2", "Programmeren Gevorderd 1", "SO2", "C#", "UML/ERD", "TypeScript"]
+gerelateerde_vakken: ["PRG1", "SO2", "WEB3"]
 tags: ["oop", "polymorfisme", "grasp"]
 ---
 

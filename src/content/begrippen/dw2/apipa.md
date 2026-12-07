@@ -5,7 +5,7 @@ titel: "APIPA (Automatic Private IP Addressing)"
 beginletter: "A"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Besturingssystemen", "Netwerken"]
+gerelateerde_vakken: ["DW1"]
 tags: ["netwerken", "ipv4", "dhcp", "troubleshooting"]
 ---
 

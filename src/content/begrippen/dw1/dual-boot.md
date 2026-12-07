@@ -5,7 +5,7 @@ titel: "Dual Boot"
 beginletter: "D"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["Besturingssystemen", "DevOps"]
+gerelateerde_vakken: ["CLOUD"]
 tags: ["booten", "partities", "besturingssystemen"]
 ---
 

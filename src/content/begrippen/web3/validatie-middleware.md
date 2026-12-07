@@ -5,7 +5,7 @@ titel: "Validatiemiddleware"
 beginletter: "V"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "Web Services", "Security"]
+gerelateerde_vakken: ["PRG1", "PRG2", "CLOUD"]
 tags: ["express", "validatie", "beveiliging", "backend"]
 ---
 

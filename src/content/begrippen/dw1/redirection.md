@@ -5,7 +5,7 @@ titel: "Redirection"
 beginletter: "R"
 vak: "DW1"
 semester: "SEM1"
-gerelateerde_vakken: ["DevOps", "Web Development"]
+gerelateerde_vakken: ["CLOUD", "WEB1"]
 tags: ["cli", "bash", "cmd", "streams"]
 ---
 

@@ -5,7 +5,7 @@ titel: "Staging Area (Git Index)"
 beginletter: "S"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Project", "Versiebeheer Git", "DW1"]
+gerelateerde_vakken: ["SO1", "DW1"]
 tags: ["git", "workflow", "vcs"]
 ---
 

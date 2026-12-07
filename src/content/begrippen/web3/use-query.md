@@ -5,7 +5,7 @@ titel: "useQuery"
 beginletter: "U"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Web Services", "C#"]
+gerelateerde_vakken: ["PRG2", "PRG1"]
 tags: ["tanstack-query", "react", "data-fetching", "hooks"]
 ---
 

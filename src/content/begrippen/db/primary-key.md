@@ -5,7 +5,7 @@ titel: "Primary Key (PK / #)"
 beginletter: "P"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp", "Programmeren Basis (C#)", "SO1", "Databanken"]
+gerelateerde_vakken: ["SO1", "PRGB"]
 tags: ["sleutels", "integriteit", "ddl", "erd", "databanken"]
 ---
 

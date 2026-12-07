@@ -5,7 +5,7 @@ titel: "Repository Pattern"
 beginletter: "R"
 vak: "PRG1"
 semester: "SEM2"
-gerelateerde_vakken: ["Software Architectuur", "SQL Server", "C#", "SO2", "SQL", "Architectuur", "PRG2", "UML/ERD"]
+gerelateerde_vakken: ["SO2", "DB", "PRG2", "SO1"]
 tags: ["architectuur", "repository", "crud", "data-access", "opslag", "patterns", "sqlite", "design-patterns", "lagen"]
 ---
 

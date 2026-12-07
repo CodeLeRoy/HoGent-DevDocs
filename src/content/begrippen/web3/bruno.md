@@ -5,7 +5,7 @@ titel: "Bruno"
 beginletter: "B"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Web Services", "Git"]
+gerelateerde_vakken: ["PRG2", "DW1"]
 tags: ["tooling", "api-testing", "backend", "git-friendly"]
 ---
 

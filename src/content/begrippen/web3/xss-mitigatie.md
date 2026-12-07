@@ -5,7 +5,7 @@ titel: "XSS-mitigatie"
 beginletter: "X"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["Security Basics", "Web 1", "Web 2"]
+gerelateerde_vakken: ["DW2", "WEB1", "WEB2"]
 tags: ["security", "xss", "react", "helmet", "cookies"]
 ---
 

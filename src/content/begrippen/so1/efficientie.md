@@ -5,7 +5,7 @@ titel: "Efficiëntie (Efficiency)"
 beginletter: "E"
 vak: "SO1"
 semester: "SEM1"
-gerelateerde_vakken: ["Programmeren Gevorderd 1", "Databanken"]
+gerelateerde_vakken: ["PRG1", "DB"]
 tags: ["kwaliteitsfactoren", "performantie"]
 ---
 

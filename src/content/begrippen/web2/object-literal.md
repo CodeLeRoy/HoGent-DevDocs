@@ -5,7 +5,7 @@ titel: "Object Literal"
 beginletter: "O"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["C# Programmeren", "UML/ERD", "Web 3"]
+gerelateerde_vakken: ["PRG1", "SO1", "WEB3"]
 tags: ["objecten", "datastructuren", "syntaxis"]
 ---
 

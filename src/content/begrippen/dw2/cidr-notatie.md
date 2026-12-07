@@ -5,7 +5,7 @@ titel: "CIDR-notatie (Classless Inter-Domain Routing)"
 beginletter: "C"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Netwerken", "Cloud Infrastructure"]
+gerelateerde_vakken: ["CLOUD"]
 tags: ["netwerken", "ipv4", "subnetting", "adressering"]
 ---
 

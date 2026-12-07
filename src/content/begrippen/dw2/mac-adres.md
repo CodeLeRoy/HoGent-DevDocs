@@ -5,7 +5,7 @@ titel: "MAC-adres (Media Access Control)"
 beginletter: "M"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Netwerken", "Besturingssystemen"]
+gerelateerde_vakken: ["DW1"]
 tags: ["netwerken", "ethernet", "datalink-laag", "hardware"]
 ---
 

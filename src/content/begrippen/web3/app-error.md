@@ -5,7 +5,7 @@ titel: "AppError"
 beginletter: "A"
 vak: "WEB3"
 semester: "SEM3"
-gerelateerde_vakken: ["C#", "Programmeren Gevorderd"]
+gerelateerde_vakken: ["PRG1"]
 tags: ["express", "error-handling", "backend", "exceptions"]
 ---
 

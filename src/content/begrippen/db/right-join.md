@@ -5,7 +5,7 @@ titel: "Right (Outer) Join"
 beginletter: "R"
 vak: "DB"
 semester: "SEM1"
-gerelateerde_vakken: ["Softwareontwerp"]
+gerelateerde_vakken: ["SO1"]
 tags: ["joins", "relaties", "null"]
 ---
 

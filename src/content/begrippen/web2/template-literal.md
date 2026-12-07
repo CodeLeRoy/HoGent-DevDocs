@@ -5,7 +5,7 @@ titel: "Template Literal"
 beginletter: "T"
 vak: "WEB2"
 semester: "SEM2"
-gerelateerde_vakken: ["C# Programmeren", "Web 3"]
+gerelateerde_vakken: ["PRG1", "WEB3"]
 tags: ["strings", "es6", "syntaxis"]
 ---
 

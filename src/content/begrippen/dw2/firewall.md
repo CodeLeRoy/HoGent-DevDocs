@@ -5,7 +5,7 @@ titel: "Firewall"
 beginletter: "F"
 vak: "DW2"
 semester: "SEM2"
-gerelateerde_vakken: ["Netwerken", "Security & Cloud"]
+gerelateerde_vakken: ["CLOUD"]
 tags: ["beveiliging", "netwerken", "filtering", "poorten"]
 ---
 

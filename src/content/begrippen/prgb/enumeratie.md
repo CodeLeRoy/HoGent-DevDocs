@@ -5,7 +5,7 @@ titel: "Enumeratie (Enum)"
 beginletter: "E"
 vak: "PRGB"
 semester: "SEM1"
-gerelateerde_vakken: ["PRGC#", "DBS", "UML"]
+gerelateerde_vakken: ["DB", "SO1"]
 tags: ["datatypes", "type-safety", "keywords"]
 ---
 
