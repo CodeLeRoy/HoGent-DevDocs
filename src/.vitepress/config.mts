@@ -273,6 +273,7 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/HoGent-DevDocs/favicon.svg' }]
   ],
   themeConfig: {
+    siteTitle: false,
     logo: {
       light: '/logo-pos.svg',
       dark: '/logo-neg.svg',
