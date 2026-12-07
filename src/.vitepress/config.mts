@@ -281,6 +281,18 @@ export default defineConfig({
     ],
     sidebar: {
       '/content/begrippen/': buildCategorySidebar('begrippen'),
+      '/content/cross-course/': [
+        {
+          text: 'Cross-Course & Rosetta Stone',
+          collapsed: false,
+          items: [
+            { text: 'Overzicht & Huisstijl', link: '/content/cross-course/' },
+            { text: 'Rosetta Stone: C# vs. SQL vs. TS', link: '/content/cross-course/rosetta-stone-csharp-sql-ts' },
+            { text: 'ERD vs. UML & EF Core', link: '/content/cross-course/erd-vs-uml-en-orm' },
+            { text: 'Request-Response Architectuur', link: '/content/cross-course/request-response-architectuur' }
+          ]
+        }
+      ],
       '/content/errors/': buildCategorySidebar('errors')
     },
     socialLinks: [
