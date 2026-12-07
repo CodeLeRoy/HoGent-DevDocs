@@ -12,8 +12,10 @@
   --hogent-blue-soft: rgba(0, 75, 135, 0.11);
   --hogent-teal: #007a78;
   --hogent-teal-soft: rgba(0, 122, 120, 0.11);
-  --hogent-amber: #b45309;
-  --hogent-amber-soft: rgba(180, 83, 9, 0.12);
+  --hogent-error-red: #dc2626;
+  --hogent-amber: #d97706;
+  --hogent-amber-soft: rgba(217, 119, 6, 0.12);
+  --hogent-success-green: #15803d;
 
   /* VitePress oppervlakken & typografie */
   --vp-c-bg: #ffffff;
@@ -69,8 +71,10 @@
   --hogent-blue-soft: rgba(56, 189, 248, 0.16);
   --hogent-teal: #2dd4bf;
   --hogent-teal-soft: rgba(45, 212, 191, 0.16);
+  --hogent-error-red: #f87171;
   --hogent-amber: #fbbf24;
   --hogent-amber-soft: rgba(251, 191, 36, 0.16);
+  --hogent-success-green: #4ade80;
 
   /* VitePress oppervlakken & typografie */
   --vp-c-bg: #0d0d0f;
@@ -213,5 +217,37 @@ button:focus-visible {
   html.sidebar-collapsed .VPNavBar.has-sidebar .divider {
     padding-left: 0;
   }
+}
+
+/* ==========================================================================
+   Semantische kopkleuren op individuele Error-pagina's
+   ========================================================================== */
+
+.VPDoc:has([data-entry-type="error"]) .vp-doc h1 {
+  color: var(--hogent-error-red);
+}
+
+.VPDoc:has([data-entry-type="error"]) .vp-doc h2:first-of-type,
+.VPDoc:has([data-entry-type="error"]) .vp-doc h3:first-of-type {
+  color: var(--hogent-amber);
+}
+
+.VPDoc:has([data-entry-type="error"]) .vp-doc h2:nth-of-type(2),
+.VPDoc:has([data-entry-type="error"]) .vp-doc h3:nth-of-type(2) {
+  color: var(--hogent-success-green);
+}
+
+.VPDoc:has([data-entry-type="error"]) .vp-doc :is(h1, h2, h3) .header-anchor {
+  color: currentColor;
+  opacity: 0;
+}
+
+.VPDoc:has([data-entry-type="error"]) .vp-doc :is(h1, h2, h3):hover .header-anchor,
+.VPDoc:has([data-entry-type="error"]) .vp-doc :is(h1, h2, h3) .header-anchor:focus {
+  opacity: 0.65;
+}
+
+.VPDoc:has([data-entry-type="error"]) .vp-doc :is(h1, h2, h3) .header-anchor:hover {
+  opacity: 1;
 }
 

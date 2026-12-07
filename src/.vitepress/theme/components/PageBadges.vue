@@ -56,6 +56,10 @@ const shouldRender = computed<boolean>(() => {
   return pathInfo.value !== null
 })
 
+const entryType = computed<'begrip' | 'error'>(() => {
+  return pathInfo.value?.category === 'errors' ? 'error' : 'begrip'
+})
+
 const categoryLabel = computed<string>(() => {
   if (pathInfo.value === null) {
     return ''
@@ -141,7 +145,12 @@ const buildOverviewFilterUrl = (paramName: 'vak' | 'semester', value: string): s
 </script>
 
 <template>
-  <aside v-if="shouldRender" class="page-badges-bar" aria-label="Pagina-metadata">
+  <aside
+    v-if="shouldRender"
+    class="page-badges-bar"
+    :data-entry-type="entryType"
+    aria-label="Pagina-metadata"
+  >
     <div class="page-badges-primary">
       <a
         :href="categoryOverviewUrl"
