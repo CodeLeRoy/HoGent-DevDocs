@@ -83,7 +83,7 @@ Compleet overzicht van alle essentiële Linux-commando's uit **Datacommunicatie 
 
 | Commando | Omschrijving | Voorbeeld |
 | :--- | :--- | :--- |
-| `ssh` | Maakt een versleutelde remote terminalsessie met een server | `ssh student@20.101.42.10` |
+| `ssh` | Maakt een versleutelde remote terminalsessie met een server | `ssh student@203.0.113.10` |
 | `ssh-keygen` | Genereert een publiek/privé SSH-sleutelpaar voor wachtwoordloos inloggen | `ssh-keygen -t ed25519 -C "voornaam.naam@student.hogent.be"` |
 | `scp` | Kopieert bestanden versleuteld over SSH tussen lokaal en remote (`-r` voor mappen) | `scp -r ./dist student@server:/var/www/app/` |
 | `wget` | Downloadt bestanden rechtstreeks vanaf een HTTP/HTTPS-URL | `wget https://example.com/archive.tar.gz` |

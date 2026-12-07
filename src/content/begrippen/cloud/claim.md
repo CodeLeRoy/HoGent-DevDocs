@@ -19,7 +19,7 @@ In **C#** wordt een gebruiker voorgesteld door een `ClaimsPrincipal` die een ver
 ### Codevoorbeeld
 ```csharp
 // Token payload voorbeeld (conceptueel):
-// { "sub": "12345", "role": "Dispatcher", "email": "stefan@hogent.be" }
+// { "sub": "12345", "role": "Dispatcher", "email": "voornaam.naam@student.hogent.be" }
 
 app.MapGet("/profile", (ClaimsPrincipal user) =>
 {

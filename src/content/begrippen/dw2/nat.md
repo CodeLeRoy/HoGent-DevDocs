@@ -20,5 +20,5 @@ Zowel in VirtualBox (NAT-netwerkmodus) als in Azure cloud-architecturen schermt 
 ```text
 [ Private Host: 192.168.1.10:50123 ]
               ↓
-[ NAT-Router: Publiek IP 84.198.20.5:41000 ] ↔ [ Webserver Internet ]
+[ NAT-Router: Publiek IP 203.0.113.5:41000 ] ↔ [ Webserver Internet ]
 ```

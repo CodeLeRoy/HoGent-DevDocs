@@ -1,7 +1,22 @@
+# Dependencies & VitePress build/cache
 node_modules/
 src/.vitepress/dist/
 src/.vitepress/cache/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Cryptographic keys & certificates
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+
+# OS & Logs
 .DS_Store
 Thumbs.db
 *.log
-.env

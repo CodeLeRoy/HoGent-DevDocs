@@ -19,5 +19,5 @@ In **C# (Programmeren Basis)** vermijd je hardcoded absolute paden (`C:\...`) om
 ### Codevoorbeeld
 ```cmd
 :: Voorbeeld van een absoluut pad in Windows CMD
-type C:\Users\an\Downloads\info.txt
+type C:\Users\student\Downloads\info.txt
 ```

@@ -19,5 +19,5 @@ Veelgebruikt om gecompileerde webbestanden (HTML, CSS, JS) of .NET publish artif
 ### Codevoorbeeld
 ```bash
 # Kopieer een lokale website-map recursief naar een externe webserver
-scp -r ./html wim@dw2demo.northeurope.cloudapp.azure.com:/var/www/html/
+scp -r ./html student@dw2demo.northeurope.cloudapp.azure.com:/var/www/html/
 ```

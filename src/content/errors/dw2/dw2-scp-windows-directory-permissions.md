@@ -19,10 +19,10 @@ Gebruik bij `scp -r` vanaf Windows altijd de optie `-O` (legacy SCP-protocol) of
 
 ```bash
 # ❌ FOUT (leidt tot drwx------ op de server):
-scp -r ./html wim@dw2demo.northeurope.cloudapp.azure.com:/var/www/html/
+scp -r ./html student@dw2demo.northeurope.cloudapp.azure.com:/var/www/html/
 
 # ✅ GOED OPTIE 1: Gebruik de legacy vlag -O bij het kopiëren
-scp -rO ./html wim@dw2demo.northeurope.cloudapp.azure.com:/var/www/html/
+scp -rO ./html student@dw2demo.northeurope.cloudapp.azure.com:/var/www/html/
 
 # ✅ GOED OPTIE 2: Herstel de permissies achteraf direct op de Linux server
 sudo chmod -R o+rX /var/www/html/
