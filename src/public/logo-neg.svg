@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 46" role="img" aria-label="HoGent DevDocs">
+  <g fill="#FFFFFF" font-family="'Montserrat', 'Futura', 'Inter', 'Segoe UI', Arial, sans-serif">
+    <text x="2" y="19" font-size="13.5" font-weight="700" letter-spacing="1.6">DEVDOCS</text>
+    <rect x="94" y="6" width="1.5" height="34" opacity="0.28" />
+    <text x="104" y="21.5" font-size="22" font-weight="900" letter-spacing="0.6">HO</text>
+    <text x="104" y="41" font-size="22" font-weight="900" letter-spacing="0.2">GENT</text>
+  </g>
+</svg>

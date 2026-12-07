@@ -269,7 +269,15 @@ export default defineConfig({
   title: 'HoGent DevDocs',
   description: 'Kennisbank Graduaat Programmeren — HoGent',
   lang: 'nl-BE',
+  head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/HoGent-DevDocs/favicon.svg' }]
+  ],
   themeConfig: {
+    logo: {
+      light: '/logo-pos.svg',
+      dark: '/logo-neg.svg',
+      alt: 'HoGent DevDocs'
+    },
     search: {
       provider: 'local'
     },
@@ -308,7 +316,7 @@ export default defineConfig({
       ]
     },
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/' }
+      { icon: 'github', link: 'https://github.com/CodeLeRoy/HoGent-DevDocs' }
     ]
   }
 })

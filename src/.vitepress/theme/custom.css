@@ -1,0 +1,158 @@
+/* ==========================================================================
+   HOGENT DevDocs — Huisstijl & Kleurenpalet (Light & Dark Mode)
+   ========================================================================== */
+
+:root {
+  /* HOGENT-basis & accentkleuren (Light Mode) */
+  --hogent-ink: #000000;
+  --hogent-paper: #ffffff;
+  --hogent-magenta: #e6007e;
+  --hogent-magenta-soft: rgba(230, 0, 126, 0.11);
+  --hogent-blue: #004b87;
+  --hogent-blue-soft: rgba(0, 75, 135, 0.11);
+  --hogent-teal: #007a78;
+  --hogent-teal-soft: rgba(0, 122, 120, 0.11);
+  --hogent-amber: #b45309;
+  --hogent-amber-soft: rgba(180, 83, 9, 0.12);
+
+  /* VitePress oppervlakken & typografie */
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #f6f6f7;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-bg-soft: #f6f6f7;
+  --vp-c-bg-mute: #efeff1;
+
+  --vp-c-text-1: #000000;
+  --vp-c-text-2: #4a4a52;
+  --vp-c-text-3: #6e6e77;
+
+  --vp-c-border: #dcdce2;
+  --vp-c-divider: #e7e7ec;
+  --vp-c-gutter: #e7e7ec;
+
+  /* Interactieve brand-accenten (Diepblauw + Magenta hover) */
+  --vp-c-brand-1: #004b87;
+  --vp-c-brand-2: #e6007e;
+  --vp-c-brand-3: #003866;
+  --vp-c-brand-soft: rgba(0, 75, 135, 0.11);
+
+  /* Strak zwart-witte HOGENT-knoppen op homepage */
+  --vp-button-brand-border: #000000;
+  --vp-button-brand-text: #ffffff;
+  --vp-button-brand-bg: #000000;
+  --vp-button-brand-hover-border: #e6007e;
+  --vp-button-brand-hover-text: #ffffff;
+  --vp-button-brand-hover-bg: #e6007e;
+  --vp-button-brand-active-border: #b80065;
+  --vp-button-brand-active-text: #ffffff;
+  --vp-button-brand-active-bg: #b80065;
+
+  --vp-button-alt-border: #000000;
+  --vp-button-alt-text: #000000;
+  --vp-button-alt-bg: #ffffff;
+  --vp-button-alt-hover-border: #004b87;
+  --vp-button-alt-hover-text: #004b87;
+  --vp-button-alt-hover-bg: #f6f6f7;
+
+  /* Home Hero & Navigatie */
+  --vp-home-hero-name-color: #000000;
+  --vp-nav-logo-height: 28px;
+}
+
+.dark {
+  /* HOGENT-basis & accentkleuren (Dark Mode) */
+  --hogent-ink: #ffffff;
+  --hogent-paper: #0d0d0f;
+  --hogent-magenta: #ff4da6;
+  --hogent-magenta-soft: rgba(255, 77, 166, 0.16);
+  --hogent-blue: #38bdf8;
+  --hogent-blue-soft: rgba(56, 189, 248, 0.16);
+  --hogent-teal: #2dd4bf;
+  --hogent-teal-soft: rgba(45, 212, 191, 0.16);
+  --hogent-amber: #fbbf24;
+  --hogent-amber-soft: rgba(251, 191, 36, 0.16);
+
+  /* VitePress oppervlakken & typografie */
+  --vp-c-bg: #0d0d0f;
+  --vp-c-bg-alt: #141418;
+  --vp-c-bg-elv: #16161a;
+  --vp-c-bg-soft: #16161a;
+  --vp-c-bg-mute: #1f1f26;
+
+  --vp-c-text-1: #ffffff;
+  --vp-c-text-2: #b4b4c0;
+  --vp-c-text-3: #858594;
+
+  --vp-c-border: #2c2c35;
+  --vp-c-divider: #23232b;
+  --vp-c-gutter: #23232b;
+
+  /* Interactieve brand-accenten (Helderblauw + Licht Magenta) */
+  --vp-c-brand-1: #38bdf8;
+  --vp-c-brand-2: #ff4da6;
+  --vp-c-brand-3: #7dd3fc;
+  --vp-c-brand-soft: rgba(56, 189, 248, 0.16);
+
+  /* Strak wit-zwarte HOGENT-knoppen in Dark Mode */
+  --vp-button-brand-border: #ffffff;
+  --vp-button-brand-text: #000000;
+  --vp-button-brand-bg: #ffffff;
+  --vp-button-brand-hover-border: #ff4da6;
+  --vp-button-brand-hover-text: #ffffff;
+  --vp-button-brand-hover-bg: #ff4da6;
+  --vp-button-brand-active-border: #e6007e;
+  --vp-button-brand-active-text: #ffffff;
+  --vp-button-brand-active-bg: #e6007e;
+
+  --vp-button-alt-border: #3a3a46;
+  --vp-button-alt-text: #ffffff;
+  --vp-button-alt-bg: #16161a;
+  --vp-button-alt-hover-border: #38bdf8;
+  --vp-button-alt-hover-text: #38bdf8;
+  --vp-button-alt-hover-bg: #1f1f26;
+
+  --vp-home-hero-name-color: #ffffff;
+}
+
+/* Strakke typografie en koppen in HOGENT-stijl */
+.vp-doc h1,
+.vp-doc h2,
+.vp-doc h3,
+.VPHero .name,
+.VPHero .text {
+  color: var(--vp-c-text-1);
+  letter-spacing: -0.02em;
+}
+
+.VPHero .name {
+  font-weight: 900;
+}
+
+.VPNavBarTitle .logo {
+  height: var(--vp-nav-logo-height);
+  width: auto;
+}
+
+/* Subtiele hover-accentuering op feature-kaarten op de homepage */
+.VPFeature {
+  border: 1px solid var(--vp-c-border);
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.VPFeature:hover {
+  border-color: var(--hogent-magenta);
+  transform: translateY(-2px);
+}
+
+/* Actieve sidebar-link en nav-link met helder contrast */
+.VPSidebarItem.is-active > .item .link > .text,
+.VPNavBarMenuLink.active {
+  font-weight: 700;
+}
+
+/* Focus-ring voor toetsenbordtoegankelijkheid */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--hogent-magenta);
+  outline-offset: 2px;
+}

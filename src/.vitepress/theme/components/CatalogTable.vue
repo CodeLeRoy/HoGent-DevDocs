@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { computed, ref, useId } from 'vue'
-import { withBase } from 'vitepress'
+import { computed, onMounted, ref, useId, watch } from 'vue'
+import { useRoute, withBase } from 'vitepress'
 import type { ContentItem, SemesterCode } from '../catalogLoader'
 
 interface CatalogTableProps {
@@ -63,6 +63,53 @@ const selectedSemester = ref<SemesterCode | 'ALL'>('ALL')
 const selectedCourse = ref<string | 'ALL'>('ALL')
 const selectedLetter = ref<string | 'ALL'>('ALL')
 const searchQuery = ref<string>('')
+
+const route = useRoute()
+
+const VALID_SEMESTER_CODES = new Set<SemesterCode>(['SEM1', 'SEM2', 'SEM3', 'SEM4'])
+
+const applyQueryParametersFromUrl = (): void => {
+  if (typeof window === 'undefined') {
+    return
+  }
+
+  const params = new URLSearchParams(window.location.search)
+  const semesterParam = params.get('semester')?.trim().toUpperCase()
+  const courseParam = params.get('vak')?.trim()
+
+  if (
+    semesterParam !== undefined &&
+    VALID_SEMESTER_CODES.has(semesterParam as SemesterCode)
+  ) {
+    selectedSemester.value = semesterParam as SemesterCode
+  }
+
+  if (courseParam !== undefined && courseParam !== '') {
+    const normalizedCourse = courseParam.toUpperCase()
+    const hasExactCourse = props.items.some((item) => {
+      return item.vak === normalizedCourse
+    })
+
+    if (hasExactCourse) {
+      selectedCourse.value = normalizedCourse
+    } else {
+      searchQuery.value = courseParam
+    }
+  }
+}
+
+onMounted(() => {
+  applyQueryParametersFromUrl()
+})
+
+watch(
+  () => {
+    return route.path
+  },
+  () => {
+    applyQueryParametersFromUrl()
+  }
+)
 
 const getInitialLetter = (title: string): string => {
   const normalized = title

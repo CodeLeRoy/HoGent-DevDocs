@@ -1,6 +1,6 @@
 ---
 type: begrip
-slug: "index"
+slug: "database-index"
 titel: "Index"
 beginletter: "I"
 vak: "DB"
