@@ -10,7 +10,7 @@ tags: ["git", "github", "pull-requests", "code-review", "branching", "merge-conf
 
 # Werkwijzer: Git & GitHub Team Workflow
 
-Standaarden, commando's en kwaliteitsregels voor versiebeheer binnen een projectteam. Kerndoel: **Merge with Confidence & Clean Main Branch**. Voor een beknopt commandospiekbriefje, zie de [Git & GitHub Quick-Reference Cheat Sheet](/content/cheatsheets/algemeen/git-github).
+Standaarden, commando's en kwaliteitsregels voor versiebeheer binnen een projectteam. Kerndoel: **Merge with Confidence & Clean Main Branch**. Voor een beknopt commandospiekbriefje, zie de [Git & GitHub Quick-Reference Cheat Sheet](/content/cheatsheets/algemeen/git-github); voor de volledige naamgevingsregels van issues, branches, commits en PR's, zie de [Werkwijzer: Git & GitHub Naamgeving en Traceerbaarheid](/content/werkwijzers/naamgevingsconventies-traceerbaarheid).
 
 ---
 
