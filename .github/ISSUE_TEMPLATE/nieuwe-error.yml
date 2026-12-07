@@ -67,15 +67,24 @@ body:
       label: Oorzaak & oplossing / codevoorbeeld
       description: Leg kort uit waarom deze fout optreedt en geef een foutief vs. verbeterd codevoorbeeld.
       placeholder: |
-        ### Waarom gebeurt dit?
+        ## Waarom gebeurt dit?
         ...
 
-        ### Hoe los je het op?
+        ## Hoe los je het meteen op?
         ```csharp
-        // ❌ FOUT
+        // Fout:
         ...
-        // ✅ GOED
+        // Correct:
         ...
         ```
     validations:
       required: true
+
+  - type: input
+    id: hogent_identiteit
+    attributes:
+      label: HOGENT-verificatie (optioneel)
+      description: Optioneel — vermeld je HOGENT e-mailadres (@student.hogent.be / @hogent.be) of voornaam + klasgroep zodat een lector snel kan bevestigen dat deze inzending van HOGENT komt.
+      placeholder: "Bijv. voornaam.naam@student.hogent.be of Voornaam (klasgroep 1A)"
+    validations:
+      required: false

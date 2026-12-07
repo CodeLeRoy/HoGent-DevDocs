@@ -80,3 +80,12 @@ body:
       placeholder: "Bijv. PRG1, SO2, WEB3"
     validations:
       required: false
+
+  - type: input
+    id: hogent_identiteit
+    attributes:
+      label: HOGENT-verificatie (optioneel)
+      description: Optioneel — vermeld je HOGENT e-mailadres (@student.hogent.be / @hogent.be) of voornaam + klasgroep zodat een lector snel kan bevestigen dat deze inzending van HOGENT komt.
+      placeholder: "Bijv. voornaam.naam@student.hogent.be of Voornaam (klasgroep 1A)"
+    validations:
+      required: false

@@ -1,0 +1,67 @@
+name: PR Scope Check
+
+on:
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  scope-check:
+    name: Controleer PR-scope (enkel src/content/*.md)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Controleer gewijzigde bestanden tegen PR-scope
+        shell: bash
+        env:
+          AUTHOR_ASSOCIATION: ${{ github.event.pull_request.author_association }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+
+          if [[ "$AUTHOR_ASSOCIATION" == "OWNER" || "$AUTHOR_ASSOCIATION" == "MEMBER" || "$AUTHOR_ASSOCIATION" == "COLLABORATOR" ]]; then
+            echo "Auteur heeft rol '${AUTHOR_ASSOCIATION}' (maintainer/collaborator): PR scope-check automatisch geslaagd."
+            exit 0
+          fi
+
+          echo "Externe bijdrage gedetecteerd (author_association='${AUTHOR_ASSOCIATION}')."
+          echo "Controleren of alle gewijzigde bestanden strikt binnen src/content/**/*.md vallen..."
+
+          DISALLOWED_FILES=()
+          CHECKED_COUNT=0
+
+          while IFS= read -r file; do
+            if [[ -z "$file" ]]; then
+              continue
+            fi
+
+            CHECKED_COUNT=$((CHECKED_COUNT + 1))
+
+            if [[ ! "$file" =~ ^src/content/.*\.md$ ]]; then
+              DISALLOWED_FILES+=("$file")
+            fi
+          done < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA")
+
+          if [[ ${#DISALLOWED_FILES[@]} -gt 0 ]]; then
+            echo "::error::PR scope-check mislukt: deze Pull Request bevat wijzigingen buiten src/content/**/*.md."
+            echo ""
+            echo "Niet-toegestane bestanden in deze Pull Request:"
+            for bad_file in "${DISALLOWED_FILES[@]}"; do
+              echo "  - $bad_file"
+            done
+            echo ""
+            echo "Volgens CONTRIBUTING.md mogen studenten en externe bijdragers uitsluitend .md-bestanden binnen src/content/ aanpassen."
+            echo "Wijzigingen aan websitecode (src/.vitepress/, src/index.md), tests, package.json of .github/ zijn voorbehouden aan maintainers."
+            echo "Wil je een fout in de website melden? Open dan een Bug Report via GitHub Issues."
+            exit 1
+          fi
+
+          echo "PR scope-check geslaagd: alle ${CHECKED_COUNT} gewijzigde bestanden vallen binnen src/content/**/*.md."

@@ -200,11 +200,10 @@ Console.WriteLine(p.Naam);
 
 Elke Pull Request van een student doorloopt vier vaste kwaliteitsstappen voordat de inhoud live gaat op GitHub Pages:
 
-1. **Automatische CI-check (`Vereist`):**
-   De GitHub Actions workflow `Docs & Schema CI` draait automatisch `npm test` en `npm run docs:build`. Een PR met rode checks kan niet gemerged worden.
-2. **Scope-check (`Vereist`):**
-   De reviewer controleert onder *Files changed* dat een student-PR uitsluitend wijzigingen bevat binnen `src/content/` en geen aanpassingen doet aan websitecode, configuratie of workflows.
-3. **Inhoudelijke goedkeuring door een lector (`Vereist`):**
+1. **Automatische CI- & Scope-check (`Vereist`):**
+   - De workflow **`PR Scope Check`** (`scope-check`) controleert automatisch bij elke Pull Request van studenten/externe bijdragers dat uitsluitend `.md`-bestanden binnen `src/content/` zijn aangepast; PR's met wijzigingen buiten `src/content/` (zoals `src/.vitepress/`, `src/index.md`, `tests/`, `package.json` of `.github/`) worden automatisch geweigerd.
+   - De workflow **`Docs & Schema CI`** draait automatisch `npm test` en `npm run docs:build`. Een PR met rode checks kan niet gemerged worden.
+2. **Inhoudelijke goedkeuring door een lector (`Vereist`):**
    Een betrokken lector kijkt de vakinhoudelijke juistheid, helderheid en codevoorbeelden na. Bij opmerkingen geeft de lector feedback via *Request Changes* of *Comment*; wanneer alles klopt, klikt de lector op **Approve**.
-4. **Merge & Automatische Publicatie:**
-   Na een groene CI-build en een **Approve** van de lector voert de maintainer (`@CodeLeRoy`) een *Squash and Merge* uit naar `main`. De workflow `Deploy Docs to GitHub Pages` publiceert de vernieuwde kennisbank daarna automatisch binnen enkele minuten.
+3. **Merge & Automatische Publicatie:**
+   Na groene CI-checks en een **Approve** van de lector voert de maintainer (`@CodeLeRoy`) een *Squash and Merge* uit naar `main`. De workflow `Deploy Docs to GitHub Pages` publiceert de vernieuwde kennisbank daarna automatisch binnen enkele minuten.
