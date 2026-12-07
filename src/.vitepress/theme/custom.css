@@ -156,3 +156,62 @@ button:focus-visible {
   outline: 2px solid var(--hogent-magenta);
   outline-offset: 2px;
 }
+
+/* ==========================================================================
+   Desktop Sidebar Toggle (inklappen / uitklappen vanaf 960px)
+   ========================================================================== */
+
+@media (min-width: 960px) {
+  .VPSidebar {
+    transition: transform 0.25s ease, opacity 0.25s ease, visibility 0.25s ease;
+  }
+
+  .VPContent.has-sidebar,
+  .VPLocalNav.has-sidebar {
+    transition: padding-left 0.25s ease, padding-right 0.25s ease;
+  }
+
+  .VPNavBar.has-sidebar .divider {
+    transition: padding-left 0.25s ease;
+  }
+
+  html.sidebar-collapsed .VPSidebar {
+    transform: translateX(-100%);
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+  }
+
+  html.sidebar-collapsed .VPContent.has-sidebar {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  html.sidebar-collapsed .VPLocalNav.has-sidebar {
+    padding-left: 0;
+  }
+
+  html.sidebar-collapsed .VPNavBar.has-sidebar {
+    background-color: var(--vp-nav-bg-color);
+  }
+
+  html.sidebar-collapsed .VPNavBar.has-sidebar .divider {
+    padding-left: 0;
+  }
+}
+
+@media (min-width: 1440px) {
+  html.sidebar-collapsed .VPContent.has-sidebar {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  html.sidebar-collapsed .VPLocalNav.has-sidebar {
+    padding-left: 0;
+  }
+
+  html.sidebar-collapsed .VPNavBar.has-sidebar .divider {
+    padding-left: 0;
+  }
+}
+
