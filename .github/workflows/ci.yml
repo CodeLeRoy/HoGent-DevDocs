@@ -1,0 +1,70 @@
+name: CI Pipeline (Build & Test)
+
+on:
+  push:
+    branches: [ "main", "dev" ]
+  pull_request:
+    branches: [ "main", "dev" ]
+
+jobs:
+  backend-dotnet:
+    name: .NET Backend & Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Restore dependencies
+        run: dotnet restore
+
+      - name: Build Solution (Release)
+        run: dotnet build --configuration Release --no-restore
+
+      - name: Run xUnit Tests
+        run: dotnet test --configuration Release --no-build --verbosity normal
+
+  frontend-client:
+    name: Frontend Client (React / TS)
+    runs-on: ubuntu-latest
+    # Draait enkel als er daadwerkelijk een React/Node project in src/frontend/client staat
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check for Frontend package.json
+        id: check_frontend
+        run: |
+          if [ -f "src/frontend/client/package.json" ]; then
+            echo "exists=true" >> $GITHUB_OUTPUT
+          else
+            echo "exists=false" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Setup Node.js
+        if: steps.check_frontend.outputs.exists == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'yarn'
+          cache-dependency-path: 'src/frontend/client/yarn.lock'
+
+      - name: Install dependencies (Yarn)
+        if: steps.check_frontend.outputs.exists == 'true'
+        working-directory: src/frontend/client
+        run: yarn install --frozen-lockfile
+
+      - name: Run ESLint
+        if: steps.check_frontend.outputs.exists == 'true'
+        working-directory: src/frontend/client
+        run: yarn lint
+
+      - name: Build Frontend
+        if: steps.check_frontend.outputs.exists == 'true'
+        working-directory: src/frontend/client
+        run: yarn build

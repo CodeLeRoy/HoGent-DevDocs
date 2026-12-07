@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Architectuur & Projectregels (RULES.md)
+    url: ../blob/main/RULES.md
+    about: Bekijk eerst de geldende architectuur-, codeer- en documentatiestandaarden van dit project.
+  - name: 🧭 Agile & GitHub Werkwijzers (/docs)
+    url: ../tree/main/docs
+    about: Raadpleeg de afspraken rondom branching, commits en vertical slices in de docs-map.
