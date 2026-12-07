@@ -277,6 +277,52 @@ button:focus-visible {
 }
 
 /* ==========================================================================
+   Proportionele & compacte Hero-sectie op laptop/desktop (startpagina)
+   ========================================================================== */
+
+@media (min-width: 960px) {
+  .VPHome .VPHero {
+    padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 40px);
+    padding-bottom: 36px;
+  }
+
+  .VPHero .main {
+    width: 100%;
+    max-width: 820px;
+  }
+
+  .VPHero .name,
+  .VPHero .text,
+  .VPHero .tagline {
+    max-width: 820px;
+  }
+
+  .VPHero .name {
+    font-size: 2.35rem;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+
+  .VPHero .text {
+    font-size: 1.65rem;
+    line-height: 1.25;
+    margin-top: 0.25rem;
+    color: var(--vp-c-text-2);
+  }
+
+  .VPHero .tagline {
+    font-size: 1.05rem;
+    line-height: 1.55;
+    padding-top: 0.85rem;
+    max-width: 680px;
+  }
+
+  .VPHero .actions {
+    padding-top: 20px;
+  }
+}
+
+/* ==========================================================================
    Print-vriendelijke weergave (A4 voor Cheat Sheets & Werkwijzers)
    ========================================================================== */
 
