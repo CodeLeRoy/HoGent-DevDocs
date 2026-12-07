@@ -12,6 +12,10 @@
   --hogent-blue-soft: rgba(0, 75, 135, 0.11);
   --hogent-teal: #007a78;
   --hogent-teal-soft: rgba(0, 122, 120, 0.11);
+  --hogent-cyan: #0284c7;
+  --hogent-cyan-soft: rgba(2, 132, 199, 0.12);
+  --hogent-indigo: #4f46e5;
+  --hogent-indigo-soft: rgba(79, 70, 229, 0.12);
   --hogent-error-red: #dc2626;
   --hogent-amber: #d97706;
   --hogent-amber-soft: rgba(217, 119, 6, 0.12);
@@ -71,6 +75,10 @@
   --hogent-blue-soft: rgba(56, 189, 248, 0.16);
   --hogent-teal: #2dd4bf;
   --hogent-teal-soft: rgba(45, 212, 191, 0.16);
+  --hogent-cyan: #0891b2;
+  --hogent-cyan-soft: rgba(34, 211, 238, 0.16);
+  --hogent-indigo: #6366f1;
+  --hogent-indigo-soft: rgba(167, 139, 250, 0.16);
   --hogent-error-red: #f87171;
   --hogent-amber: #fbbf24;
   --hogent-amber-soft: rgba(251, 191, 36, 0.16);
@@ -249,5 +257,55 @@ button:focus-visible {
 
 .VPDoc:has([data-entry-type="error"]) .vp-doc :is(h1, h2, h3) .header-anchor:hover {
   opacity: 1;
+}
+
+/* ==========================================================================
+   Print-vriendelijke weergave (A4 voor Cheat Sheets & Werkwijzers)
+   ========================================================================== */
+
+@media print {
+  .VPNav,
+  .VPSidebar,
+  .VPLocalNav,
+  .VPDocFooter,
+  .prev-next,
+  .VPDocAside,
+  .VPDocAsideOutline,
+  .sidebar-toggle-btn,
+  .header-anchor {
+    display: none !important;
+  }
+
+  .VPContent,
+  .VPContent.has-sidebar,
+  .VPDoc,
+  .VPDoc .container,
+  .VPDoc .content,
+  .VPDoc .content-container {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  body,
+  .Layout,
+  .VPContent {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .vp-doc pre,
+  .vp-doc table,
+  .vp-doc blockquote,
+  .vp-doc .custom-block {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .vp-doc a {
+    color: #000000 !important;
+    text-decoration: underline;
+  }
 }
 

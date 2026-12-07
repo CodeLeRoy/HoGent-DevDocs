@@ -264,6 +264,131 @@ const buildCategorySidebar = (category: CategoryName): DefaultTheme.SidebarItem[
   })
 }
 
+const buildCheatsheetsSidebar = (): DefaultTheme.SidebarItem[] => {
+  const cheatsheetsDir = path.join(CONTENT_ROOT, 'cheatsheets')
+  const preferredOrder = [
+    'DB',
+    'DW1',
+    'DW2',
+    'PRGB',
+    'PRG1',
+    'PRG2',
+    'SO1',
+    'SO2',
+    'WEB1',
+    'WEB2',
+    'WEB3',
+    'CLOUD',
+    'ALGEMEEN'
+  ]
+
+  const groups: CourseSidebarGroup[] = []
+
+  if (fs.existsSync(cheatsheetsDir)) {
+    const subdirectories = fs
+      .readdirSync(cheatsheetsDir, { withFileTypes: true })
+      .filter((entry) => {
+        return entry.isDirectory()
+      })
+
+    for (const subdirectory of subdirectories) {
+      const folderPath = path.join(cheatsheetsDir, subdirectory.name)
+      const folderLower = subdirectory.name.toLowerCase()
+      const markdownFiles = fs
+        .readdirSync(folderPath, { withFileTypes: true })
+        .filter((entry) => {
+          return (
+            entry.isFile() &&
+            entry.name.toLowerCase().endsWith('.md') &&
+            entry.name.toLowerCase() !== 'index.md'
+          )
+        })
+
+      if (markdownFiles.length === 0) {
+        continue
+      }
+
+      const items = markdownFiles.map((fileEntry) => {
+        const rawContent = fs.readFileSync(path.join(folderPath, fileEntry.name), 'utf8')
+        const frontmatter = parseFrontmatter(rawContent)
+        const slug = fileEntry.name.replace(/\.md$/i, '')
+
+        return {
+          text: frontmatter.titel ?? formatSlugFallbackTitle(slug),
+          link: `/content/cheatsheets/${folderLower}/${slug}`
+        }
+      })
+
+      items.sort((a, b) => {
+        return a.text.localeCompare(b.text, 'nl')
+      })
+
+      groups.push({
+        code: subdirectory.name.toUpperCase(),
+        items
+      })
+    }
+  }
+
+  const sortedGroups = sortCoursesForSemester(groups, preferredOrder)
+
+  return [
+    {
+      text: 'Cheat Sheets',
+      collapsed: false,
+      items: [{ text: 'Overzicht (A-Z)', link: '/content/cheatsheets/' }]
+    },
+    ...sortedGroups.map((group) => {
+      return {
+        text: group.code,
+        collapsed: false,
+        items: group.items
+      }
+    })
+  ]
+}
+
+const buildWerkwijzersSidebar = (): DefaultTheme.SidebarItem[] => {
+  const werkwijzersDir = path.join(CONTENT_ROOT, 'werkwijzers')
+  const items: Array<{ text: string; link: string }> = []
+
+  if (fs.existsSync(werkwijzersDir)) {
+    const entries = fs.readdirSync(werkwijzersDir, { withFileTypes: true })
+
+    for (const entry of entries) {
+      if (
+        entry.isFile() &&
+        entry.name.toLowerCase().endsWith('.md') &&
+        entry.name.toLowerCase() !== 'index.md'
+      ) {
+        const rawContent = fs.readFileSync(path.join(werkwijzersDir, entry.name), 'utf8')
+        const frontmatter = parseFrontmatter(rawContent)
+        const slug = entry.name.replace(/\.md$/i, '')
+
+        items.push({
+          text: frontmatter.titel ?? formatSlugFallbackTitle(slug),
+          link: `/content/werkwijzers/${slug}`
+        })
+      }
+    }
+  }
+
+  items.sort((a, b) => {
+    return a.text.localeCompare(b.text, 'nl')
+  })
+
+  return [
+    {
+      text: 'Werkwijzers',
+      collapsed: false,
+      items: [
+        { text: 'Overzicht (A-Z)', link: '/content/werkwijzers/' },
+        ...items
+      ]
+    }
+  ]
+}
+
 export default defineConfig({
   base: '/HoGent-DevDocs/',
   title: 'HoGent Development Documents',
@@ -286,6 +411,8 @@ export default defineConfig({
       { text: 'Begrippen (A-Z)', link: '/content/begrippen/' },
       { text: 'Cross-Course', link: '/content/cross-course/' },
       { text: 'Errors Eerste Hulp', link: '/content/errors/' },
+      { text: 'Cheat Sheets', link: '/content/cheatsheets/' },
+      { text: 'Werkwijzers', link: '/content/werkwijzers/' },
       { text: 'Starter-Kits', link: '/content/starter-kits/' }
     ],
     sidebar: {
@@ -303,6 +430,8 @@ export default defineConfig({
         }
       ],
       '/content/errors/': buildCategorySidebar('errors'),
+      '/content/cheatsheets/': buildCheatsheetsSidebar(),
+      '/content/werkwijzers/': buildWerkwijzersSidebar(),
       '/content/starter-kits/': [
         {
           text: 'Semester Starter-Kits',

@@ -32,6 +32,14 @@ features:
     details: Snelle diagnoses, oorzaken en kant-en-klare oplossingen voor compiler-, runtime- en databankfouten.
     link: /content/errors/
     linkText: Zoek een foutmelding
+  - title: Cheat Sheets
+    details: Printvriendelijke spiekbriefjes voor MySQL, Linux CLI, RegEx en Git & GitHub om snel commando's op te zoeken.
+    link: /content/cheatsheets/
+    linkText: Open alle cheat sheets
+  - title: Werkwijzers
+    details: Heldere gidsen rond Agile & Scrum teamwerk, Git-workflows, code reviews en samenwerken op GitHub.
+    link: /content/werkwijzers/
+    linkText: Bekijk de werkwijzers
   - title: Semester Starter-Kits
     details: Kant-en-klare projectstructuren, .gitignore-templates, Docker Compose-basis en checklists voor SEM1 t.e.m. SEM3.
     link: /content/starter-kits/

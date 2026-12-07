@@ -251,6 +251,61 @@ test('Valideer frontmatter en vak-submappen voor alle begrippen en errors', () =
   )
 })
 
+test('Valideer frontmatter voor alle cheat sheets en werkwijzers', () => {
+  const errors = []
+  let checkedFiles = 0
+
+  const sections = [
+    { folder: 'cheatsheets', expectedType: 'cheatsheet' },
+    { folder: 'werkwijzers', expectedType: 'werkwijzer' }
+  ]
+
+  for (const section of sections) {
+    const sectionDir = path.join(CONTENT_ROOT, section.folder)
+    const files = walkMarkdownFiles(sectionDir, { excludeIndex: true })
+
+    for (const file of files) {
+      checkedFiles++
+      const relPath = path.relative(process.cwd(), file)
+      const raw = fs.readFileSync(file, 'utf8')
+      const fm = parseFrontmatter(raw)
+
+      if (fm === null) {
+        errors.push(`${relPath}: Geen geldige YAML frontmatter gevonden.`)
+        continue
+      }
+
+      const type = typeof fm.type === 'string' ? unquote(fm.type) : ''
+      const titel = typeof fm.titel === 'string' ? unquote(fm.titel) : ''
+      const vak = typeof fm.vak === 'string' ? unquote(fm.vak) : ''
+      const semester = typeof fm.semester === 'string' ? unquote(fm.semester) : ''
+
+      if (type !== section.expectedType) {
+        errors.push(`${relPath}: Verwacht type="${section.expectedType}", kreeg "${type || 'ontbreekt'}".`)
+      }
+
+      if (titel === '' || vak === '' || semester === '') {
+        errors.push(`${relPath}: Verplichte velden ontbreken (titel, vak of semester).`)
+      }
+
+      if (semester !== '' && !VALID_SEMESTERS.has(semester)) {
+        errors.push(`${relPath}: Ongeldig semester "${semester}" (moet SEM1, SEM2, SEM3 of SEM4 zijn).`)
+      }
+    }
+  }
+
+  assert.ok(checkedFiles > 0, 'Geen Markdown-bestanden gevonden in src/content/cheatsheets of src/content/werkwijzers.')
+  assert.equal(
+    errors.length,
+    0,
+    `Validatiefouten in cheat sheets of werkwijzers:\n${errors
+      .map((err) => {
+        return ` - ${err}`
+      })
+      .join('\n')}`
+  )
+})
+
 test('Valideer gerelateerde_vakken tegen geldige vakcodes en bestaande vakmappen', () => {
   const existingCourseFolders = getExistingCourseFolders()
   const markdownFiles = walkMarkdownFiles(SRC_ROOT, { excludeIndex: false })

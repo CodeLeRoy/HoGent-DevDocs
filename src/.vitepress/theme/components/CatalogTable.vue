@@ -54,7 +54,9 @@ const PREFERRED_COURSE_ORDER: readonly string[] = [
   'PRG2',
   'PG2',
   'WEB3',
-  'CLOUD'
+  'CLOUD',
+  'PROJECT',
+  'ALGEMEEN'
 ]
 
 const ALPHABET_LETTERS: readonly string[] = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')
@@ -134,6 +136,14 @@ const itemColumnHeader = computed<string>(() => {
 
   if (normalized === 'errors') {
     return 'Error'
+  }
+
+  if (normalized === 'cheat sheets') {
+    return 'Cheat Sheet'
+  }
+
+  if (normalized === 'werkwijzers') {
+    return 'Werkwijzer'
   }
 
   return 'Titel'

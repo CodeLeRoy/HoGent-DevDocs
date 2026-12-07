@@ -3,7 +3,8 @@ import { computed } from 'vue'
 import { useData, withBase } from 'vitepress'
 import type { SemesterCode } from '../catalogLoader'
 
-type BadgeCategory = 'begrippen' | 'errors'
+type BadgeCategory = 'begrippen' | 'errors' | 'cheatsheets' | 'werkwijzers'
+type EntryType = 'begrip' | 'error' | 'cheatsheet' | 'werkwijzer'
 
 const SEMESTER_LABELS: Readonly<Record<SemesterCode, string>> = {
   SEM1: 'Semester 1',
@@ -13,6 +14,21 @@ const SEMESTER_LABELS: Readonly<Record<SemesterCode, string>> = {
 }
 
 const VALID_SEMESTERS = new Set<SemesterCode>(['SEM1', 'SEM2', 'SEM3', 'SEM4'])
+const VALID_ENTRY_TYPES = new Set<EntryType>(['begrip', 'error', 'cheatsheet', 'werkwijzer'])
+
+const CATEGORY_TO_ENTRY_TYPE: Readonly<Record<BadgeCategory, EntryType>> = {
+  begrippen: 'begrip',
+  errors: 'error',
+  cheatsheets: 'cheatsheet',
+  werkwijzers: 'werkwijzer'
+}
+
+const ENTRY_TYPE_LABELS: Readonly<Record<EntryType, string>> = {
+  begrip: 'Begrip',
+  error: 'Error',
+  cheatsheet: 'Cheat Sheet',
+  werkwijzer: 'Werkwijzer'
+}
 
 const COURSE_TO_SEMESTER: Readonly<Record<string, SemesterCode>> = {
   PRGB: 'SEM1',
@@ -35,7 +51,9 @@ const { frontmatter, page } = useData()
 
 const pathInfo = computed<{ category: BadgeCategory; folder: string } | null>(() => {
   const relativePath = page.value.relativePath.replace(/\\/g, '/')
-  const match = relativePath.match(/^content\/(begrippen|errors)\/([^/]+)\/([^/]+)\.md$/i)
+  const match = relativePath.match(
+    /^content\/(begrippen|errors|cheatsheets|werkwijzers)\/(?:([^/]+)\/)?([^/]+)\.md$/i
+  )
 
   if (match === null) {
     return null
@@ -48,7 +66,7 @@ const pathInfo = computed<{ category: BadgeCategory; folder: string } | null>(()
 
   return {
     category: match[1].toLowerCase() as BadgeCategory,
-    folder: match[2]
+    folder: match[2] ?? ''
   }
 })
 
@@ -56,21 +74,34 @@ const shouldRender = computed<boolean>(() => {
   return pathInfo.value !== null
 })
 
-const entryType = computed<'begrip' | 'error'>(() => {
-  return pathInfo.value?.category === 'errors' ? 'error' : 'begrip'
+const entryType = computed<EntryType>(() => {
+  const rawType = frontmatter.value.type
+
+  if (typeof rawType === 'string') {
+    const normalized = rawType.trim().toLowerCase()
+    if (VALID_ENTRY_TYPES.has(normalized as EntryType)) {
+      return normalized as EntryType
+    }
+  }
+
+  if (pathInfo.value !== null) {
+    return CATEGORY_TO_ENTRY_TYPE[pathInfo.value.category]
+  }
+
+  return 'begrip'
 })
 
 const categoryLabel = computed<string>(() => {
-  if (pathInfo.value === null) {
-    return ''
-  }
+  return ENTRY_TYPE_LABELS[entryType.value]
+})
 
-  return pathInfo.value.category === 'errors' ? 'Error' : 'Begrip'
+const categoryBadgeClass = computed<string>(() => {
+  return `badge-category-${entryType.value}`
 })
 
 const categoryOverviewUrl = computed<string>(() => {
   if (pathInfo.value === null) {
-    return '/'
+    return withBase('/')
   }
 
   return withBase(`/content/${pathInfo.value.category}/`)
@@ -134,14 +165,28 @@ const relatedCourses = computed<string[]>(() => {
   return []
 })
 
-const buildOverviewFilterUrl = (paramName: 'vak' | 'semester', value: string): string => {
-  if (pathInfo.value === null) {
+const buildOverviewFilterUrl = (
+  paramName: 'vak' | 'semester',
+  value: string,
+  targetCategory?: BadgeCategory
+): string => {
+  const category = targetCategory ?? pathInfo.value?.category
+
+  if (category === undefined) {
     return withBase('/')
   }
 
   const encoded = encodeURIComponent(value)
-  return withBase(`/content/${pathInfo.value.category}/?${paramName}=${encoded}`)
+  return withBase(`/content/${category}/?${paramName}=${encoded}`)
 }
+
+const relatedTargetCategory = computed<BadgeCategory>(() => {
+  if (pathInfo.value?.category === 'errors') {
+    return 'errors'
+  }
+
+  return 'begrippen'
+})
 </script>
 
 <template>
@@ -155,7 +200,7 @@ const buildOverviewFilterUrl = (paramName: 'vak' | 'semester', value: string): s
       <a
         :href="categoryOverviewUrl"
         class="page-badge"
-        :class="pathInfo?.category === 'errors' ? 'badge-category-error' : 'badge-category-begrip'"
+        :class="categoryBadgeClass"
       >
         {{ categoryLabel }}
       </a>
@@ -182,7 +227,7 @@ const buildOverviewFilterUrl = (paramName: 'vak' | 'semester', value: string): s
       <a
         v-for="related in relatedCourses"
         :key="related"
-        :href="buildOverviewFilterUrl('vak', related)"
+        :href="buildOverviewFilterUrl('vak', related, relatedTargetCategory)"
         class="page-badge badge-related"
         :title="`Filter overzicht op ${related}`"
       >
@@ -251,6 +296,24 @@ const buildOverviewFilterUrl = (paramName: 'vak' | 'semester', value: string): s
 }
 
 .badge-category-error:hover {
+  opacity: 0.9;
+}
+
+.badge-category-cheatsheet {
+  background-color: var(--hogent-cyan);
+  color: #ffffff;
+}
+
+.badge-category-cheatsheet:hover {
+  opacity: 0.9;
+}
+
+.badge-category-werkwijzer {
+  background-color: var(--hogent-indigo);
+  color: #ffffff;
+}
+
+.badge-category-werkwijzer:hover {
   opacity: 0.9;
 }
 
