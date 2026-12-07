@@ -26,3 +26,9 @@ Thumbs.db
 .agent/
 GEMINI.md
 RULES.md
+
+# Lokale AI- en editorconfiguratie
+.gemini/
+.agent/
+GEMINI.md
+RULES.md
