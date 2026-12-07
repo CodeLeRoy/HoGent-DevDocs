@@ -55,10 +55,6 @@ features:
     </a>
   </div>
 
-  <div class="home-section-header">
-    <h2>Snel naar jouw semester</h2>
-    <p>Spring direct naar de gefilterde begrippenlijst voor jouw opleidingsonderdelen.</p>
-  </div>
 
   <div class="home-semester-grid">
     <a
