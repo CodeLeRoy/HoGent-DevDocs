@@ -1,2 +1,15 @@
-# Automatische review-toewijzing voor alle Pull Requests in HoGent-DevDocs
+# Automatische review-toewijzing voor HoGent-DevDocs
+# Maintainer is eigenaar van alle website-, configuratie-, test- en workflowbestanden.
 * @CodeLeRoy
+
+# ------------------------------------------------------------------------------
+# Lectoren voor inhoudelijke review onder src/content/
+# Voeg GitHub-gebruikersnamen van betrokken lectoren toe om automatisch reviews
+# toe te wijzen per opleidingsonderdeel of voor de volledige kennisbank-inhoud:
+#
+# /src/content/                      @CodeLeRoy @lector-gebruikersnaam
+# /src/content/begrippen/db/         @CodeLeRoy @lector-db
+# /src/content/errors/db/            @CodeLeRoy @lector-db
+# /src/content/begrippen/prgb/       @CodeLeRoy @lector-prgb
+# /src/content/errors/prgb/          @CodeLeRoy @lector-prgb
+# ------------------------------------------------------------------------------

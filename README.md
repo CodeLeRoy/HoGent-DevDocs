@@ -16,3 +16,9 @@
 | `docs/` | Software-architectuur van dit project (Use Cases, C4-model, UI/UX Design System) |
 | `docs/werkwijzers/` | Teamafspraken, Git/GitHub workflow & naamgevingsconventies |
 | `tests/` | Geautomatiseerde validatietests op schema's en links |
+
+---
+
+## Bijdragen
+
+Wil je als medestudent of lector een begrip, error, cheat sheet of correctie aanleveren? Lees eerst de uitgebreide bijdrage-handleiding in [CONTRIBUTING.md](./CONTRIBUTING.md) of dien direct een voorstel in via [GitHub Issues](https://github.com/CodeLeRoy/HoGent-DevDocs/issues/new/choose).

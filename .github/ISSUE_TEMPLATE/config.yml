@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 📖 Architectuur & Projectregels (RULES.md)
-    url: ../blob/main/RULES.md
-    about: Bekijk eerst de geldende architectuur-, codeer- en documentatiestandaarden van dit project.
-  - name: 🧭 Agile & GitHub Werkwijzers (/docs)
+  - name: Bijdrage-handleiding (CONTRIBUTING.md)
+    url: ../blob/main/CONTRIBUTING.md
+    about: Lees eerst de richtlijnen voor studenten en lectoren (toegestane mappen, YAML-frontmatter en reviewproces).
+  - name: Architectuur & Projectdocumentatie (/docs)
     url: ../tree/main/docs
-    about: Raadpleeg de afspraken rondom branching, commits en vertical slices in de docs-map.
+    about: Raadpleeg het C4-model, de use cases en de projectafspraken in de docs-map.
