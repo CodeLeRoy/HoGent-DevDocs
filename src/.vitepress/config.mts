@@ -293,7 +293,19 @@ export default defineConfig({
           ]
         }
       ],
-      '/content/errors/': buildCategorySidebar('errors')
+      '/content/errors/': buildCategorySidebar('errors'),
+      '/content/starter-kits/': [
+        {
+          text: 'Semester Starter-Kits',
+          collapsed: false,
+          items: [
+            { text: 'Overzicht & Algemene Setup', link: '/content/starter-kits/' },
+            { text: 'Semester 1 (SEM1)', link: '/content/starter-kits/sem1-starter-kit' },
+            { text: 'Semester 2 (SEM2)', link: '/content/starter-kits/sem2-starter-kit' },
+            { text: 'Semester 3 (SEM3)', link: '/content/starter-kits/sem3-starter-kit' }
+          ]
+        }
+      ]
     },
     socialLinks: [
       { icon: 'github', link: 'https://github.com/' }
