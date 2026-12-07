@@ -7,7 +7,7 @@ hero:
   tagline: "Eén centrale kennisbank voor begrippen, cross-course conventies en eerste hulp bij errors."
   actions:
     - theme: brand
-      text: S1 Begrippenlijst (A-Z)
+      text: SEM1 Begrippenlijst (A-Z)
       link: /content/begrippen/
     - theme: alt
       text: Cross-Course Regels

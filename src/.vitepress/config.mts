@@ -1,6 +1,7 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
+  base: '/HoGent-DevDocs/',
   title: 'HoGent DevDocs',
   description: 'Kennisbank Graduaat Programmeren — HoGent',
   lang: 'nl-BE',
