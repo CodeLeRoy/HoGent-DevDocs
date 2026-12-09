@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { computed, onMounted, ref, useId, watch } from 'vue'
-import { useRoute, withBase } from 'vitepress'
+import { computed, onMounted, onUnmounted, ref, useId, watch } from 'vue'
+import { useRoute, useRouter, withBase } from 'vitepress'
 import type { ContentItem, SemesterCode } from '../catalogLoader'
 
 interface CatalogTableProps {
@@ -67,23 +67,38 @@ const selectedLetter = ref<string | 'ALL'>('ALL')
 const searchQuery = ref<string>('')
 
 const route = useRoute()
+const router = useRouter()
 
 const VALID_SEMESTER_CODES = new Set<SemesterCode>(['SEM1', 'SEM2', 'SEM3', 'SEM4'])
 
-const applyQueryParametersFromUrl = (): void => {
+const applyQueryParametersFromUrl = (targetUrl?: string): void => {
   if (typeof window === 'undefined') {
     return
   }
 
-  const params = new URLSearchParams(window.location.search)
+  const searchString =
+    targetUrl !== undefined
+      ? new URL(targetUrl, window.location.origin).search
+      : window.location.search
+
+  const params = new URLSearchParams(searchString)
   const semesterParam = params.get('semester')?.trim().toUpperCase()
   const courseParam = params.get('vak')?.trim()
+
+  if (semesterParam === undefined && courseParam === undefined) {
+    selectedSemester.value = 'ALL'
+    selectedCourse.value = 'ALL'
+    selectedLetter.value = 'ALL'
+    return
+  }
 
   if (
     semesterParam !== undefined &&
     VALID_SEMESTER_CODES.has(semesterParam as SemesterCode)
   ) {
     selectedSemester.value = semesterParam as SemesterCode
+  } else {
+    selectedSemester.value = 'ALL'
   }
 
   if (courseParam !== undefined && courseParam !== '') {
@@ -94,14 +109,43 @@ const applyQueryParametersFromUrl = (): void => {
 
     if (hasExactCourse) {
       selectedCourse.value = normalizedCourse
+      searchQuery.value = ''
     } else {
+      selectedCourse.value = 'ALL'
       searchQuery.value = courseParam
     }
+  } else {
+    selectedCourse.value = 'ALL'
   }
+
+  selectedLetter.value = 'ALL'
 }
+
+const handlePopState = (): void => {
+  applyQueryParametersFromUrl()
+}
+
+let previousAfterRouteChange: ((to: string) => unknown) | undefined
 
 onMounted(() => {
   applyQueryParametersFromUrl()
+  window.addEventListener('popstate', handlePopState)
+
+  previousAfterRouteChange = router.onAfterRouteChange
+  router.onAfterRouteChange = (to: string) => {
+    if (previousAfterRouteChange !== undefined) {
+      previousAfterRouteChange(to)
+    }
+    applyQueryParametersFromUrl(to)
+  }
+})
+
+onUnmounted(() => {
+  if (typeof window !== 'undefined') {
+    window.removeEventListener('popstate', handlePopState)
+  }
+
+  router.onAfterRouteChange = previousAfterRouteChange
 })
 
 watch(

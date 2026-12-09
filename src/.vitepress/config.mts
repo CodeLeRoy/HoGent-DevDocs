@@ -18,6 +18,11 @@ interface SemesterDefinition {
   preferredCourses: readonly string[]
 }
 
+interface CourseSummary {
+  code: string
+  count: number
+}
+
 interface CourseSidebarGroup {
   code: string
   items: DefaultTheme.SidebarItem[]
@@ -130,11 +135,10 @@ const resolveSemesterCode = (
   return 'SEM4'
 }
 
-const readCourseGroup = (
-  category: CategoryName,
+const readCourseSummary = (
   courseFolderName: string,
   courseDirPath: string
-): { semesterCode: SemesterCode; group: CourseSidebarGroup } | null => {
+): { semesterCode: SemesterCode; summary: CourseSummary } | null => {
   const entries = fs.readdirSync(courseDirPath, { withFileTypes: true })
   const markdownFiles = entries.filter((entry) => {
     return (
@@ -149,42 +153,32 @@ const readCourseGroup = (
   }
 
   const courseCode = courseFolderName.toUpperCase()
-  const courseFolderLower = courseFolderName.toLowerCase()
   let detectedSemester: string | undefined
 
-  const items = markdownFiles.map((fileEntry) => {
+  for (const fileEntry of markdownFiles) {
     const fullPath = path.join(courseDirPath, fileEntry.name)
     const rawContent = fs.readFileSync(fullPath, 'utf8')
     const frontmatter = parseFrontmatter(rawContent)
-    const slug = fileEntry.name.replace(/\.md$/i, '')
 
-    if (detectedSemester === undefined && frontmatter.semester !== undefined) {
+    if (frontmatter.semester !== undefined) {
       detectedSemester = frontmatter.semester
+      break
     }
-
-    return {
-      text: frontmatter.titel ?? formatSlugFallbackTitle(slug),
-      link: `/content/${category}/${courseFolderLower}/${slug}`
-    }
-  })
-
-  items.sort((a, b) => {
-    return a.text.localeCompare(b.text, 'nl')
-  })
+  }
 
   return {
     semesterCode: resolveSemesterCode(courseCode, detectedSemester),
-    group: {
+    summary: {
       code: courseCode,
-      items
+      count: markdownFiles.length
     }
   }
 }
 
-const sortCoursesForSemester = (
-  courses: CourseSidebarGroup[],
+const sortCoursesForSemester = <T extends { code: string }>(
+  courses: T[],
   preferredOrder: readonly string[]
-): CourseSidebarGroup[] => {
+): T[] => {
   return [...courses].sort((a, b) => {
     const indexA = preferredOrder.indexOf(a.code)
     const indexB = preferredOrder.indexOf(b.code)
@@ -207,7 +201,7 @@ const sortCoursesForSemester = (
 
 const buildCategorySidebar = (category: CategoryName): DefaultTheme.SidebarItem[] => {
   const categoryDir = path.join(CONTENT_ROOT, category)
-  const coursesBySemester = new Map<SemesterCode, CourseSidebarGroup[]>([
+  const coursesBySemester = new Map<SemesterCode, CourseSummary[]>([
     ['SEM1', []],
     ['SEM2', []],
     ['SEM3', []],
@@ -223,17 +217,30 @@ const buildCategorySidebar = (category: CategoryName): DefaultTheme.SidebarItem[
 
     for (const subdirectory of subdirectories) {
       const courseDirPath = path.join(categoryDir, subdirectory.name)
-      const result = readCourseGroup(category, subdirectory.name, courseDirPath)
+      const result = readCourseSummary(subdirectory.name, courseDirPath)
 
       if (result === null) {
         continue
       }
 
-      coursesBySemester.get(result.semesterCode)?.push(result.group)
+      coursesBySemester.get(result.semesterCode)?.push(result.summary)
     }
   }
 
-  return SEMESTERS.map((semester) => {
+  const overviewGroup: DefaultTheme.SidebarItem =
+    category === 'begrippen'
+      ? {
+          text: 'Begrippen (A-Z)',
+          collapsed: false,
+          items: [{ text: 'Alle begrippen doorzoeken', link: '/content/begrippen/' }]
+        }
+      : {
+          text: 'Errors Eerste Hulp',
+          collapsed: false,
+          items: [{ text: 'Alle errors doorzoeken', link: '/content/errors/' }]
+        }
+
+  const semesterGroups: DefaultTheme.SidebarItem[] = SEMESTERS.map((semester) => {
     const semesterCourses = coursesBySemester.get(semester.code) ?? []
     const sortedCourses = sortCoursesForSemester(
       semesterCourses,
@@ -244,9 +251,8 @@ const buildCategorySidebar = (category: CategoryName): DefaultTheme.SidebarItem[
       sortedCourses.length > 0
         ? sortedCourses.map((course) => {
             return {
-              text: course.code,
-              collapsed: true,
-              items: course.items
+              text: `${course.code} (${course.count})`,
+              link: `/content/${category}/?vak=${course.code}`
             }
           })
         : [
@@ -262,6 +268,8 @@ const buildCategorySidebar = (category: CategoryName): DefaultTheme.SidebarItem[
       items
     }
   })
+
+  return [overviewGroup, ...semesterGroups]
 }
 
 const buildCheatsheetsSidebar = (): DefaultTheme.SidebarItem[] => {
@@ -394,6 +402,17 @@ export default defineConfig({
   cleanUrls: true,
   router: {
     prefetchLinks: false
+  },
+  transformPageData: (pageData) => {
+    const normalizedPath = pageData.relativePath.replace(/\\/g, '/')
+    const isCatalogEntry =
+      /^content\/(begrippen|errors)\/[^/]+\/[^/]+\.md$/i.test(normalizedPath) &&
+      !normalizedPath.toLowerCase().endsWith('/index.md')
+
+    if (isCatalogEntry) {
+      pageData.frontmatter.prev = false
+      pageData.frontmatter.next = false
+    }
   },
   title: 'HoGent Development Documents',
   description: 'Kennisbank Graduaat Programmeren — HoGent',

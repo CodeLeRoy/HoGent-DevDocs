@@ -99,6 +99,21 @@ const categoryBadgeClass = computed<string>(() => {
   return `badge-category-${entryType.value}`
 })
 
+const OVERVIEW_BACK_LABELS: Readonly<Record<BadgeCategory, string>> = {
+  begrippen: 'Terug naar Begrippenlijst (A-Z)',
+  errors: 'Terug naar Errors Eerste Hulp',
+  cheatsheets: 'Terug naar Cheat Sheets (A-Z)',
+  werkwijzers: 'Terug naar Werkwijzers (A-Z)'
+}
+
+const backToOverviewLabel = computed<string>(() => {
+  if (pathInfo.value === null) {
+    return ''
+  }
+
+  return OVERVIEW_BACK_LABELS[pathInfo.value.category]
+})
+
 const categoryOverviewUrl = computed<string>(() => {
   if (pathInfo.value === null) {
     return withBase('/')
@@ -196,6 +211,10 @@ const relatedTargetCategory = computed<BadgeCategory>(() => {
     :data-entry-type="entryType"
     aria-label="Pagina-metadata"
   >
+    <a :href="categoryOverviewUrl" class="page-back-link">
+      ← {{ backToOverviewLabel }}
+    </a>
+
     <div class="page-badges-primary">
       <a
         :href="categoryOverviewUrl"
@@ -245,6 +264,20 @@ const relatedTargetCategory = computed<BadgeCategory>(() => {
   margin-bottom: 1.25rem;
   padding-bottom: 0.9rem;
   border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.page-back-link {
+  align-self: flex-start;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--vp-c-text-2);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.page-back-link:hover {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
 }
 
 .page-badges-primary,
