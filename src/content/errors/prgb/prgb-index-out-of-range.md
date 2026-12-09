@@ -20,13 +20,13 @@ Zorg dat de index altijd strikt kleiner is dan `.Length` en groter dan of gelijk
 ```csharp
 string[] dagen = { "ma", "di", "wo", "do", "vr" };
 
-// ❌ FOUT: dagen.Length is 5, dus index 5 bestaat niet (crasht met IndexOutOfRangeException)
+// FOUT: dagen.Length is 5, dus index 5 bestaat niet (crasht met IndexOutOfRangeException)
 for (int i = 0; i <= dagen.Length; i++)
 {
     Console.WriteLine(dagen[i]);
 }
 
-// ✅ GOED: gebruik de strikte kleiner-dan operator (<)
+// GOED: gebruik de strikte kleiner-dan operator (<)
 for (int i = 0; i < dagen.Length; i++)
 {
     Console.WriteLine(dagen[i]);

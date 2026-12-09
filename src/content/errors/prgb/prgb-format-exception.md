@@ -21,10 +21,10 @@ Gebruik nooit blind `int.Parse()` op ongevalideerde gebruikersinvoer; gebruik al
 Console.Write("Geef uw leeftijd op: ");
 string input = Console.ReadLine();
 
-// ❌ FOUT: crasht als de gebruiker per ongeluk "twaalf" of niets intikt
+// FOUT: crasht als de gebruiker per ongeluk "twaalf" of niets intikt
 int leeftijd = int.Parse(input);
 
-// ✅ GOED: robuust opvangen zonder crash via TryParse
+// GOED: robuust opvangen zonder crash via TryParse
 if (int.TryParse(input, out int geldigeLeeftijd))
 {
     Console.WriteLine($"Leeftijd: {geldigeLeeftijd}");

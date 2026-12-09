@@ -18,13 +18,13 @@ Zonder instructies bootsen mobiele browsers een breed computerscherm na (meestal
 Voeg altijd de viewport meta-tag toe als direct kind van het `<head>`-element.
 
 ```html
-<!-- ❌ FOUT: Geen viewport configuratie in <head> -->
+<!-- FOUT: Geen viewport configuratie in <head> -->
 <head>
   <meta charset="utf-8">
   <title>Mijn Pagina</title>
 </head>
 
-<!-- ✅ GOED: Virtuele viewport afgestemd op apparaatbreedte -->
+<!-- GOED: Virtuele viewport afgestemd op apparaatbreedte -->
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">

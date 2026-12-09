@@ -18,7 +18,7 @@ Een element met `position: absolute` zoekt omhoog in de HTML-structuur naar de d
 Zet `position: relative` op het ouder-element dat als ankerpunt moet dienen.
 
 ```html
-<!-- ❌ FOUT: .card heeft geen positionering; .badge zweeft in de hoek van het browservenster -->
+<!-- FOUT: .card heeft geen positionering; .badge zweeft in de hoek van het browservenster -->
 <style>
   .card { width: 300px; margin: 20px auto; }
   .badge { position: absolute; top: 0; right: 0; }
@@ -28,7 +28,7 @@ Zet `position: relative` op het ouder-element dat als ankerpunt moet dienen.
   <h3>Producttitel</h3>
 </div>
 
-<!-- ✅ GOED: .card is position: relative en fungeert als referentiekader -->
+<!-- GOED: .card is position: relative en fungeert als referentiekader -->
 <style>
   .card { position: relative; width: 300px; margin: 20px auto; }
   .badge { position: absolute; top: 0; right: 0; }

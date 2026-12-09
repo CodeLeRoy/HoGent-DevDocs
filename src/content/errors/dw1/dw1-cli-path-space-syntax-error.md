@@ -18,11 +18,11 @@ Zowel in Windows CMD als in Linux Bash fungeert een spatie standaard als scheidi
 Plaats paden en bestandsnamen met spaties altijd tussen dubbele aanhalingstekens (`"..."`).
 
 ```cmd
-:: ❌ Fout: spatie splitst het commando in twee argumenten
+:: Fout: spatie splitst het commando in twee argumenten
 cd C:\Program Files\Git
 type C:\Mijn Documenten\info.txt
 
-:: ✅ Goed: omsluit het pad met dubbele aanhalingstekens
+:: Goed: omsluit het pad met dubbele aanhalingstekens
 cd "C:\Program Files\Git"
 type "C:\Mijn Documenten\info.txt"
 ```

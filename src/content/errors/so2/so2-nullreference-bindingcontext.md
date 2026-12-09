@@ -17,7 +17,7 @@ In .NET MAUI worden bindings in XAML geëvalueerd tegen de `BindingContext` van 
 ### Hoe los je het meteen op?
 Zorg dat het ViewModel via de constructor van de View wordt geïnjecteerd en expliciet wordt toegekend aan `BindingContext = vm;` na `InitializeComponent()`.
 
-**❌ Fout (code-behind vergeet BindingContext te koppelen):**
+**Fout (code-behind vergeet BindingContext te koppelen):**
 ```csharp
 public partial class KasteelView : ContentPage
 {
@@ -29,7 +29,7 @@ public partial class KasteelView : ContentPage
 }
 ```
 
-**✅ Goed (BindingContext correct ingesteld):**
+**Goed (BindingContext correct ingesteld):**
 ```csharp
 public partial class KasteelView : ContentPage
 {

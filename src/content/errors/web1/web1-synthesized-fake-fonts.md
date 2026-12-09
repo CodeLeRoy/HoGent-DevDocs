@@ -18,13 +18,13 @@ Wanneer een extern lettertype wordt ingeladen via `@font-face` voor alleen het n
 Koppel voor elk gewicht en elke stijl een afzonderlijke `@font-face` regel aan dezelfde `font-family` naam, met de correcte `font-weight` en `font-style`.
 
 ```css
-/* ❌ FOUT: Enkel normaal gewicht gedefinieerd; bold wordt lelijk gesynthetiseerd */
+/* FOUT: Enkel normaal gewicht gedefinieerd; bold wordt lelijk gesynthetiseerd */
 @font-face {
   font-family: 'Roboto';
   src: url('fonts/roboto-regular.woff') format('woff');
 }
 
-/* ✅ GOED: Echte bold variant gekoppeld onder dezelfde font-family */
+/* GOED: Echte bold variant gekoppeld onder dezelfde font-family */
 @font-face {
   font-family: 'Roboto';
   src: url('fonts/roboto-regular.woff') format('woff');

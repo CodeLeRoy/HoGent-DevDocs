@@ -22,9 +22,9 @@ const verwerkKlik = () => {
     console.log("Geklikt!");
 };
 
-// ❌ FOUT: Functie wordt direct aangeroepen bij setup, klik doet niks
+// FOUT: Functie wordt direct aangeroepen bij setup, klik doet niks
 knop.addEventListener("click", verwerkKlik());
 
-// ✅ GOED: Enkel de referentie doorgeven
+// GOED: Enkel de referentie doorgeven
 knop.addEventListener("click", verwerkKlik);
 ```

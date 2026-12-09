@@ -23,11 +23,11 @@ class Persoon
     public string Naam { get; set; }
 }
 
-// ❌ FOUT: p wijst nergens naar (null), p.Naam crasht tijdens runtime
+// FOUT: p wijst nergens naar (null), p.Naam crasht tijdens runtime
 Persoon p = null;
 Console.WriteLine(p.Naam);
 
-// ✅ GOED: instantieer het object eerst met new
+// GOED: instantieer het object eerst met new
 Persoon p = new Persoon();
 p.Naam = "Jan";
 Console.WriteLine(p.Naam);

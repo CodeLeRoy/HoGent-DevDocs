@@ -18,10 +18,10 @@ In test-driven development (TDD) en binnen de opgaven van PRG1 wordt geëist dat
 Bouw expliciete guard clauses in binnen de constructor of de property-setter van de domeinklasse en gooi exact de gedefinieerde custom exception.
 
 ```csharp
-// ❌ FOUT: Auto-property accepteert ongeldige waarden zonder controle
+// FOUT: Auto-property accepteert ongeldige waarden zonder controle
 public int Id { get; set; }
 
-// ✅ GOED: Valideer de waarde en gooi de gevraagde custom exception
+// GOED: Valideer de waarde en gooi de gevraagde custom exception
 private int id;
 public int Id
 {

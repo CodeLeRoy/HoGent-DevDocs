@@ -18,14 +18,14 @@ Wanneer je met `map()` een verzameling data omzet naar JSX-elementen, heeft Reac
 Ken aan het buitenste JSX-element binnen de `map()`-callback altijd een persistente, unieke identificatie toe uit het datamodel (zoals een databank-id).
 
 ```typescript
-// ❌ FOUT: ontbrekende key of array-index als sleutel
+// FOUT: ontbrekende key of array-index als sleutel
 <ul>
   {movies.map((movie, index) => (
     <li key={index}>{movie.title}</li>
   ))}
 </ul>
 
-// ✅ GOED: unieke, stabiele id van het record als key
+// GOED: unieke, stabiele id van het record als key
 <ul>
   {movies.map((movie) => (
     <li key={movie.id}>{movie.title}</li>

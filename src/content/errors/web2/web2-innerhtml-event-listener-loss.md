@@ -20,9 +20,9 @@ Gebruik `insertAdjacentHTML("beforeend", ...)` om nieuwe HTML toe te voegen zond
 ```javascript
 const lijst = document.querySelector("#ingrediënten");
 
-// ❌ FOUT: Vernietigt en herbouwt alle <li>'s; bestaande click-listeners gaan verloren!
+// FOUT: Vernietigt en herbouwt alle <li>'s; bestaande click-listeners gaan verloren!
 lijst.innerHTML += "<li>Kaas</li>";
 
-// ✅ GOED: Voegt het element toe met behoud van bestaande DOM-nodes en listeners
+// GOED: Voegt het element toe met behoud van bestaande DOM-nodes en listeners
 lijst.insertAdjacentHTML("beforeend", "<li>Kaas</li>");
 ```

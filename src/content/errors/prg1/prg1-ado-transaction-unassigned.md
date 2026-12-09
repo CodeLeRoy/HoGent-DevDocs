@@ -18,13 +18,13 @@ Wanneer je via `connection.BeginTransaction()` een lokale databanktransactie sta
 Koppel na het starten van de transactie het transactie-object altijd expliciet toe aan de `Transaction`-property van **elk** `SqlCommand` dat binnen die scope draait, en vergeet niet `transaction.Rollback()` in een `catch`-blok aan te roepen.
 
 ```csharp
-// ❌ FOUT: Het commando is niet gekoppeld aan de actieve transactie
+// FOUT: Het commando is niet gekoppeld aan de actieve transactie
 SqlTransaction transaction = connection.BeginTransaction();
 SqlCommand cmd = connection.CreateCommand();
 cmd.CommandText = "INSERT INTO student (naam) VALUES (@naam)";
-cmd.ExecuteNonQuery(); // 💥 CRASH: InvalidOperationException!
+cmd.ExecuteNonQuery(); // CRASH: InvalidOperationException!
 
-// ✅ GOED: Koppel de transactie expliciet aan het commando
+// GOED: Koppel de transactie expliciet aan het commando
 SqlTransaction transaction = connection.BeginTransaction();
 SqlCommand cmd = connection.CreateCommand();
 cmd.Transaction = transaction; // Transactie toegekend!

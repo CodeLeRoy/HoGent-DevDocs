@@ -17,7 +17,7 @@ Studenten zetten soms de `U` (Uniek) tag voor een Foreign Key in een child-tabel
 ### Hoe los je het meteen op?
 Verwijder de `U`-modifier van foreign keys bij 1:M-relaties. Gebruik `U` uitsluitend voor unieke data zoals een rijksregisternummer, username of e-mailadres.
 
-❌ **Fout:**
+**Fout:**
 ```text
 Entiteit Comment:
 - PK* CommentID
@@ -25,7 +25,7 @@ Entiteit Comment:
 - U FK* PostID       <-- FOUT: Blokkeert meerdere comments per post!
 ```
 
-✅ **Goed:**
+**Goed:**
 ```text
 Entiteit Comment:
 - PK* CommentID

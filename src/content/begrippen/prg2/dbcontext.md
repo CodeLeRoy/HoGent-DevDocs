@@ -11,7 +11,7 @@ tags: ["ef-core", "orm", "database"]
 
 # DbContext
 
-*De centrale klasse binnen Entity Framework Core die de sessie met de database vertegenwoordigt. Het beheert databaseconnecties, houdt wijzigingen aan entiteiten bij (change tracking) en mapt C#-objecten naar tabellen via `` `DbSet<T>` ``.*
+*De centrale klasse binnen Entity Framework Core die de sessie met de database vertegenwoordigt. Het beheert databaseconnecties, houdt wijzigingen aan entiteiten bij (change tracking) en mapt C#-objecten naar tabellen via `DbSet<T>`.*
 
 ### Over de vakken heen
 In een **ERD** modelleer je entiteiten en relaties; in EF Core vertaalt `DbContext` dit complete schema naar C#-code en genereert het automatisch de bijbehorende SQL-commando's.

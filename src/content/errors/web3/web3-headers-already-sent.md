@@ -18,7 +18,7 @@ In Express mag je per inkomend HTTP-request exact één response terugsturen naa
 Voeg altijd direct een `return` toe vóór of na het versturen van een vroege response, zodat de JavaScript-functie onmiddellijk stopt.
 
 ```typescript
-// ❌ FOUT: code loopt door na de if en stuurt twee responses
+// FOUT: code loopt door na de if en stuurt twee responses
 app.post('/api/events', (req, res, next) => {
   if (!req.body.title) {
     res.status(400).json({ message: 'Titel is verplicht' });
@@ -27,7 +27,7 @@ app.post('/api/events', (req, res, next) => {
   res.status(201).json({ message: 'Aangemaakt' });
 });
 
-// ✅ GOED: return stopt verdere executie direct
+// GOED: return stopt verdere executie direct
 app.post('/api/events', (req, res, next) => {
   if (!req.body.title) {
     res.status(400).json({ message: 'Titel is verplicht' });

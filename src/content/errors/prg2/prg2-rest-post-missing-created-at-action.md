@@ -18,7 +18,7 @@ Volgens de REST-standaarden moet een succesvol `POST`-verzoek dat een nieuwe res
 Gebruik `CreatedAtAction()` in ASP.NET Core, verwijs naar de overeenkomstige `GetById`-methode en geef het id-parameterobject en de body mee.
 
 ```csharp
-// ❌ FOUT: Gewone Ok() zonder 201 Created statuscode of Location header
+// FOUT: Gewone Ok() zonder 201 Created statuscode of Location header
 [HttpPost]
 public async Task<ActionResult> Create(CreateCustomerDto dto)
 {
@@ -26,7 +26,7 @@ public async Task<ActionResult> Create(CreateCustomerDto dto)
     return Ok(created);
 }
 
-// ✅ GOED: Conforme RESTful implementatie met CreatedAtAction
+// GOED: Conforme RESTful implementatie met CreatedAtAction
 [HttpPost]
 public async Task<ActionResult<CustomerDto>> Create(CreateCustomerDto dto)
 {

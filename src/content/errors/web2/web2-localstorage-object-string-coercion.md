@@ -20,10 +20,10 @@ Serialiseer complexe objecten en arrays altijd met `JSON.stringify()` vóór ops
 ```javascript
 const instellingen = { thema: "donker", score: 100 };
 
-// ❌ FOUT: Slaat "[object Object]" op in de browseropslag
+// FOUT: Slaat "[object Object]" op in de browseropslag
 localStorage.setItem("app.settings", instellingen);
 
-// ✅ GOED: Omzetten naar JSON-string bij bewaren en parsen bij ophalen
+// GOED: Omzetten naar JSON-string bij bewaren en parsen bij ophalen
 localStorage.setItem("app.settings", JSON.stringify(instellingen));
 
 let hersteld = JSON.parse(localStorage.getItem("app.settings"));

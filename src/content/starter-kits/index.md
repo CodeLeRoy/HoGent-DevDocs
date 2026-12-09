@@ -31,7 +31,7 @@ Ongeacht het semester gebruik je in elk project [Git](/content/begrippen/dw1/git
 - [ ] **Git naam en e-mail instellen** (gebruik je HoGent-adres of het e-mailadres gekoppeld aan je GitHub-account):
   ```bash
   git config --global user.name "Voornaam Familienaam"
-  git config --global user.email "voornaam.familienaam@student.hogent.be"
+  git config --global user.email "voornaam.naam@student.hogent.be"
   git config --global init.defaultBranch main
   ```
 - [ ] **Verbinding via SSH of HTTPS:**

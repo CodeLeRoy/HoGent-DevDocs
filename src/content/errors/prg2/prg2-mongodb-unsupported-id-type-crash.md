@@ -18,13 +18,13 @@ MongoDB genereert standaard een 12-byte hexadecimaal `ObjectId` voor het `_id`-v
 Decoreer de identifier-property in C# met `[BsonId]` en `[BsonRepresentation(BsonType.ObjectId)]`.
 
 ```csharp
-// ❌ FOUT: Ontbrekende representatie-instructie voor ObjectId
+// FOUT: Ontbrekende representatie-instructie voor ObjectId
 public class Customer
 {
     public string Id { get; set; } = string.Empty;
 }
 
-// ✅ GOED: Attributen instrueren de driver om ObjectId naar string om te zetten
+// GOED: Attributen instrueren de driver om ObjectId naar string om te zetten
 public class Customer
 {
     [BsonId]

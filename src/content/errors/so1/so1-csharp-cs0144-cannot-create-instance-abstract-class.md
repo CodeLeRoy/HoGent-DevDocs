@@ -17,13 +17,13 @@ Je probeert rechtstreeks een object te instantiëren via het `new`-sleutelwoord 
 ### Hoe los je het meteen op?
 Instantieer altijd een **concrete subklasse** die alle abstracte members volledig implementeert, en ken deze eventueel toe aan een variabele van het abstracte type (subtype polymorfisme).
 
-❌ **Fout:**
+**Fout:**
 ```csharp
 // CS0144: Figuur is abstract en kan niet rechtstreeks worden aangemaakt
 Figuur f = new Figuur(); 
 ```
 
-✅ **Goed:**
+**Goed:**
 ```csharp
 // Instantiëren van de concrete subklasse Cirkel
 Figuur f = new Cirkel(radius: 4.5); 

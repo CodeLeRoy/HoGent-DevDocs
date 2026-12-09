@@ -18,14 +18,14 @@ Het `id`-attribuut van een veld dient uitsluitend voor CSS-styling, JavaScript-D
 Zorg dat elk formulierelement dat data moet verzenden voorzien is van een uniek en semantisch `name`-attribuut.
 
 ```html
-<!-- ❌ FOUT: 'id' koppelt wel het label, maar data bereikt de backend nooit -->
+<!-- FOUT: 'id' koppelt wel het label, maar data bereikt de backend nooit -->
 <form action="/verstuur" method="post">
   <label for="user-email">E-mailadres:</label>
   <input type="email" id="user-email">
   <input type="submit" value="Verzenden">
 </form>
 
-<!-- ✅ GOED: 'name' levert de data-key voor de server -->
+<!-- GOED: 'name' levert de data-key voor de server -->
 <form action="/verstuur" method="post">
   <label for="user-email">E-mailadres:</label>
   <input type="email" id="user-email" name="email">

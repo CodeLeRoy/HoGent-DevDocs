@@ -18,13 +18,13 @@ Bij het aanmaken van een stored procedure, functie of trigger bevat de body meer
 Verander vooraf de instructiedelimiter naar bijvoorbeeld `//` of `$$`, sluit de routine af met die nieuwe delimiter, en zet hem daarna weer terug op `;`.
 
 ```sql
--- ❌ Fout: parser breekt af bij de eerste puntkomma na de SELECT
+-- Fout: parser breekt af bij de eerste puntkomma na de SELECT
 CREATE PROCEDURE GetAllBooks()
 BEGIN
     SELECT * FROM boeken;
 END;
 
--- ✅ Goed: DELIMITER tijdelijk aanpassen
+-- Goed: DELIMITER tijdelijk aanpassen
 DELIMITER //
 CREATE PROCEDURE GetAllBooks()
 BEGIN

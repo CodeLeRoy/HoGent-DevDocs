@@ -18,11 +18,11 @@ De browser voert een gekoppeld JavaScript-bestand meteen uit op het moment dat h
 Plaats alle initialisatiecode, elementselecties en event-koppelingen verplicht in een `setup`-functie en registreer deze op het `window load`-event.
 
 ```javascript
-// ❌ FOUT: Voert direct uit vóór de DOM-tree compleet is opgebouwd
+// FOUT: Voert direct uit vóór de DOM-tree compleet is opgebouwd
 const knop = document.querySelector("#btnStart");
 knop.addEventListener("click", startSpel); // Crasht: knop is null!
 
-// ✅ GOED: Wacht tot het 'load'-event van window afvuurt
+// GOED: Wacht tot het 'load'-event van window afvuurt
 const setup = () => {
     const knop = document.querySelector("#btnStart");
     knop.addEventListener("click", startSpel);

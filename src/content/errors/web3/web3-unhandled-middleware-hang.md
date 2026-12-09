@@ -18,13 +18,13 @@ Express doorloopt de middlewareketen strikt lineair. Iedere middlewarefunctie he
 Zorg dat elk mogelijk codepad in een middlewarefunctie eindigt met `next()` of een expliciete foutafhandeling.
 
 ```typescript
-// ❌ FOUT: requestlogger geeft controle niet door; browser blijft laden
+// FOUT: requestlogger geeft controle niet door; browser blijft laden
 export const requestLogger = (req: Request, res: Response, next: NextFunction) => {
   console.log(`${req.method} ${req.path}`);
   // vergeten: next();
 };
 
-// ✅ GOED: next() geeft het verzoek door aan de volgende middleware/controller
+// GOED: next() geeft het verzoek door aan de volgende middleware/controller
 export const requestLogger = (req: Request, res: Response, next: NextFunction) => {
   console.log(`${req.method} ${req.path}`);
   next();

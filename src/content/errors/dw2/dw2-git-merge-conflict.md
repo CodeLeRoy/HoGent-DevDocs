@@ -22,14 +22,14 @@ Open het conflicterende bestand in een editor, verwijder de conflictmarkers en k
 git status
 
 # 2. Open index.html en los het conflict op:
-# ❌ FOUT (onopgeloste markers laten staan):
+# FOUT (onopgeloste markers laten staan):
 <<<<<<< HEAD
 <h1>HTML and CSS: The Misssing Manual</h1>
 =======
 <h1>CSS3: The Missing Manual</h1>
 >>>>>>> 18eef371b812c9f8a1ba451d135c2520583765bb
 
-# ✅ GOED (markers gewist en tekst samengevoegd/hersteld):
+# GOED (markers gewist en tekst samengevoegd/hersteld):
 <h1>HTML and CSS: The Missing Manual</h1>
 
 # 3. Stage het herstelde bestand en commit de merge

@@ -18,10 +18,10 @@ Dit treedt op wanneer je lokale commits naar GitHub wilt sturen via `git push`, 
 Haal altijd eerst de meest recente wijzigingen op via `git pull` (eventueel met `--no-rebase` als Git daarom vraagt), controleer of alles compileert of merge, en voer daarna pas `git push` uit.
 
 ```bash
-# ❌ FOUT: Herhaaldelijk forceren of blijven pushen zonder de remote op te halen
+# FOUT: Herhaaldelijk forceren of blijven pushen zonder de remote op te halen
 git push
 
-# ✅ GOED: Eerst synchroniseren met de remote en daarna pas pushen
+# GOED: Eerst synchroniseren met de remote en daarna pas pushen
 git pull --no-rebase
 # Controleer de status
 git status

@@ -18,12 +18,12 @@ In Linux heeft een nieuw aangemaakt bestand standaard alleen lees- en schrijfrec
 Voeg uitvoerrechten toe aan het script met het commando `chmod +x` of via octale permissies (`chmod 755`), en voer het script daarna opnieuw uit met `./`.
 
 ```bash
-# ❌ Fout: direct uitvoeren zonder execute-permissie
+# Fout: direct uitvoeren zonder execute-permissie
 touch script.sh
 ./script.sh
 # Resultaat: bash: ./script.sh: Permission denied
 
-# ✅ Goed: eerst uitvoerrechten toekennen
+# Goed: eerst uitvoerrechten toekennen
 chmod +x script.sh
 ./script.sh
 ```

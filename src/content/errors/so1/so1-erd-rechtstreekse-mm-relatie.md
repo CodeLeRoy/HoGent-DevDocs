@@ -17,12 +17,12 @@ In een conceptueel of fysiek relationeel ERD wordt rechtstreeks een lijn met mul
 ### Hoe los je het meteen op?
 Vervang de rechtstreekse relatie door een **tussentabel (junction table)**. De twee oorspronkelijke entiteiten krijgen elk een `1`-op-`*` relatie naar deze nieuwe tussentabel, waarbij de tussentabel de Foreign Keys van beide entiteiten bevat.
 
-❌ **Fout:**
+**Fout:**
 ```text
 [TAAK] * ------------------------ * [WERKNEMER]
 ```
 
-✅ **Goed:**
+**Goed:**
 ```text
 [TAAK] 1 ------- * [TAAKVERDELING] * ------- 1 [WERKNEMER]
 

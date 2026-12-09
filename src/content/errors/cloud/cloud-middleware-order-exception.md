@@ -25,12 +25,12 @@ Hanteer altijd de standaardvolgorde van ASP.NET Core:
 7. Endpoints (`MapControllers`, `MapScalarApiReference`)
 
 ```csharp
-// ❌ FOUT: Autorisatie aanroepen vóór Authenticatie
+// FOUT: Autorisatie aanroepen vóór Authenticatie
 app.UseRouting();
 app.UseAuthorization();
 app.UseAuthentication(); // Gebruiker is nog niet geïdentificeerd tijdens autorisatie!
 
-// ✅ GOED: Eerst wie ben je (Authentication), dan wat mag je (Authorization)
+// GOED: Eerst wie ben je (Authentication), dan wat mag je (Authorization)
 app.UseRouting();
 app.UseAuthentication();
 app.UseAuthorization();

@@ -22,11 +22,11 @@ Configureer swapruimte op de snelle tijdelijke schijf van Azure via het configur
 sudo nano /etc/waagent.conf
 
 # 2. Wijzig de volgende drie regels:
-# ❌ FOUT:
+# FOUT:
 ResourceDisk.EnableSwap=n
 ResourceDisk.SwapSizeMB=0
 
-# ✅ GOED:
+# GOED:
 ResourceDisk.Format=y
 ResourceDisk.EnableSwap=y
 ResourceDisk.SwapSizeMB=1500

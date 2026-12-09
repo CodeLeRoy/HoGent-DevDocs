@@ -18,13 +18,13 @@ Wanneer kind-elementen worden voorzien van `float: left` of `float: right`, word
 Pas overflow-containment toe op het ouder-element (`overflow: hidden`), of voeg een clearfix toe aan het einde van de container om de stroom te herstellen.
 
 ```html
-<!-- ❌ FOUT: Container klapt in elkaar; achtergrondkleur is onzichtbaar -->
+<!-- FOUT: Container klapt in elkaar; achtergrondkleur is onzichtbaar -->
 <div class="card-container" style="background: #eef;">
   <div class="col" style="float: left; width: 50%;">Links</div>
   <div class="col" style="float: right; width: 50%;">Rechts</div>
 </div>
 
-<!-- ✅ GOED: Ouder bevat floats via overflow: hidden -->
+<!-- GOED: Ouder bevat floats via overflow: hidden -->
 <div class="card-container" style="background: #eef; overflow: hidden;">
   <div class="col" style="float: left; width: 50%;">Links</div>
   <div class="col" style="float: right; width: 50%;">Rechts</div>

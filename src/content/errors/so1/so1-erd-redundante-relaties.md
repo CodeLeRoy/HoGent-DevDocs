@@ -17,14 +17,14 @@ Wanneer een gebruiker kan navigeren van `Klant` naar `Bestelling` en van `Bestel
 ### Hoe los je het meteen op?
 Ga na of het gewenste pad al kan worden afgeleid via tussenliggende tabellen. Zo ja, verwijder de directe dwarsverbinding.
 
-❌ **Fout:**
+**Fout:**
 ```text
 [Klant] ------ [Bestelling] ------ [Item]
    \                                 /
     \-------- (ordered by) ---------/  <-- REDUNDANT!
 ```
 
-✅ **Goed:**
+**Goed:**
 ```text
 [Klant] 1 ------- * [Bestelling] 1 ------- * [Item]
 (Data over welke klant welk item kocht, wordt via Bestelling opgehaald.)

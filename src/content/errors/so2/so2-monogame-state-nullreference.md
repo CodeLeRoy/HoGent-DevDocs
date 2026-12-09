@@ -17,7 +17,7 @@ In een op het State Pattern gebaseerde architectuur delegeert de `Game.Update()`
 ### Hoe los je het meteen op?
 Wijs bij het opstarten of initialiseren van het spel altijd direct een geldige begintoestand (zoals `MenuState` of `StartScreenState`) toe aan de context.
 
-**❌ Fout (initiële toestand ontbreekt bij het starten van de loop):**
+**Fout (initiële toestand ontbreekt bij het starten van de loop):**
 ```csharp
 public class MijnSpel : Game
 {
@@ -31,7 +31,7 @@ public class MijnSpel : Game
 }
 ```
 
-**✅ Goed (begintoestand expliciet toekennen):**
+**Goed (begintoestand expliciet toekennen):**
 ```csharp
 public class MijnSpel : Game
 {

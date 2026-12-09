@@ -20,12 +20,12 @@ Een front-end (bijvoorbeeld een static site gehost op Azure Blob Storage `$web` 
 3. Voeg bij deployment naar Azure App Service de front-end URL toe onder de blade **CORS** in het Azure Portal.
 
 ```csharp
-// ❌ FOUT: Geen CORS geconfigureerd of UseCors na UseAuthorization geplaatst
+// FOUT: Geen CORS geconfigureerd of UseCors na UseAuthorization geplaatst
 app.UseRouting();
 app.UseAuthorization();
 app.UseCors(); // Te laat in de pipeline!
 
-// ✅ GOED: Beleid registreren en op de juiste positie activeren
+// GOED: Beleid registreren en op de juiste positie activeren
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowFrontend", policy =>

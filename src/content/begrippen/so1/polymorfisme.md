@@ -14,7 +14,7 @@ tags: ["oop", "polymorfisme", "grasp"]
 Polymorfisme (letterlijk "veelvormigheid") is het objectgeoriënteerde vermogen om objecten van verschillende afgeleide klassen uniform aan te spreken via een gemeenschappelijke interface of basisklasse, waarbij elk object op zijn eigen specifieke manier reageert op dezelfde methodeaanroep. De juiste uitwerking wordt pas tijdens runtime dynamisch geselecteerd. Binnen **GRASP (SO2)** stelt het Polymorphism-principe dat variaties in gedrag op basis van type moeten worden afgehandeld met polymorfe operaties in plaats van conditionele logica (zoals `if-else` of `switch`).
 
 ### Over de vakken heen
-* **C# (PRGB / PRG1 / SO2):** Gerealiseerd via `virtual`/`override` methoden, abstracte klassen of interfaces. Zorgt ervoor dat je een `` `List<Figuur>` `` of `` `List<IBewoner>` `` kunt doorlopen zonder `switch-case` op het type.
+* **C# (PRGB / PRG1 / SO2):** Gerealiseerd via `virtual`/`override` methoden, abstracte klassen of interfaces. Zorgt ervoor dat je een `List<Figuur>` of `List<IBewoner>` kunt doorlopen zonder `switch-case` op het type.
 * **Databaseontwerp (DB / EF Core):** Vertaalt zich bij ORM's naar overervingsstrategieën zoals Table-Per-Hierarchy (TPH) of Table-Per-Type (TPT).
 
 ### Codevoorbeeld

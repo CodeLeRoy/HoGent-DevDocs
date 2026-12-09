@@ -18,11 +18,11 @@ Windows markeert het einde van een tekstregel met twee karakters: Carriage Retur
 Inspecteer het bestand met `Format-Hex` in PowerShell om te controleren of er `0D 0A` voorkomt. Sla scripts in de teksteditor (VS Code/Notepad++) expliciet op met **LF**-regeleindes in plaats van **CRLF**, of converteer het in Linux via `dos2unix`.
 
 ```powershell
-# ❌ Opsporen van het probleem via PowerShell
+# Opsporen van het probleem via PowerShell
 Get-Content -Path .\script.sh -Raw | Format-Hex
 # Als je de byte-sequentie "0D 0A" ziet, bevat het Windows CRLF-eindes.
 
-# ✅ Oplossing in VS Code of Linux terminal:
+# Oplossing in VS Code of Linux terminal:
 # Converteer regeleindes naar zuivere Unix LF (\n)
 dos2unix script.sh
 ```

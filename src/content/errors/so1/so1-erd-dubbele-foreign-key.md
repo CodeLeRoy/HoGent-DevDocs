@@ -17,7 +17,7 @@ Bij het modelleren van een 1-op-veel relatie (bijvoorbeeld tussen `Gebruiker` en
 ### Hoe los je het meteen op?
 Plaats de Foreign Key **uitsluitend** aan de kant waar de "veel" (`*`) toekomt. Verwijder de FK-kolom aan de "één" (1)-kant volledig.
 
-❌ **Fout:**
+**Fout:**
 ```text
 Entiteit Gebruiker:
 - PK* ID
@@ -28,7 +28,7 @@ Entiteit Post:
 - FK* gebruiker_id
 ```
 
-✅ **Goed:**
+**Goed:**
 ```text
 Entiteit Gebruiker:
 - PK* ID

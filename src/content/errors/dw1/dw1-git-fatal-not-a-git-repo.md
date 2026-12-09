@@ -18,12 +18,12 @@ Je voert een Git-commando (zoals `git status`, `git add` of `git commit`) uit in
 Controleer met `dir /a` (CMD) of `ls -al` (Bash) of de verborgen submap `.git` aanwezig is. Navigeer met `cd` naar de juiste repository-map of initialiseer een nieuwe repo met `git init`.
 
 ```cmd
-:: ❌ Fout: vergeten de gekloonde map binnen te gaan
+:: Fout: vergeten de gekloonde map binnen te gaan
 git clone https://github.com/gebruiker/mijn-project.git
 git status
 :: Resultaat: fatal: not a git repository...
 
-:: ✅ Goed: navigeer eerst in de repository-map
+:: Goed: navigeer eerst in de repository-map
 git clone https://github.com/gebruiker/mijn-project.git
 cd mijn-project
 git status

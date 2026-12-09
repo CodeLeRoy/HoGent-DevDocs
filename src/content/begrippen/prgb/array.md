@@ -15,7 +15,7 @@ Een **array** is een geordende datastructuur waarin meerdere elementen onder é�
 
 ### Over de vakken heen
 * **C# (PRGB):** Wordt genoteerd met rechte haken achter het type (bijvoorbeeld `int[]`); arrays zijn reference types en hebben een vaste `.Length`.
-* **HTML/JS/TS (WEB2):** In tegenstelling tot C# of Java gedraagt een JavaScript-`Array` zich dynamisch van formaat (functioneel vergelijkbaar met een `` `List<T>` `` of `` `List<object>` `` in C#) en biedt hij ingebouwde mutatiemethoden zoals `.push()`, `.pop()`, `.shift()`, `.unshift()`, `.slice()` en `.splice()`, evenals de eigenschap `.length`.
+* **HTML/JS/TS (WEB2):** In tegenstelling tot C# of Java gedraagt een JavaScript-`Array` zich dynamisch van formaat (functioneel vergelijkbaar met een `List<T>` of `List<object>` in C#) en biedt hij ingebouwde mutatiemethoden zoals `.push()`, `.pop()`, `.shift()`, `.unshift()`, `.slice()` en `.splice()`, evenals de eigenschap `.length`.
 * **SQL (DB):** In relationele databases worden meervoudige waarden niet in één arrayveld opgeslagen (1NF), maar genormaliseerd over meerdere rijen in een gerelateerde tabel; een array komt conceptueel overeen met een geordende resultatenset van rijen.
 * **UML/ERD (SO1):** In klassendiagrammen wordt een verzameling elementen vaak voorgesteld via multipliciteit (bv. `0..*`) of als `namen: String[*]`.
 

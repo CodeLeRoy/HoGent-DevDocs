@@ -18,12 +18,12 @@ Deze fout treedt op bij het opstarten of aanroepen van een controller action wan
 Controleer of de interface en diens implementatie geregistreerd staan in `Program.cs` met de juiste scope (`AddScoped`, `AddTransient` of `AddSingleton`).
 
 ```csharp
-// ❌ FOUT: Controller vraagt om ICustomerRepository, maar Program.cs bevat geen registratie
+// FOUT: Controller vraagt om ICustomerRepository, maar Program.cs bevat geen registratie
 // Program.cs
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 
-// ✅ GOED: Voeg de service expliciet toe aan de container
+// GOED: Voeg de service expliciet toe aan de container
 // Program.cs
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();

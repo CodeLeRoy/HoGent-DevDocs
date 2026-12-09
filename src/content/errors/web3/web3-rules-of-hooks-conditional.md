@@ -18,7 +18,7 @@ React houdt hooks intern niet bij op basis van hun naam, maar op basis van een i
 Plaats alle hooks altijd op het allerhoogste niveau van de componentfunctie, vóór eventuele condities of vroege returns.
 
 ```typescript
-// ❌ FOUT: hook staat binnen een conditie
+// FOUT: hook staat binnen een conditie
 const UserProfile = ({ isLoggedIn }: { isLoggedIn: boolean }) => {
   if (!isLoggedIn) {
     return <p>Log eerst in</p>;
@@ -27,7 +27,7 @@ const UserProfile = ({ isLoggedIn }: { isLoggedIn: boolean }) => {
   return <div>{user?.name}</div>;
 };
 
-// ✅ GOED: hook staat altijd bovenaan; vroege return komt pas erna
+// GOED: hook staat altijd bovenaan; vroege return komt pas erna
 const UserProfile = ({ isLoggedIn }: { isLoggedIn: boolean }) => {
   const [user, setUser] = useState<User | null>(null);
 

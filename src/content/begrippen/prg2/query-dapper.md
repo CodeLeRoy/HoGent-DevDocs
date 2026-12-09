@@ -11,7 +11,7 @@ tags: ["dapper", "data-access", "generics"]
 
 # `Query<T>` (Dapper)
 
-*Een generieke extensiemethode van Dapper op de `IDbConnection` interface die een SQL-query uitvoert en de resultaten automatisch mapt naar een collectie van C#-objecten (`` `IEnumerable<T>` ``).*
+*Een generieke extensiemethode van Dapper op de `IDbConnection` interface die een SQL-query uitvoert en de resultaten automatisch mapt naar een collectie van C#-objecten (`IEnumerable<T>`).*
 
 ### Over de vakken heen
 Vervangt handmatige loops over `SqlDataReader` in traditioneel **C# / ADO.NET** en zorgt voor veilige binding van geparametriseerde queries tegen SQL-injectie.

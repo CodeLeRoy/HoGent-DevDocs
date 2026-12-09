@@ -18,12 +18,12 @@ tags: ["null", "logica", "examenvalkuil"]
 Gebruik uitsluitend de specifieke operatoren **`IS NULL`** of **`IS NOT NULL`** om te controleren op ontbrekende data.
 
 ```sql
--- ❌ Fout (logische bug): levert altijd 0 rijen op
+-- Fout (logische bug): levert altijd 0 rijen op
 SELECT last_name, commission_pct
 FROM employees
 WHERE commission_pct = NULL;
 
--- ✅ Goed: gebruik IS NULL
+-- Goed: gebruik IS NULL
 SELECT last_name, commission_pct
 FROM employees
 WHERE commission_pct IS NULL;

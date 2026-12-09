@@ -18,12 +18,12 @@ Sinds versie 9.0 van OpenSSH op Windows vertaalt `scp -r` de Windows-rechten rec
 Gebruik bij `scp -r` vanaf Windows altijd de optie `-O` (legacy SCP-protocol) of herstel de lees- en doorgangsrechten recursief op de Linux-server via `chmod`.
 
 ```bash
-# ❌ FOUT (leidt tot drwx------ op de server):
+# FOUT (leidt tot drwx------ op de server):
 scp -r ./html student@dw2demo.northeurope.cloudapp.azure.com:/var/www/html/
 
-# ✅ GOED OPTIE 1: Gebruik de legacy vlag -O bij het kopiëren
+# GOED OPTIE 1: Gebruik de legacy vlag -O bij het kopiëren
 scp -rO ./html student@dw2demo.northeurope.cloudapp.azure.com:/var/www/html/
 
-# ✅ GOED OPTIE 2: Herstel de permissies achteraf direct op de Linux server
+# GOED OPTIE 2: Herstel de permissies achteraf direct op de Linux server
 sudo chmod -R o+rX /var/www/html/
 ```

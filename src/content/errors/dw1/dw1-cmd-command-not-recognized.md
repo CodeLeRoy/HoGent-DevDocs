@@ -21,11 +21,11 @@ Dit gebeurt meestal door drie typische DW1-valkuilen:
 Gebruik het equivalente Windows CMD-commando, of open een echte Linux-omgeving (zoals WSL of Git Bash) als je Unix-commando's wilt uitvoeren.
 
 ```cmd
-:: ❌ Fout: Linux commando in Windows CMD
+:: Fout: Linux commando in Windows CMD
 ls -la
 cat config.txt
 
-:: ✅ Goed: De juiste Windows CMD equivalenten
+:: Goed: De juiste Windows CMD equivalenten
 dir /s
 type config.txt
 ```

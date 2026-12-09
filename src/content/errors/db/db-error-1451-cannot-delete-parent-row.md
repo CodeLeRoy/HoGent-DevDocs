@@ -18,10 +18,10 @@ Je probeert een rij te verwijderen of de primaire sleutel ervan te wijzigen in e
 Verwijder eerst de gerelateerde records uit de kindtabel, of pas de foreign key-definitie aan met `ON DELETE CASCADE`.
 
 ```sql
--- ❌ Fout: auteur 1 kan niet gewist worden zolang er boeken van auteur 1 bestaan
+-- Fout: auteur 1 kan niet gewist worden zolang er boeken van auteur 1 bestaan
 DELETE FROM auteurs WHERE id = 1;
 
--- ✅ Goed: wis eerst de afhankelijke records in de kindtabel
+-- Goed: wis eerst de afhankelijke records in de kindtabel
 DELETE FROM boeken WHERE auteur_id = 1;
 DELETE FROM auteurs WHERE id = 1;
 ```

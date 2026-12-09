@@ -18,10 +18,10 @@ PostgreSQL converteert alle identifiers in SQL-statements automatisch naar klein
 Gebruik in PostgreSQL altijd consequente `snake_case` of kleine letters voor alle tabellen en kolommen, zowel bij DDL-scripts als in de handgeschreven Dapper-queries.
 
 ```csharp
-// ❌ FOUT: Hoofdletters zonder quotes of mismatch met kleine letters in PostgreSQL
+// FOUT: Hoofdletters zonder quotes of mismatch met kleine letters in PostgreSQL
 var sql = "SELECT CustomerId, FirstName FROM Customers WHERE CustomerId = @Id";
 
-// ✅ GOED: Gebruik kleine letters / snake_case conform PostgreSQL-conventies
+// GOED: Gebruik kleine letters / snake_case conform PostgreSQL-conventies
 var sql = "SELECT id AS Id, first_name AS FirstName FROM customers WHERE id = @Id";
 var customer = await connection.QueryFirstOrDefaultAsync<Customer>(sql, new { Id = id });
 ```

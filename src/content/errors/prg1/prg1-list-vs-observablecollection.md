@@ -18,12 +18,12 @@ Een standaard C# `List<T>` implementeert de interface `INotifyCollectionChanged`
 Gebruik voor data-binding altijd een `ObservableCollection<T>` (uit `System.Collections.ObjectModel`). Deze verzameling verstuurt automatisch notificaties naar de WPF-controls bij iedere collectiewijziging.
 
 ```csharp
-// ❌ FOUT: ListBox merkt wijzigingen aan een List niet op
+// FOUT: ListBox merkt wijzigingen aan een List niet op
 private List<User> users = new List<User>();
 lbUsers.ItemsSource = users;
 users.Add(new User("Jos")); // Scherm blijft ongewijzigd!
 
-// ✅ GOED: Gebruik ObservableCollection voor automatische synchronisatie
+// GOED: Gebruik ObservableCollection voor automatische synchronisatie
 private ObservableCollection<User> users = new ObservableCollection<User>();
 lbUsers.ItemsSource = users;
 users.Add(new User("Jos")); // Het item verschijnt onmiddellijk in de ListBox!

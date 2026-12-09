@@ -20,12 +20,12 @@ Plaats stream-objecten altijd binnen een `using (...)` statement. Het using-stat
 ```csharp
 using System.IO;
 
-// ❌ FOUT: bestand blijft vergrendeld als er hierna een fout optreedt vóór Close()
+// FOUT: bestand blijft vergrendeld als er hierna een fout optreedt vóór Close()
 StreamReader sr = new StreamReader("data.txt");
 string inhoud = sr.ReadToEnd();
 // sr.Close(); // Vergeten of overgeslagen door een exception!
 
-// ✅ GOED: using garandeert vrijgave van de file handle
+// GOED: using garandeert vrijgave van de file handle
 using (StreamReader sr = new StreamReader("data.txt"))
 {
     string tekst = sr.ReadToEnd();

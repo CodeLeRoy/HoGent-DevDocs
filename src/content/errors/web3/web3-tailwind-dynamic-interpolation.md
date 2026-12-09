@@ -18,12 +18,12 @@ De Tailwind compiler scant jouw bronbestanden statisch op zoek naar letterlijke,
 Gebruik altijd een statische record mapping met volledige strings of beheer varianten via Class Variance Authority (CVA).
 
 ```typescript
-// ❌ FOUT: Tailwind kan onvolledige klassenamen niet detecteren
+// FOUT: Tailwind kan onvolledige klassenamen niet detecteren
 export const Badge = ({ color }: { color: 'blue' | 'green' }) => {
   return <span className={`bg-${color}-500 text-white`}>Status</span>;
 };
 
-// ✅ GOED: expliciete mapping met volledige, herkenbare class strings
+// GOED: expliciete mapping met volledige, herkenbare class strings
 const colorMap = {
   blue: 'bg-blue-500 text-white',
   green: 'bg-green-500 text-white',

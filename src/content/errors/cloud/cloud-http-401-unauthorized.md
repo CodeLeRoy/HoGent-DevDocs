@@ -20,12 +20,12 @@ Het aangeroepen API-endpoint is gemarkeerd met `[Authorize]` of `.RequireAuthori
 3. Configureer in Swagger/Scalar of Postman het type `Bearer Token`.
 
 ```csharp
-// ❌ FOUT: HTTP request versturen zonder Authorization header
+// FOUT: HTTP request versturen zonder Authorization header
 var client = new HttpClient();
 var response = await client.GetAsync("https://shipit.azurewebsites.net/api/shipments"); 
 // Resultaat: 401 Unauthorized
 
-// ✅ GOED: Bearer token toevoegen aan de default request headers
+// GOED: Bearer token toevoegen aan de default request headers
 var client = new HttpClient();
 client.DefaultRequestHeaders.Authorization = 
     new AuthenticationHeaderValue("Bearer", jwtTokenString);

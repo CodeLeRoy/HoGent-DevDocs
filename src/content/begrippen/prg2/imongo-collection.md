@@ -14,7 +14,7 @@ tags: ["mongodb", "nosql", "collections"]
 *De generieke interface binnen de officiële MongoDB .NET Driver die toegang biedt tot een specifieke collectie van BSON-documenten. Hiermee voer je sterke getypeerde asynchrone CRUD-queries uit op een MongoDB databank.*
 
 ### Over de vakken heen
-Waar je in relationele databases (**SQL**) tabellen bevraagt via een `` `DbSet<T>` `` (EF Core) of SQL-strings, beheer je in **NoSQL** documentverzamelingen via `` `IMongoCollection<T>` ``.
+Waar je in relationele databases (**SQL**) tabellen bevraagt via een `DbSet<T>` (EF Core) of SQL-strings, beheer je in **NoSQL** documentverzamelingen via `IMongoCollection<T>`.
 
 ### Codevoorbeeld
 ```csharp

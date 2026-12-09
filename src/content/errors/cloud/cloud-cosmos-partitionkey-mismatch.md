@@ -20,12 +20,12 @@ In Azure Cosmos DB is een container gedefinieerd met een specifieke partitiesleu
 3. Geef bij `CreateItemAsync` of `ReadItemAsync` exact de waarde mee die in het document staat.
 
 ```csharp
-// ❌ FOUT: Partitiesleutel mismatch (document bevat "BE", SDK krijgt "NL")
+// FOUT: Partitiesleutel mismatch (document bevat "BE", SDK krijgt "NL")
 var quote = new PriceQuoteDocument { Id = "101", Country = "BE", Amount = 12.50m };
 await container.CreateItemAsync(quote, new PartitionKey("NL")); 
 // Gooit CosmosException: 400 Bad Request
 
-// ✅ GOED: Partitiewaarde komt exact overeen met de documentproperty
+// GOED: Partitiewaarde komt exact overeen met de documentproperty
 var quote = new PriceQuoteDocument { Id = "101", Country = "BE", Amount = 12.50m };
 await container.CreateItemAsync(quote, new PartitionKey(quote.Country));
 ```

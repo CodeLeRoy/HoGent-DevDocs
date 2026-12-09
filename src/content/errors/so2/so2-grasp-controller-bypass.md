@@ -17,14 +17,14 @@ Volgens de GRASP-richtlijnen en de gelaagde architectuur van SO2 mag de UI-laag 
 ### Hoe los je het meteen op?
 Laat alle acties en opvragingen vanuit het ViewModel of de UI verlopen via de methoden van de `DomeinController`.
 
-**❌ Fout (ViewModel manipuleert interne domeinklassen rechtstreeks):**
+**Fout (ViewModel manipuleert interne domeinklassen rechtstreeks):**
 ```csharp
 // In ViewModel:
 var raster = new Raster(10, 10);
 raster.Kastelen.Add(new Kasteel(new Coordinate(1, 2), 3, Colors.Red)); // Schending van GRASP Controller & Creator!
 ```
 
-**✅ Goed (alle interactie verloopt via de DomeinController):**
+**Goed (alle interactie verloopt via de DomeinController):**
 ```csharp
 // In ViewModel:
 private readonly DomeinController _dc;

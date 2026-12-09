@@ -21,10 +21,10 @@ Controleer vooraf met `.ContainsKey(key)` of de sleutel bestaat, of gebruik de v
 Dictionary<string, int> woordNaarAantal = new Dictionary<string, int>();
 woordNaarAantal["appel"] = 3;
 
-// ❌ FOUT: "peer" zit niet in de dictionary (crasht met KeyNotFoundException)
+// FOUT: "peer" zit niet in de dictionary (crasht met KeyNotFoundException)
 int aantal = woordNaarAantal["peer"];
 
-// ✅ GOED: controleer eerst of de sleutel aanwezig is
+// GOED: controleer eerst of de sleutel aanwezig is
 if (woordNaarAantal.ContainsKey("peer"))
 {
     Console.WriteLine(woordNaarAantal["peer"]);

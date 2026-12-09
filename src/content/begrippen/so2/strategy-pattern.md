@@ -14,7 +14,7 @@ tags: ["Design Patterns", "GoF", "Strategy"]
 Een gedragspatroon dat een familie van algoritmen definieert, elk algoritme inkapselt in een afzonderlijke klasse, en ze onderling uitwisselbaar maakt at runtime. Hierdoor kan het specifieke gedrag van een object variëren onafhankelijk van de clients die het gebruiken.
 
 ### Over de vakken heen
-In C# zie je dit onder meer terug bij sorting (het doorgeven van een `` `IComparer<T>` ``) of validatieregels. Het belichaamt het grondbeginsel *Composition over Inheritance*.
+In C# zie je dit onder meer terug bij sorting (het doorgeven van een `IComparer<T>`) of validatieregels. Het belichaamt het grondbeginsel *Composition over Inheritance*.
 
 ### Codevoorbeeld
 ```csharp

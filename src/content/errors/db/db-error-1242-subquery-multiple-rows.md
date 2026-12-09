@@ -18,7 +18,7 @@ Je gebruikt een klassieke vergelijkingsoperator (`=`, `!=`, `<`, `>`) in combina
 Vervang de vergelijkingsoperator `=` door de verzamelingsoperator **`IN`** (of `NOT IN`). Zoals de cursus stelt: *"Bij twijfel verkiezen we 'IN' boven '='"*.
 
 ```sql
--- ❌ Fout: de subquery geeft departementen 10 en 20 terug
+-- Fout: de subquery geeft departementen 10 en 20 terug
 SELECT last_name, department_id
 FROM employees
 WHERE department_id = (
@@ -27,7 +27,7 @@ WHERE department_id = (
     WHERE department_name IN ('Marketing', 'Administration')
 );
 
--- ✅ Goed: gebruik IN in plaats van =
+-- Goed: gebruik IN in plaats van =
 SELECT last_name, department_id
 FROM employees
 WHERE department_id IN (

@@ -12,12 +12,12 @@ tags: ["MAUI", "MVVM", "Collecties", "Examenvalkuil"]
 # UI-Bug: Toegevoegde of verwijderde items verschijnen niet in CollectionView
 
 ### Waarom gebeurt dit?
-Een `` `List<T>` `` implementeert de interface `INotifyCollectionChanged` niet. Wanneer je elementen toevoegt via `.Add()` of verwijdert via `.Remove()`, krijgt de `CollectionView` of `ListView` in de XAML-laag geen signaal dat de lijststructuur gewijzigd is.
+Een `List<T>` implementeert de interface `INotifyCollectionChanged` niet. Wanneer je elementen toevoegt via `.Add()` of verwijdert via `.Remove()`, krijgt de `CollectionView` of `ListView` in de XAML-laag geen signaal dat de lijststructuur gewijzigd is.
 
 ### Hoe los je het meteen op?
-Vervang de property van het type `` `List<T>` `` door `` `ObservableCollection<T>` ``.
+Vervang de property van het type `List<T>` door `ObservableCollection<T>`.
 
-**❌ Fout (List meldt collectiewijzigingen niet aan XAML):**
+**Fout (List meldt collectiewijzigingen niet aan XAML):**
 ```csharp
 public partial class KasteelViewModel : ObservableObject
 {
@@ -30,7 +30,7 @@ public partial class KasteelViewModel : ObservableObject
 }
 ```
 
-**✅ Goed (ObservableCollection stuurt automatische collectie-notificaties):**
+**Goed (ObservableCollection stuurt automatische collectie-notificaties):**
 ```csharp
 public partial class KasteelViewModel : ObservableObject
 {

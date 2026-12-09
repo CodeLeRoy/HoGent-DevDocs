@@ -55,18 +55,19 @@ jobs:
               exit 1
             fi
 
-            echo "[OK] Dependabot-scope geldig (alleen dependencies of workflows gewijzigd; ${CHECKED_COUNT} bestand(en) gecontroleerd)."
+            echo "[OK] Dependabot-scope geldig (alleen dependencies of workflows gewijzigd; ${CHECKED_COUNT} bestand(en) gecontroleerd; uitgezonderd van de 5-bestandenlimiet)."
             exit 0
           fi
 
           if [[ "$AUTHOR_ASSOCIATION" == "OWNER" || "$AUTHOR_ASSOCIATION" == "MEMBER" || "$AUTHOR_ASSOCIATION" == "COLLABORATOR" ]]; then
-            echo "[OK] Auteur heeft rol '${AUTHOR_ASSOCIATION}' (maintainer/collaborator): PR scope-check automatisch geslaagd."
+            echo "[OK] Auteur heeft rol '${AUTHOR_ASSOCIATION}' (maintainer/collaborator): uitgezonderd van de externe bestandsscope en de 5-bestandenlimiet."
             exit 0
           fi
 
           echo "Externe bijdrage gedetecteerd (author_association='${AUTHOR_ASSOCIATION}')."
-          echo "Controleren of alle gewijzigde bestanden strikt binnen src/content/**/*.md vallen..."
+          echo "Controleren of alle gewijzigde bestanden strikt binnen src/content/**/*.md vallen (maximaal 5 bestanden per PR)..."
 
+          MAX_EXTERNAL_FILES=5
           DISALLOWED_FILES=()
           CHECKED_COUNT=0
 
@@ -96,4 +97,11 @@ jobs:
             exit 1
           fi
 
-          echo "[OK] PR scope-check geslaagd: alle ${CHECKED_COUNT} gewijzigde bestanden vallen binnen src/content/**/*.md."
+          if [[ "$CHECKED_COUNT" -gt "$MAX_EXTERNAL_FILES" ]]; then
+            echo "::error::[FOUT] PR bevat ${CHECKED_COUNT} gewijzigde bestanden; maximaal ${MAX_EXTERNAL_FILES} bestanden toegestaan per externe Pull Request."
+            echo "[FOUT] Deze Pull Request wijzigt ${CHECKED_COUNT} bestanden, maar externe bijdragen mogen maximaal ${MAX_EXTERNAL_FILES} bestanden per PR bevatten."
+            echo "Splits bulk-wijzigingen op in kleinere, gefocuste Pull Requests zodat lectoren elke bijdrage grondig kunnen reviewen."
+            exit 1
+          fi
+
+          echo "[OK] PR scope-check geslaagd: alle ${CHECKED_COUNT} gewijzigde bestanden (max. ${MAX_EXTERNAL_FILES}) vallen binnen src/content/**/*.md."

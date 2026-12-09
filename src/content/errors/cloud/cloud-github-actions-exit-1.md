@@ -20,14 +20,14 @@ Een stap in de GitHub Actions workflow heeft gefaald en stopt met een foutcode. 
 3. Als de fout optreedt tijdens deployment: controleer onder **Settings > Secrets and variables > Actions** of de benodigde secrets zijn aangemaakt.
 
 ```yaml
-# ❌ FOUT: Geheimen niet meegegeven of falende tests negeren
+# FOUT: Geheimen niet meegegeven of falende tests negeren
 - name: Deploy to Azure
   uses: azure/webapps-deploy@v3
   with:
     app-name: 'hogent-shipit-label'
     publish-profile: "" # Leeg profiel leidt tot Exit Code 1
 
-# ✅ GOED: Verwijzen naar geconfigureerd Repository Secret
+# GOED: Verwijzen naar geconfigureerd Repository Secret
 - name: Deploy to Azure
   uses: azure/webapps-deploy@v3
   with:

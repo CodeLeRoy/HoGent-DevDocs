@@ -23,6 +23,6 @@ using System;
 using System.Text.RegularExpressions;
 
 string pattern = @"^[\w-\.]+@([\w-]+\.)+[\w-]{2,4}$";
-bool isValid = Regex.IsMatch("student@hogent.be", pattern);
+bool isValid = Regex.IsMatch("voornaam.naam@student.hogent.be", pattern);
 Console.WriteLine(isValid); // True
 ```

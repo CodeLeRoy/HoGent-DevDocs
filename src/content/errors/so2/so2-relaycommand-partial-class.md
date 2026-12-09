@@ -17,7 +17,7 @@ De code generators van de `CommunityToolkit.Mvvm` genereren C#-broncode in een a
 ### Hoe los je het meteen op?
 Voeg het keyword `partial` toe aan de klassedeclaratie van het ViewModel.
 
-**❌ Fout (klasse mist partial keyword):**
+**Fout (klasse mist partial keyword):**
 ```csharp
 public class DetailViewModel : ObservableObject
 {
@@ -26,7 +26,7 @@ public class DetailViewModel : ObservableObject
 }
 ```
 
-**✅ Goed (partial klasse):**
+**Goed (partial klasse):**
 ```csharp
 public partial class DetailViewModel : ObservableObject
 {

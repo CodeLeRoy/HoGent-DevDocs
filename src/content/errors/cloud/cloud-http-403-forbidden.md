@@ -20,12 +20,12 @@ De gebruiker is succesvol geauthenticeerd (het token is geldig), maar heeft onvo
 3. Zorg dat de API-policy in ASP.NET Core controleert op de juiste claimtypen.
 
 ```csharp
-// ❌ FOUT: Te strikte hardcoded rol of foutief claimtype controleren
+// FOUT: Te strikte hardcoded rol of foutief claimtype controleren
 [Authorize(Roles = "SuperAdmin")] // Gebruikers hebben in het project de rol "Admin"
 [HttpDelete("api/orders/{id}")]
 public IActionResult DeleteOrder(string id) => NoContent();
 
-// ✅ GOED: Matchen met de rollen/claims die daadwerkelijk in het JWT-token zitten
+// GOED: Matchen met de rollen/claims die daadwerkelijk in het JWT-token zitten
 [Authorize(Roles = "Admin, WarehouseManager")]
 [HttpDelete("api/orders/{id}")]
 public IActionResult DeleteOrder(string id) => NoContent();

@@ -18,11 +18,11 @@ Dapper mapt de kolomnamen van het SQL-resultaatset automatisch op de property-na
 Geef in de `SELECT`-clausule van je SQL-query een alias (`AS`) mee dat exact overeenkomt met de C#-property, of configureer Dapper's `DefaultTypeMap.MatchNamesWithUnderscores = true;`.
 
 ```csharp
-// ❌ FOUT: 'first_name' matcht niet met 'FirstName', waardoor FirstName leeg blijft
+// FOUT: 'first_name' matcht niet met 'FirstName', waardoor FirstName leeg blijft
 var sql = "SELECT id, first_name, email FROM customers";
 var result = await connection.QueryAsync<Customer>(sql);
 
-// ✅ GOED: Gebruik een alias om naar de PascalCase property te mappen
+// GOED: Gebruik een alias om naar de PascalCase property te mappen
 var sql = "SELECT id AS Id, first_name AS FirstName, email AS Email FROM customers";
 var result = await connection.QueryAsync<Customer>(sql);
 ```

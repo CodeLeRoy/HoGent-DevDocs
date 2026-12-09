@@ -21,13 +21,13 @@ Kies het gewenste opstartbestand via de projecteigenschappen:
 3. Selecteer bij **Startup object** de gewenste klasse met de volledig gekwalificeerde naam (bv. `MijnNamespace.Program`).
 
 ```csharp
-// ❌ FOUT: Twee verschillende bestanden in hetzelfde project hebben een Main()
+// FOUT: Twee verschillende bestanden in hetzelfde project hebben een Main()
 // Bestand Oefening1.cs:
 class Program { static void Main() { /* ... */ } }
 
 // Bestand Oefening2.cs:
 class Oefening2 { static void Main() { /* ... */ } }
 
-// ✅ GOED: Stel het 'Startup object' in via Project Properties, 
+// GOED: Stel het 'Startup object' in via Project Properties, 
 // of hernoem tijdelijke Main-methods naar een gewone hulp-method.
 ```

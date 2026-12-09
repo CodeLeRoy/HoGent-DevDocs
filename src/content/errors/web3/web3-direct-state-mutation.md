@@ -18,13 +18,13 @@ React controleert of een component opnieuw getekend moet worden via een oppervla
 Behandel state altijd als strikt read-only en gebruik de spread-operator (`...`) of niet-muterende arraymethodes (`map`, `filter`) om een nieuwe referentie te produceren.
 
 ```typescript
-// ❌ FOUT: rechtstreekse mutatie van bestaande array/object
+// FOUT: rechtstreekse mutatie van bestaande array/object
 const handleAddGenre = (genre: string) => {
   movie.genres.push(genre);
   setMovie(movie); // Referentie is ongewijzigd: React rendert NIET
 };
 
-// ✅ GOED: maak altijd een nieuwe kopie met de spread operator
+// GOED: maak altijd een nieuwe kopie met de spread operator
 const handleAddGenre = (genre: string) => {
   setMovie(prevMovie => ({
     ...prevMovie,

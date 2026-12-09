@@ -20,10 +20,10 @@ Geef bij het sorteren van getallen altijd een vergelijkingsfunctie mee die `a - 
 ```javascript
 let getallen = [100, 25, 5, 40];
 
-// ❌ FOUT: Sorteert als tekst -> resultaat: [100, 25, 40, 5]
+// FOUT: Sorteert als tekst -> resultaat: [100, 25, 40, 5]
 getallen.sort();
 
-// ✅ GOED: Numerieke comparatorfunctie meegeven -> resultaat: [5, 25, 40, 100]
+// GOED: Numerieke comparatorfunctie meegeven -> resultaat: [5, 25, 40, 100]
 getallen.sort((a, b) => {
     return a - b;
 });

@@ -20,13 +20,13 @@ Wanneer `ConfigurationBuilder` tijdens runtime een configuratiebestand zoals `ap
 3. (Optioneel) Stel in code in dat het bestand optioneel mag zijn, zodat een ontbrekend bestand niet meteen tot een applicatiecrash leidt.
 
 ```csharp
-// ❌ FOUT: Bestand staat op "Do not copy" -> FileNotFoundException
+// FOUT: Bestand staat op "Do not copy" -> FileNotFoundException
 IConfiguration config = new ConfigurationBuilder()
     .SetBasePath(AppDomain.CurrentDomain.BaseDirectory)
     .AddJsonFile("appsettings.json", optional: false)
     .Build();
 
-// ✅ GOED: 
+// GOED: 
 // 1. Zorg via Properties of in het .csproj-bestand voor:
 //    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
 // 2. Definieer AddJsonFile met optional: true en reloadOnChange: true:

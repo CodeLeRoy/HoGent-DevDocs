@@ -416,3 +416,194 @@ test('Valideer dat alle interne Markdown-links in src/content/ naar bestaande be
       .join('\n')}`
   )
 })
+
+const EMOJI_PATTERN = /(\p{Emoji_Presentation}|\p{Extended_Pictographic}\uFE0F)/u
+const SHIELDS_BADGE_PATTERN = /shields\.io/i
+
+const TEMPLATE_PLACEHOLDERS = [
+  'Korte, heldere definitie in mensentaal',
+  'Leg helder en beknopt uit wat de oorzaak is',
+  'Geef de concrete oplossing met een duidelijk contrast',
+  'Leg kort uit hoe dit begrip terugkomt in andere vakken',
+  'Titel van de Cheat Sheet',
+  'Werkwijzer: Titel van de Gids'
+]
+
+const ALLOWED_HOGENT_EMAILS = new Set([
+  'voornaam.naam@student.hogent.be',
+  'lector@hogent.be'
+])
+
+const ALLOWED_WINDOWS_USER_PATH_PATTERN = /^C:\\Users\\(student|\.\.\.|<[^>]+>)$/i
+const ALLOWED_MACOS_USER_PATH_PATTERN = /^\/Users\/(student|\.\.\.|<[^>]+>)$/i
+
+test('Valideer dat bestanden in src/content/ geen emoji\'s of externe shields.io-badges bevatten', () => {
+  const markdownFiles = walkMarkdownFiles(CONTENT_ROOT, { excludeIndex: false })
+  const violations = []
+
+  for (const file of markdownFiles) {
+    const relPath = path.relative(process.cwd(), file)
+    const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/)
+
+    lines.forEach((line, index) => {
+      const emojiMatch = line.match(EMOJI_PATTERN)
+      if (emojiMatch !== null) {
+        violations.push(`${relPath}:${index + 1}: Emoji gevonden ("${emojiMatch[0]}"). Gebruik tekstlabels in plaats van emoji's.`)
+      }
+
+      if (SHIELDS_BADGE_PATTERN.test(line)) {
+        violations.push(`${relPath}:${index + 1}: Externe shields.io-badge gevonden. Metadata wordt automatisch via PageBadges getoond.`)
+      }
+    })
+  }
+
+  assert.equal(
+    violations.length,
+    0,
+    `Stijlschendingen (emoji's of externe badges) gevonden:\n${violations
+      .map((item) => {
+        return ` - ${item}`
+      })
+      .join('\n')}`
+  )
+})
+
+test('Valideer dat bestanden in src/content/ geen onbewerkte sjabloontekst uit CONTRIBUTING.md bevatten', () => {
+  const markdownFiles = walkMarkdownFiles(CONTENT_ROOT, { excludeIndex: false })
+  const violations = []
+
+  for (const file of markdownFiles) {
+    const relPath = path.relative(process.cwd(), file)
+    const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/)
+
+    lines.forEach((line, index) => {
+      for (const placeholder of TEMPLATE_PLACEHOLDERS) {
+        if (line.includes(placeholder)) {
+          violations.push(`${relPath}:${index + 1}: Onbewerkte sjabloontekst gevonden ("${placeholder}").`)
+        }
+      }
+    })
+  }
+
+  assert.equal(
+    violations.length,
+    0,
+    `Onbewerkte sjabloontekst gevonden:\n${violations
+      .map((item) => {
+        return ` - ${item}`
+      })
+      .join('\n')}`
+  )
+})
+
+test('Valideer dat bestanden in src/content/ geen gelekte lokale paden of echte HoGent e-mailadressen bevatten', () => {
+  const markdownFiles = walkMarkdownFiles(CONTENT_ROOT, { excludeIndex: false })
+  const violations = []
+
+  for (const file of markdownFiles) {
+    const relPath = path.relative(process.cwd(), file)
+    const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/)
+
+    lines.forEach((line, index) => {
+      for (const match of line.matchAll(/[A-Za-z]:\\Users\\[^\\\s"'`<>|]+/gi)) {
+        const matchedPath = match[0]
+        if (!ALLOWED_WINDOWS_USER_PATH_PATTERN.test(matchedPath)) {
+          violations.push(
+            `${relPath}:${index + 1}: Lokaal Windows-gebruikerspad gevonden ("${matchedPath}"). Gebruik "C:\\Users\\student\\...".`
+          )
+        }
+      }
+
+      for (const match of line.matchAll(/(?:^|[\s"'`(])(\/Users\/[^/\s"'`<>|]+)/gi)) {
+        const matchedPath = match[1]
+        if (!ALLOWED_MACOS_USER_PATH_PATTERN.test(matchedPath)) {
+          violations.push(
+            `${relPath}:${index + 1}: Lokaal macOS-gebruikerspad gevonden ("${matchedPath}"). Gebruik "/Users/student/...".`
+          )
+        }
+      }
+
+      for (const match of line.matchAll(/[A-Za-z0-9._%+-]+@(?:student\.)?hogent\.be/gi)) {
+        const email = match[0].toLowerCase()
+        if (!ALLOWED_HOGENT_EMAILS.has(email)) {
+          violations.push(
+            `${relPath}:${index + 1}: Niet-standaard HoGent e-mailadres gevonden ("${match[0]}"). Gebruik "voornaam.naam@student.hogent.be" of "lector@hogent.be".`
+          )
+        }
+      }
+    })
+  }
+
+  assert.equal(
+    violations.length,
+    0,
+    `Privacy- of padschendingen gevonden:\n${violations
+      .map((item) => {
+        return ` - ${item}`
+      })
+      .join('\n')}`
+  )
+})
+
+test('Valideer dat C#- en TypeScript-generics (zoals List<T>, Task<T>, DbSet<T>, IEnumerable<T>, ActionResult<T>) tussen backticks staan', () => {
+  const markdownFiles = walkMarkdownFiles(CONTENT_ROOT, { excludeIndex: false })
+  const violations = []
+
+  for (const file of markdownFiles) {
+    const relPath = path.relative(process.cwd(), file)
+    const raw = fs.readFileSync(file, 'utf8')
+    const lines = raw.split(/\r?\n/)
+    let lineIndex = 0
+
+    // Sla YAML frontmatter bovenaan over (wordt niet als Vue-template geparst)
+    if (lines[0]?.trim() === '---') {
+      lineIndex = 1
+      while (lineIndex < lines.length && lines[lineIndex].trim() !== '---') {
+        lineIndex++
+      }
+      lineIndex++
+    }
+
+    let activeFenceChar = null
+    let activeFenceLength = 0
+
+    for (; lineIndex < lines.length; lineIndex++) {
+      const line = lines[lineIndex]
+      const fenceMatch = line.trim().match(/^(`{3,}|~{3,})/)
+
+      if (fenceMatch !== null) {
+        const marker = fenceMatch[1]
+        if (activeFenceChar === null) {
+          activeFenceChar = marker[0]
+          activeFenceLength = marker.length
+        } else if (marker[0] === activeFenceChar && marker.length >= activeFenceLength) {
+          activeFenceChar = null
+          activeFenceLength = 0
+        }
+        continue
+      }
+
+      if (activeFenceChar !== null) {
+        continue
+      }
+
+      const lineWithoutInlineCode = line.replace(/(`+)(?:(?!\1).)*?\1/g, '')
+
+      for (const match of lineWithoutInlineCode.matchAll(/\b[A-Z][A-Za-z0-9_]*<[A-Za-z0-9_,\s?<>]+>/g)) {
+        violations.push(
+          `${relPath}:${lineIndex + 1}: Ongeescaped generiek type "${match[0]}" gevonden. Plaats generics tussen backticks (\`${match[0]}\`).`
+        )
+      }
+    }
+  }
+
+  assert.equal(
+    violations.length,
+    0,
+    `Ongeescapete generics gevonden (risico op Vue-templatefouten):\n${violations
+      .map((item) => {
+        return ` - ${item}`
+      })
+      .join('\n')}`
+  )
+})

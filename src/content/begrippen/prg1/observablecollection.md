@@ -11,10 +11,10 @@ tags: ["wpf", "maui", "mvvm", "databinding", "collections"]
 
 # ObservableCollection
 
-*Een `` `ObservableCollection<T>` `` is een dynamische gegevensverzameling in .NET (WPF en .NET MAUI) die de interface `INotifyCollectionChanged` implementeert. Zodra er items aan de verzameling worden toegevoegd, gewijzigd of verwijderd, stuurt de collectie automatisch een notificatie naar de gebruikersinterface. Hierdoor worden gekoppelde UI-controls zoals een `ListBox`, `DataGrid`, `CollectionView` of `ListView` ogenblikkelijk geüpdatet zonder handmatige verversing.*
+*Een `ObservableCollection<T>` is een dynamische gegevensverzameling in .NET (WPF en .NET MAUI) die de interface `INotifyCollectionChanged` implementeert. Zodra er items aan de verzameling worden toegevoegd, gewijzigd of verwijderd, stuurt de collectie automatisch een notificatie naar de gebruikersinterface. Hierdoor worden gekoppelde UI-controls zoals een `ListBox`, `DataGrid`, `CollectionView` of `ListView` ogenblikkelijk geüpdatet zonder handmatige verversing.*
 
 ### Over de vakken heen
-* **WPF (PRG1) & .NET MAUI (SO2):** In een standaard C# `` `List<T>` `` reageert de UI niet op toevoegingen via `.Add()`. `` `ObservableCollection<T>` `` is de standaardlijst voor alle data-gebonden UI-tabellen en lijsten in MVVM.
+* **WPF (PRG1) & .NET MAUI (SO2):** In een standaard C# `List<T>` reageert de UI niet op toevoegingen via `.Add()`. `ObservableCollection<T>` is de standaardlijst voor alle data-gebonden UI-tabellen en lijsten in MVVM.
 * **Web Development (WEB3):** In webontwikkeling vervullen reactieve state-mechanismen in frameworks zoals React, Vue en Angular dezelfde functie.
 
 ### Codevoorbeeld

@@ -18,13 +18,13 @@ In tegenstelling tot het element `<input>` is `<textarea>` géén void-element (
 Sluit een `<textarea>` altijd expliciet af met een sluit-tag: `</textarea>`.
 
 ```html
-<!-- ❌ FOUT: Zelfsluitend; de verzendknop verdwijnt in het tekstvak -->
+<!-- FOUT: Zelfsluitend; de verzendknop verdwijnt in het tekstvak -->
 <form>
   <textarea name="opmerking" />
   <button type="submit">Verzenden</button>
 </form>
 
-<!-- ✅ GOED: Expliciete sluittag -->
+<!-- GOED: Expliciete sluittag -->
 <form>
   <textarea name="opmerking"></textarea>
   <button type="submit">Verzenden</button>

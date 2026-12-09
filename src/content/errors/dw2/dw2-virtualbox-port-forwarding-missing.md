@@ -20,8 +20,8 @@ Stel in VirtualBox een port-forwardingregel in die poort 80 van de gast (`10.0.2
 ```text
 1. Ga in VirtualBox naar: VM Instellingen -> Netwerk -> Geavanceerd -> Poortdoorsturing
 2. Voeg een nieuwe TCP-regel toe:
-   ❌ FOUT: Gastpoort invullen op 22 of leeg laten bij het testen van webpagina's
-   ✅ GOED:
+   FOUT: Gastpoort invullen op 22 of leeg laten bij het testen van webpagina's
+   GOED:
    - Naam: Web
    - Protocol: TCP
    - Host-IP: 127.0.0.1

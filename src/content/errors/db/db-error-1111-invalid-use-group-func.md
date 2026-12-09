@@ -18,12 +18,12 @@ Je probeert een aggregaatfunctie zoals `AVG()`, `COUNT()`, of `SUM()` rechtstree
 Wil je filteren op het resultaat van een berekening over de hele tabel? Gebruik een **subquery**. Wil je filteren op groepen na een `GROUP BY`? Gebruik **`HAVING`**.
 
 ```sql
--- ❌ Fout: aggregaatfunctie in WHERE
+-- Fout: aggregaatfunctie in WHERE
 SELECT last_name, salary
 FROM employees
 WHERE salary > AVG(salary);
 
--- ✅ Goed: gebruik een subquery
+-- Goed: gebruik een subquery
 SELECT last_name, salary
 FROM employees
 WHERE salary > (SELECT AVG(salary) FROM employees);

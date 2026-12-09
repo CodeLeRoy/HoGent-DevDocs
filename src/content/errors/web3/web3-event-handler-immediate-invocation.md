@@ -18,12 +18,12 @@ In JSX verwacht een event listener zoals `onClick` een functiereferentie die pas
 Geef de functienaam zonder ronde haakjes door, of wikkel de aanroep in een anonieme inline arrow-functie als er argumenten moeten worden meegegeven.
 
 ```typescript
-// ❌ FOUT: functie wordt tijdens het renderen al uitgevoerd
+// FOUT: functie wordt tijdens het renderen al uitgevoerd
 <button onClick={handleDelete(movie.id)}>Verwijder</button>
 
-// ✅ GOED: inline pijlfunctie geeft een callback door die wacht op een klik
+// GOED: inline pijlfunctie geeft een callback door die wacht op een klik
 <button onClick={() => handleDelete(movie.id)}>Verwijder</button>
 
-// ✅ GOED: als er geen argumenten nodig zijn, geef je puur de referentie door
+// GOED: als er geen argumenten nodig zijn, geef je puur de referentie door
 <button onClick={handleReset}>Reset</button>
 ```

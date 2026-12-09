@@ -18,12 +18,12 @@ Een EF Core `DbContext` is **niet thread-safe**. Wanneer je met `Task.WhenAll` m
 Voer EF Core queries op dezelfde `DbContext` sequentieel uit met `await`, of maak afzonderlijke contextinstanties (bijvoorbeeld via `IDbContextFactory`) als parallelle uitvoering noodzakelijk is.
 
 ```csharp
-// ❌ FOUT: Twee taken starten tegelijkertijd op dezelfde DbContext
+// FOUT: Twee taken starten tegelijkertijd op dezelfde DbContext
 var task1 = _context.Customers.ToListAsync();
 var task2 = _context.Orders.ToListAsync();
 await Task.WhenAll(task1, task2); // Crasht! DbContext is niet thread-safe
 
-// ✅ GOED: Wacht queries sequentieel af
+// GOED: Wacht queries sequentieel af
 var customers = await _context.Customers.ToListAsync();
 var orders = await _context.Orders.ToListAsync();
 ```

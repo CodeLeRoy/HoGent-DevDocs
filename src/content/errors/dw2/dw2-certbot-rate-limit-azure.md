@@ -18,10 +18,10 @@ Let's Encrypt hanteert een maximumlimiet op het aantal SSL-certificaten dat per 
 Vraag tijdens oefeningen of het examen een testcertificaat aan via de Let's Encrypt staging server met de `--test-cert` (of `--staging`) optie in Certbot. De browser toont weliswaar nog een waarschuwing, maar de Apache HTTPS-configuratie functioneert technisch correct.
 
 ```bash
-# ❌ FOUT: Productiecertificaat forceren wanneer de rate limit bereikt is
+# FOUT: Productiecertificaat forceren wanneer de rate limit bereikt is
 sudo certbot --apache -d dw2demo.northeurope.cloudapp.azure.com
 
-# ✅ GOED: Gebruik de staging server om de rate-limit te omzeilen voor testen
+# GOED: Gebruik de staging server om de rate-limit te omzeilen voor testen
 sudo certbot --apache --test-cert -d dw2demo.northeurope.cloudapp.azure.com
 # Herlaad Apache om het certificaat te activeren
 sudo systemctl reload apache2

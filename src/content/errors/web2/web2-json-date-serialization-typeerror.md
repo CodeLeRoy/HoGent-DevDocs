@@ -26,10 +26,10 @@ let origineel = {
 let jsonTekst = JSON.stringify(origineel);
 let kopie = JSON.parse(jsonTekst);
 
-// ❌ FOUT: kopie.geboortedatum is een string, geen Date-object!
+// FOUT: kopie.geboortedatum is een string, geen Date-object!
 // kopie.geboortedatum.getFullYear(); // Crasht met TypeError!
 
-// ✅ GOED: Expliciet heropbouwen als Date-object
+// GOED: Expliciet heropbouwen als Date-object
 kopie.geboortedatum = new Date(kopie.geboortedatum);
 console.log(kopie.geboortedatum.getFullYear()); // 1993
 ```

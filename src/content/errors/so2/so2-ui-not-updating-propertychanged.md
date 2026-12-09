@@ -17,7 +17,7 @@ Een standaard C# auto-property (`public string Naam { get; set; }`) stuurt geen 
 ### Hoe los je het meteen op?
 Erf over van `ObservableObject` en markeer het private backing field met `[ObservableProperty]`, of roep handmatig `OnPropertyChanged()` aan in de setter.
 
-**❌ Fout (gewone auto-property triggert geen binding update):**
+**Fout (gewone auto-property triggert geen binding update):**
 ```csharp
 public class KasteelViewModel
 {
@@ -25,7 +25,7 @@ public class KasteelViewModel
 }
 ```
 
-**✅ Goed (gebruik CommunityToolkit.Mvvm source generator):**
+**Goed (gebruik CommunityToolkit.Mvvm source generator):**
 ```csharp
 public partial class KasteelViewModel : ObservableObject
 {

@@ -11,7 +11,7 @@ tags: ["asynchroon", "threading", "dotnet"]
 
 # `Task` & `Task<T>`
 
-*Een type in het .NET-framework dat een asynchrone bewerking vertegenwoordigt. Een `Task` staat voor een operatie die geen waarde teruggeeft (analoog aan `void`), terwijl `` `Task<T>` `` een operatie voorstelt die uiteindelijk een waarde van het type `T` oplevert.*
+*Een type in het .NET-framework dat een asynchrone bewerking vertegenwoordigt. Een `Task` staat voor een operatie die geen waarde teruggeeft (analoog aan `void`), terwijl `Task<T>` een operatie voorstelt die uiteindelijk een waarde van het type `T` oplevert.*
 
 ### Over de vakken heen
 Komt rechtstreeks overeen met het `Promise`-concept in **JavaScript / TypeScript**: het vertegenwoordigt een belofte dat er in de toekomst een resultaat of foutmelding beschikbaar zal zijn.

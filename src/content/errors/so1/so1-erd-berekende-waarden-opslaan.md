@@ -17,7 +17,7 @@ In opgaves wordt vaak gevraagd: *"Toon ook de winnaar van de wedstrijd of het to
 ### Hoe los je het meteen op?
 Sla berekende of afleidbare data **nooit** statisch op in een tabelkolom. Bereken ze dynamisch via een SQL-query (`COUNT()`, `MAX()`) of een C#-methode. Bewaar in de plaats altijd niet-vluchtige brongegevens (zoals `geboortedatum` in plaats van `leeftijd`).
 
-❌ **Fout:**
+**Fout:**
 ```sql
 CREATE TABLE Wedstrijd (
     id INT PRIMARY KEY,
@@ -27,7 +27,7 @@ CREATE TABLE Wedstrijd (
 );
 ```
 
-✅ **Goed:**
+**Goed:**
 ```sql
 -- Enkel basisgegevens opslaan:
 CREATE TABLE Wedstrijd (

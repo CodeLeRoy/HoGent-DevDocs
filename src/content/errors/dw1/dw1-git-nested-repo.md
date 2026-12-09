@@ -18,11 +18,11 @@ In de cursus wordt expliciet gewaarschuwd: *"Doe nooit `git clone` in een bestaa
 Controleer altijd met `git status` of je je al in een actieve repository bevindt voordat je een nieuw project clonet of initialiseert. Zorg er tevens voor dat je repos **niet** onder gesynchroniseerde cloudmappen zoals OneDrive of Dropbox bewaart.
 
 ```bash
-# ❌ Fout: clone uitvoeren binnen een actieve repo
+# Fout: clone uitvoeren binnen een actieve repo
 cd ~/mijn-oude-repo
 git clone [suspicious link removed]
 
-# ✅ Goed: navigeer naar een neutrale hoofdmap (buiten OneDrive/Dropbox)
+# Goed: navigeer naar een neutrale hoofdmap (buiten OneDrive/Dropbox)
 cd ~/workspace/
 git clone [suspicious link removed]
 ```

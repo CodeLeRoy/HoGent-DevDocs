@@ -18,11 +18,11 @@ Wanneer zoektermen of gebruikersparameters direct via string-interpolatie (`$"SE
 Gebruik altijd geparametriseerde queries via Dapper met het `@`-symbool en geef een anoniem object mee met de parameterwaarden.
 
 ```csharp
-// ❌ FOUT: Kwetsbaar voor SQL-injectie en syntaxisfouten bij speciale tekens
+// FOUT: Kwetsbaar voor SQL-injectie en syntaxisfouten bij speciale tekens
 var sql = $"SELECT * FROM customers WHERE email = '{email}'";
 var user = await connection.QueryFirstOrDefaultAsync<Customer>(sql);
 
-// ✅ GOED: Veilige parameterbinding via Dapper
+// GOED: Veilige parameterbinding via Dapper
 var sql = "SELECT * FROM customers WHERE email = @Email";
 var user = await connection.QueryFirstOrDefaultAsync<Customer>(sql, new { Email = email });
 ```

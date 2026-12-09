@@ -18,7 +18,7 @@ Onder het standaard Box Model (`box-sizing: content-box`) bepalen de eigenschapp
 Gebruik universeel `box-sizing: border-box`, zodat padding en borders binnen de opgegeven `width` vallen.
 
 ```css
-/* ❌ FOUT: Twee 50% boxen passen niet naast elkaar door extra 10px padding */
+/* FOUT: Twee 50% boxen passen niet naast elkaar door extra 10px padding */
 .col {
   box-sizing: content-box;
   width: 50%;
@@ -26,7 +26,7 @@ Gebruik universeel `box-sizing: border-box`, zodat padding en borders binnen de 
   float: left;
 }
 
-/* ✅ GOED: Padding telt mee binnen de 50% */
+/* GOED: Padding telt mee binnen de 50% */
 * {
   box-sizing: border-box;
 }

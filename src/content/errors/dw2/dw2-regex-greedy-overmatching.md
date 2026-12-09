@@ -20,11 +20,11 @@ Beperk de match door een uitgesloten karakterklasse (`[^...]`) of woordkarakters
 ```text
 # Ingangstekst: "ik red het rood rashondje"
 
-# ❌ FOUT (matcht de hele zin van de eerste 'r' tot de laatste 'd'):
+# FOUT (matcht de hele zin van de eerste 'r' tot de laatste 'd'):
 r.+d
 # Resultaat: "red het rood rashond"
 
-# ✅ GOED (beperkt de match tot woordtekens of karakters zonder 'd'):
+# GOED (beperkt de match tot woordtekens of karakters zonder 'd'):
 r\w+?d
 # of:
 r[^rd\s]+d

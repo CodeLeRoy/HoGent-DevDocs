@@ -18,12 +18,12 @@ Je selecteert een gewone kolom in je `SELECT`-clausule die niet voorkomt in de `
 Voeg de ontbrekende kolom toe aan de `GROUP BY`-clausule, of pas er een passende aggregaatfunctie op toe.
 
 ```sql
--- ❌ Fout: last_name staat niet in GROUP BY en is niet geaggregeerd
+-- Fout: last_name staat niet in GROUP BY en is niet geaggregeerd
 SELECT department_id, last_name, AVG(salary)
 FROM employees
 GROUP BY department_id;
 
--- ✅ Goed: alle niet-geaggregeerde kolommen staan in GROUP BY
+-- Goed: alle niet-geaggregeerde kolommen staan in GROUP BY
 SELECT department_id, AVG(salary) AS gemiddeld_loon
 FROM employees
 GROUP BY department_id;

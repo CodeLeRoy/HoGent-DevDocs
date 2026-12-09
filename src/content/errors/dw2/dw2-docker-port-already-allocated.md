@@ -18,10 +18,10 @@ Tijdens de Docker-opdracht moet een Nginx-container gekoppeld worden aan poort 8
 Stop en verwijder de reeds draaiende container via `docker stop` en `docker rm`, of zorg dat je opruimscript `stop-en-remove-container.sh` correct wordt uitgevoerd voorafgaand aan een nieuwe run.
 
 ```bash
-# ❌ FOUT: Direct opnieuw starten terwijl de container nog actief is
+# FOUT: Direct opnieuw starten terwijl de container nog actief is
 ./build-en-start-op-poort-8888.sh
 
-# ✅ GOED: Eerst de oude container stoppen en opruimen
+# GOED: Eerst de oude container stoppen en opruimen
 docker stop my-web-container
 docker rm my-web-container
 # Of voer het voorziene script uit:

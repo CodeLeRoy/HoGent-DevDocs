@@ -18,12 +18,12 @@ Deze fout ontstaat wanneer een `create`- of `update`-operatie via Prisma een rec
 Vang de Prisma-fout gecontroleerd op en vertaal code `P2002` naar een nette, domeingerichte applicatiefout met HTTP-status `409 Conflict`.
 
 ```typescript
-// ❌ FOUT: Prisma fout lekt als 500 crash naar de gebruiker
+// FOUT: Prisma fout lekt als 500 crash naar de gebruiker
 export const registerUser = async (data: RegisterInput) => {
   return await prisma.user.create({ data });
 };
 
-// ✅ GOED: specifieke P2002 fout vertalen naar 409 Conflict
+// GOED: specifieke P2002 fout vertalen naar 409 Conflict
 import { Prisma } from '@prisma/client';
 
 export const registerUser = async (data: RegisterInput) => {

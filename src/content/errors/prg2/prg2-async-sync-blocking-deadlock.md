@@ -18,7 +18,7 @@ Dit ontstaat door het synchroniseren van asynchrone code via `.Result` of `.Wait
 Maak de methode asynchroon van controller tot repository: retourneer `` `Task<ActionResult<T>>` `` en gebruik altijd `await`.
 
 ```csharp
-// ❌ FOUT: Blokkerend aanroepen van asynchrone data-operatie
+// FOUT: Blokkerend aanroepen van asynchrone data-operatie
 [HttpGet("{id}")]
 public ActionResult<CustomerDto> GetCustomer(int id)
 {
@@ -26,7 +26,7 @@ public ActionResult<CustomerDto> GetCustomer(int id)
     return Ok(customer);
 }
 
-// ✅ GOED: Maak de actie 'async Task<...>' en gebruik await
+// GOED: Maak de actie 'async Task<...>' en gebruik await
 [HttpGet("{id}")]
 public async Task<ActionResult<CustomerDto>> GetCustomer(int id)
 {

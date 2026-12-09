@@ -18,9 +18,9 @@ In refactoring en code quality geldt een overtreding van Demeter als een 'code s
 
 ### Codevoorbeeld
 ```csharp
-// ❌ Overtreding van Law of Demeter:
+// Overtreding van Law of Demeter:
 // terminal.Containers[id].GetProducts()[p].Prijs;
 
-// ✅ Oplossing: Vraag de container direct om zijn totale waarde te berekenen
+// Oplossing: Vraag de container direct om zijn totale waarde te berekenen
 double waarde = terminal.BerekenWaardeVanContainer(containerId);
 ```

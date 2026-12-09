@@ -18,9 +18,9 @@ In C# vergelijken reference types standaard op basis van **referentie-identiteit
 Overschrijf in de domeinklasse altijd de methode `public override bool Equals(object? obj)` (en `GetHashCode()`). Controleer op unieke sleutels (bijvoorbeeld `Id`, of de combinatie van identificerende velden conform de opgave).
 
 ```csharp
-// ❌ FOUT: Geen Equals override; twee instanties met hetzelfde Id worden als verschillend gezien.
+// FOUT: Geen Equals override; twee instanties met hetzelfde Id worden als verschillend gezien.
 
-// ✅ GOED: Overschrijf Equals op basis van de unieke eigenschappen
+// GOED: Overschrijf Equals op basis van de unieke eigenschappen
 public override bool Equals(object? obj)
 {
     if (obj is Attraction other)

@@ -18,11 +18,11 @@ De leerstoflijst en slides benadrukken de **belangrijkste beperking van FAT32**:
 Formatteer het opslagmedium naar een moderner bestandssysteem dat grote bestanden ondersteunt, zoals **NTFS** (voor Windows), **exFAT** (voor universele uitwisseling tussen Windows en Mac) of **ext4** (voor Linux).
 
 ```cmd
-:: ❌ Fout: kopiëren van een Windows 11 ISO (5+ GB) naar een FAT32 USB-station
+:: Fout: kopiëren van een Windows 11 ISO (5+ GB) naar een FAT32 USB-station
 copy Win11.iso E:\
 :: Resultaat: Bestand is te groot voor het doelbestandssysteem.
 
-:: ✅ Goed: USB-station formatteren naar NTFS of exFAT
+:: Goed: USB-station formatteren naar NTFS of exFAT
 format E: /FS:NTFS /Q
 copy Win11.iso E:\
 ```

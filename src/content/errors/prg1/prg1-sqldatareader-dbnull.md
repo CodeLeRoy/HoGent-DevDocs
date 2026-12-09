@@ -18,11 +18,11 @@ In SQL Server worden ontbrekende waarden opgeslagen als `NULL`. Wanneer `SqlData
 Controleer altijd of de kolom `NULL` bevat met behulp van `reader.IsDBNull(...)` vóórdat je de data uitleest en cast. Gebruik `reader.GetOrdinal("kolomnaam")` om foutloos de kolomindex op te halen.
 
 ```csharp
-// ❌ FOUT: Rechtstreeks casten vanuit de reader
+// FOUT: Rechtstreeks casten vanuit de reader
 // Crasht met InvalidCastException zodra lokaal NULL is in de database!
 string lokaal = (string)reader["lokaal"];
 
-// ✅ GOED: Controleer eerst met IsDBNull via de kolom-index (GetOrdinal)
+// GOED: Controleer eerst met IsDBNull via de kolom-index (GetOrdinal)
 int ordinal = reader.GetOrdinal("lokaal");
 string lokaal = null;
 if (!reader.IsDBNull(ordinal))

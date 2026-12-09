@@ -21,14 +21,14 @@ Geef de variabele meteen bij de declaratie een zinnige beginwaarde (zoals `0`, `
 int bonus;
 bool isFeestdag = true;
 
-// ❌ FOUT: als isFeestdag false is, heeft 'bonus' nooit een waarde gekregen
+// FOUT: als isFeestdag false is, heeft 'bonus' nooit een waarde gekregen
 if (isFeestdag)
 {
     bonus = 50;
 }
 Console.WriteLine(bonus); // Compilerfout CS0165
 
-// ✅ GOED: geef een standaard startwaarde
+// GOED: geef een standaard startwaarde
 int bonus = 0;
 if (isFeestdag)
 {

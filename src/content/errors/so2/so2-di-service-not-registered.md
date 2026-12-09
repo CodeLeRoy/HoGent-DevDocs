@@ -17,14 +17,14 @@ Wanneer een pagina of ViewModel een interface of repository verwacht via constru
 ### Hoe los je het meteen op?
 Controleer `MauiProgram.cs` en registreer zowel de interface/service als de View en het bijbehorende ViewModel.
 
-**❌ Fout (repository ontbreekt in de service collection):**
+**Fout (repository ontbreekt in de service collection):**
 ```csharp
 // MauiProgram.cs
 builder.Services.AddTransient<KasteelView>();
 builder.Services.AddTransient<KasteelViewModel>(); // KasteelViewModel vereist IKasteelRepository, maar die is niet geregistreerd!
 ```
 
-**✅ Goed (alle lagen registreren):**
+**Goed (alle lagen registreren):**
 ```csharp
 // MauiProgram.cs
 builder.Services.AddSingleton<IKasteelRepository, SqliteKasteelRepository>();

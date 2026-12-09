@@ -19,13 +19,13 @@ Dit ontstaat door twee veelvoorkomende slordigheden in ERD-oefeningen:
 ### Hoe los je het meteen op?
 Zorg voor een strikte 1-op-1 correspondentie: **overal waar een FK staat, moet een relatielijn vertrekken**, en elke relatielijn moet eindigen in een expliciet FK-attribuut aan de veel-kant.
 
-❌ **Fout:**
+**Fout:**
 ```text
 [Comment] bevat kolom "FK* post_id", maar er loopt geen getekende lijn naar [Post].
 Of: er loopt een lijn tussen [Gebruiker] en [Post], maar [Post] bevat geen kolom "FK* gebruiker_id".
 ```
 
-✅ **Goed:**
+**Goed:**
 ```text
 [Post] 1 -------------------------- * [Comment]
                                       - PK* id

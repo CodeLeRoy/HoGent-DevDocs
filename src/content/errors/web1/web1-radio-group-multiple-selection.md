@@ -18,7 +18,7 @@ Radio buttons horen een exclusieve keuze te bieden waarbij het selecteren van é
 Geef alle opties binnen dezelfde keuzelijst exact dezelfde waarde voor het attribuut `name`, maar onderscheidende waarden voor `id` en `value`.
 
 ```html
-<!-- ❌ FOUT: Verschillende names zorgen voor onafhankelijke knoppen -->
+<!-- FOUT: Verschillende names zorgen voor onafhankelijke knoppen -->
 <fieldset>
   <legend>Type sessie</legend>
   <input type="radio" id="opt-1" name="opt1" value="main">
@@ -27,7 +27,7 @@ Geef alle opties binnen dezelfde keuzelijst exact dezelfde waarde voor het attri
   <label for="opt-2">Workshop</label>
 </fieldset>
 
-<!-- ✅ GOED: Identieke name groepeert de knoppen exclusief -->
+<!-- GOED: Identieke name groepeert de knoppen exclusief -->
 <fieldset>
   <legend>Type sessie</legend>
   <input type="radio" id="opt-1" name="session-type" value="main">

@@ -20,8 +20,8 @@ De applicatie start op en probeert via `builder.Configuration["MijnGeheim"]` of 
 3. Controleer of de Managed Identity of ontwikkelaar de IAM-rol **Key Vault Secrets User** heeft gekregen.
 
 ```bash
-# ❌ FOUT: Sleutel ontbreekt lokaal, waardoor builder.Configuration["CosmosDb:Key"] null teruggeeft
+# FOUT: Sleutel ontbreekt lokaal, waardoor builder.Configuration["CosmosDb:Key"] null teruggeeft
 
-# ✅ GOED: Lokaal instellen via de CLI
+# GOED: Lokaal instellen via de CLI
 dotnet user-secrets set "CosmosDb:Key" "<Primaire-Cosmos-Sleutel>"
 ```

@@ -17,12 +17,12 @@ In ERD's mag een multipliciteit soms vereenvoudigd worden tot enkel het maximum 
 ### Hoe los je het meteen op?
 Noteer bij elk uiteinde van een associatie in een klassendiagram altijd twee getallen gescheiden door twee punten (`min..max`).
 
-❌ **Fout (in UML):**
+**Fout (in UML):**
 ```text
 [Auto] * ---------------------------- 1 [Merk]
 ```
 
-✅ **Goed (in UML):**
+**Goed (in UML):**
 ```text
 [Auto] 0..* ----------------------- 1..1 [Merk]
 ```

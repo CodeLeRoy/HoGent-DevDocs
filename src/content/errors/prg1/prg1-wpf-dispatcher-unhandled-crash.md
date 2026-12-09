@@ -32,6 +32,6 @@ WPF draait zijn gebruikersinterface op een centrale Dispatcher UI-thread. Als er
 private void Application_DispatcherUnhandledException(object sender, DispatcherUnhandledExceptionEventArgs e)
 {
     MessageBox.Show($"Er is een fout opgetreden: {e.Exception.Message}", "Fout", MessageBoxButton.OK, MessageBoxImage.Error);
-    e.Handled = true; // ✅ Voorkomt dat het programma crasht!
+    e.Handled = true; // Voorkomt dat het programma crasht!
 }
 ```

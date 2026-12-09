@@ -20,10 +20,10 @@ Parseer de stringwaarde altijd expliciet naar een getal met `Number.parseInt(waa
 ```javascript
 const txtAantal = document.querySelector("#txtAantal");
 
-// ❌ FOUT: String + Number resulteert in concatenatie ("5" + 1 = "51")
+// FOUT: String + Number resulteert in concatenatie ("5" + 1 = "51")
 let totaal = txtAantal.value + 1;
 
-// ✅ GOED: Expliciet parsen naar een numeriek type met radix 10
+// GOED: Expliciet parsen naar een numeriek type met radix 10
 let aantal = Number.parseInt(txtAantal.value, 10);
 let totaal = aantal + 1; // 6
 ```

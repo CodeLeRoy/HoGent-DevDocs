@@ -18,16 +18,16 @@ MySQL Workbench (en actieve SQL-sessies met `sql_safe_updates = 1`) beschermt je
 Filter expliciet op een primaire sleutel in je `WHERE`-clausule, of schakel de safe update-modus tijdelijk uit voor de sessie.
 
 ```sql
--- ❌ Fout (in Safe Mode): filtert niet op een sleutelkolom
+-- Fout (in Safe Mode): filtert niet op een sleutelkolom
 UPDATE my_employees 
 SET salary = salary * 1.10;
 
--- ✅ Goed optie A: filter op een primaire sleutel
+-- Goed optie A: filter op een primaire sleutel
 UPDATE my_employees 
 SET salary = salary * 1.10 
 WHERE employee_id = 100;
 
--- ✅ Goed optie B: Safe Updates uitschakelen voor de sessie
+-- Goed optie B: Safe Updates uitschakelen voor de sessie
 SET SQL_SAFE_UPDATES = 0;
 UPDATE my_employees SET salary = salary * 1.10;
 SET SQL_SAFE_UPDATES = 1;

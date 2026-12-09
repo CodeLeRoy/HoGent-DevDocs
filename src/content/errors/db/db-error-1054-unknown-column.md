@@ -18,10 +18,10 @@ Je vraagt een kolom op die niet bestaat in de betreffende tabel (meestal een typ
 Controleer de exacte tabelstructuur met `DESCRIBE <tabel>;` of gebruik autocompletion via de **TAB-toets**. Herhaal berekeningen in de `WHERE`-clausule in plaats van de alias te gebruiken.
 
 ```sql
--- ❌ Fout: author_id bestaat niet in de Nederlandstalige tabel 'boeken'
+-- Fout: author_id bestaat niet in de Nederlandstalige tabel 'boeken'
 SELECT id, author_id, cat_id FROM boeken;
 
--- ✅ Goed: controleer met DESCRIBE en gebruik de juiste kolomnaam
+-- Goed: controleer met DESCRIBE en gebruik de juiste kolomnaam
 DESCRIBE boeken;
 SELECT id, auteur_id, cat_id FROM boeken;
 ```

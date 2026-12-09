@@ -18,10 +18,10 @@ Wanneer een C#-variabele of optionele property de waarde `null` heeft en je deze
 Controleer of de waarde in C# gelijk is aan `null`. Indien `null`, ken je expliciet `DBNull.Value` toe aan de SQL-parameter; anders geef je de werkelijke waarde door.
 
 ```csharp
-// ❌ FOUT: klas.Lokaal is null -> SQL Server beschouwt @lokaal als ontbrekend
+// FOUT: klas.Lokaal is null -> SQL Server beschouwt @lokaal als ontbrekend
 cmd.Parameters.AddWithValue("@lokaal", klas.Lokaal);
 
-// ✅ GOED: Wijs expliciet DBNull.Value toe bij een null-waarde
+// GOED: Wijs expliciet DBNull.Value toe bij een null-waarde
 if (klas.Lokaal == null)
 {
     cmd.Parameters.AddWithValue("@lokaal", DBNull.Value);

@@ -18,7 +18,7 @@ Deze C#-compilerfout treedt op wanneer een subklasse een methode tracht te overs
 1. Controleer of de methode in de basisklasse het keyword `virtual` of `abstract` bevat.
 2. Zorg dat methodenaam, returntype en alle parametertypes exact overeenstemmen.
 
-❌ **Fout:**
+**Fout:**
 ```csharp
 public class Figuur 
 {
@@ -33,7 +33,7 @@ public class Cirkel : Figuur
 }
 ```
 
-✅ **Goed:**
+**Goed:**
 ```csharp
 public abstract class Figuur 
 {

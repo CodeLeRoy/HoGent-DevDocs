@@ -18,12 +18,12 @@ Je voert een query uit over twee of meer tabellen waarin een kolom met exact dez
 Kwalificeer ("qualify") de kolomnaam altijd met de tabelnaam of tabelalias (bv. `e.department_id`).
 
 ```sql
--- ❌ Fout: department_id bestaat zowel in employees als in departments
+-- Fout: department_id bestaat zowel in employees als in departments
 SELECT department_id, department_name
 FROM employees e
 JOIN departments d ON e.department_id = d.department_id;
 
--- ✅ Goed: kolomnaam expliciet geprefixt met de tabelalias
+-- Goed: kolomnaam expliciet geprefixt met de tabelalias
 SELECT e.department_id, d.department_name
 FROM employees e
 JOIN departments d ON e.department_id = d.department_id;

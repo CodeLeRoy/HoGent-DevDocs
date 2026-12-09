@@ -18,11 +18,11 @@ Bij de eerste SSH-verbinding slaat de client de unieke cryptografische vingerafd
 Verwijder de verouderde regel (aangegeven met het regelnummer in de foutmelding, bijv. regel 3) uit je lokale `known_hosts`-bestand op je Windows-host.
 
 ```text
-:: ❌ FOUT: Blindelings blijven proberen verbinden zonder de sleutel aan te passen
+:: FOUT: Blindelings blijven proberen verbinden zonder de sleutel aan te passen
 ssh student@127.0.0.1 -p 2222
 :: Geeft direct: Host key verification failed.
 
-:: ✅ GOED: Open het known_hosts bestand in Notepad en wis de bewuste regel
+:: GOED: Open het known_hosts bestand in Notepad en wis de bewuste regel
 notepad %USERPROFILE%\.ssh\known_hosts
 :: (Verwijder de vermelde regel, sla op, en maak opnieuw verbinding)
 ssh student@127.0.0.1 -p 2222

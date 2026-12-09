@@ -18,9 +18,9 @@ In moderne versies van de driver `Microsoft.Data.SqlClient` staat encryptie van 
 Voeg in de connectionstring expliciet de optie `TrustServerCertificate=True` (of `Trust Server Certificate=True`) toe, zodat de driver het lokale ontwikkelcertificaat accepteert.
 
 ```csharp
-// ❌ FOUT: Zal falen op lokale SQL Express servers met zelfondertekende certificaten
+// FOUT: Zal falen op lokale SQL Express servers met zelfondertekende certificaten
 string conn = "Data Source=.\\SQLEXPRESS;Initial Catalog=studentenCursussen;Integrated Security=True;";
 
-// ✅ GOED: Voeg TrustServerCertificate=True toe aan de connectionstring
+// GOED: Voeg TrustServerCertificate=True toe aan de connectionstring
 string conn = "Data Source=.\\SQLEXPRESS;Initial Catalog=studentenCursussen;Integrated Security=True;TrustServerCertificate=True;";
 ```
