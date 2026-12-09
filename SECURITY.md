@@ -38,7 +38,7 @@ Open bij een privacyprobleem, gelekte sleutel of beveiligingskwetsbaarheid **gee
 
 - **Bevestiging & Opvolging:** Meldingen worden zo snel mogelijk (doorgaans binnen enkele werkdagen) beoordeeld door de maintainer (`@CodeLeRoy`) en indien nodig verwijderd of hersteld.
 - **Supply-Chain & CI-beveiliging:**
-  - Alle GitHub Actions zijn vastgepind op volledige, onveranderlijke commit-SHA's.
+  - Alle GitHub Actions gebruiken uitsluitend officiële `actions/*`-releases en worden wekelijks door Dependabot gecontroleerd op updates.
   - Workflows draaien met minimale `permissions` (*least privilege*) en zonder `pull_request_target`.
   - Externe Pull Requests worden automatisch beperkt tot `src/content/**/*.md` via `pr-scope-check.yml`.
   - Dependabot controleert wekelijks op updates voor `npm`-packages en `github-actions`.
