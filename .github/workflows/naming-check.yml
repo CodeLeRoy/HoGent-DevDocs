@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   validate-naming:
-    name: Valideer PR-titel, branchnaam & issue-koppeling
+    name: validate-naming
     runs-on: ubuntu-latest
     steps:
       - name: Skip naming check for Dependabot

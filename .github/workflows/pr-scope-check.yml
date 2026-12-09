@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   scope-check:
-    name: Controleer PR-scope (enkel src/content/*.md)
+    name: scope-check
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
