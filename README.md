@@ -4,6 +4,8 @@
 
 *Centrale Docs-as-Code kennisbank gehost via GitHub Pages*
 
+> **Disclaimer:** HoGent-DevDocs is een onafhankelijk studenteninitiatief voor de opleiding Graduaat Programmeren en (nog) geen officiële publicatie van HOGENT. De naam en het logo worden hier louter ter illustratie gebruikt.
+
 ---
 
 ## Architectuur & Mappenstructuur

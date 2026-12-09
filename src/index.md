@@ -193,6 +193,14 @@ const semesterStats = computed<Record<SemesterCode, { begrippen: number; errors:
   </aside>
 </section>
 
+<div class="home-disclaimer">
+
+::: info Over dit initiatief
+HoGent-DevDocs is een onafhankelijk studenteninitiatief opgezet door studenten Graduaat Programmeren. Dit platform is momenteel geen officiële publicatie van HOGENT; de naam en het logo van HOGENT worden louter ter illustratie gebruikt om te tonen hoe deze kennisbank binnen de opleiding ingezet kan worden.
+:::
+
+</div>
+
 <style scoped>
 .home-overview {
   box-sizing: border-box;
@@ -202,6 +210,13 @@ const semesterStats = computed<Record<SemesterCode, { begrippen: number; errors:
   display: flex;
   flex-direction: column;
   gap: 1.75rem;
+}
+
+.home-disclaimer {
+  box-sizing: border-box;
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 0 1.5rem 2rem;
 }
 
 .home-overview *,

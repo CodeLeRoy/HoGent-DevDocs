@@ -475,6 +475,10 @@ export default defineConfig({
     },
     socialLinks: [
       { icon: 'github', link: 'https://github.com/CodeLeRoy/HoGent-DevDocs' }
-    ]
+    ],
+    footer: {
+      message:
+        'Onafhankelijk studenteninitiatief voor Graduaat Programmeren — geen officiële publicatie van HOGENT. Naam en logo zijn ter illustratie opgenomen.'
+    }
   }
 })
