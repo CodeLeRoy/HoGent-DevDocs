@@ -1,6 +1,7 @@
 ---
 title: "Semester Starter-Kits"
 description: "Opstartgidsen per semester (SEM1, SEM2, SEM3) met tooling-checklists, aanbevolen mappenstructuren, .gitignore-sjablonen en een Git-workflow."
+search: false
 ---
 
 # Semester Starter-Kits

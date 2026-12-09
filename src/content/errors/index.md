@@ -2,6 +2,7 @@
 title: "Errors Eerste Hulp (A-Z)"
 description: "Interactief overzicht van veelvoorkomende compiler-, runtime-, SQL-, Docker- en frontend-foutmeldingen met directe oplossingen per semester en vak."
 aside: false
+search: false
 ---
 
 <script setup>

@@ -391,6 +391,10 @@ const buildWerkwijzersSidebar = (): DefaultTheme.SidebarItem[] => {
 
 export default defineConfig({
   base: '/HoGent-DevDocs/',
+  cleanUrls: true,
+  router: {
+    prefetchLinks: false
+  },
   title: 'HoGent Development Documents',
   description: 'Kennisbank Graduaat Programmeren — HoGent',
   lang: 'nl-BE',

@@ -2,6 +2,7 @@
 title: "Cheat Sheets (A-Z)"
 description: "Printvriendelijke quick-reference cheat sheets voor MySQL/SQL, Linux CLI, Regular Expressions en Git & GitHub binnen het Graduaat Programmeren."
 aside: false
+search: false
 ---
 
 <script setup>

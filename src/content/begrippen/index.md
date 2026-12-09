@@ -2,6 +2,7 @@
 title: "Begrippenlijst (A-Z)"
 description: "Interactief A-Z overzicht van alle technische begrippen uit het Graduaat Programmeren (HoGent), filterbaar per semester, opleidingsonderdeel en trefwoord."
 aside: false
+search: false
 ---
 
 <script setup>

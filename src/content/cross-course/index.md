@@ -1,6 +1,7 @@
 ---
 title: "Cross-Course & Rosetta Stone"
 description: "Vakoverschrijdende gidsen, naamgevingsconventies en de brug tussen C#, SQL, TypeScript, modellering en architectuur."
+search: false
 ---
 
 # Cross-Course & Rosetta Stone
