@@ -21,14 +21,30 @@ id_ed25519*
 Thumbs.db
 *.log
 
-# Lokale AI- en editorconfiguratie
+# Lokale editor- en workspaceconfiguratie
 .gemini/
-.agent/
 GEMINI.md
 RULES.md
-
-# Lokale AI- en editorconfiguratie
-.gemini/
-.agent/
-GEMINI.md
-RULES.md
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.cursor/
+.cursorrules
+.cursorignore
+.windsurf/
+.windsurfrules
+.clinerules
+.clinerules/
+.roo/
+.roorules
+.aider*
+.codex/
+AGENTS.md
+AGENTS.override.md
+.continue/
+.amazonq/
+.tabnine/
+.cody/
+.github/copilot-instructions.md
+.github/instructions/
+*.local.md
