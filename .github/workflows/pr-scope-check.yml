@@ -21,14 +21,46 @@ jobs:
       - name: Controleer gewijzigde bestanden tegen PR-scope
         shell: bash
         env:
+          ACTOR: ${{ github.actor }}
+          PR_USER: ${{ github.event.pull_request.user.login }}
           AUTHOR_ASSOCIATION: ${{ github.event.pull_request.author_association }}
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
           set -euo pipefail
 
+          if [[ "$ACTOR" == "dependabot[bot]" || "$PR_USER" == "dependabot[bot]" ]]; then
+            echo "Geautomatiseerde Dependabot PR gedetecteerd: controleren tegen Dependabot-scope..."
+            DISALLOWED_DEPENDABOT_FILES=()
+            CHECKED_COUNT=0
+
+            while IFS= read -r file; do
+              if [[ -z "$file" ]]; then
+                continue
+              fi
+
+              CHECKED_COUNT=$((CHECKED_COUNT + 1))
+
+              if [[ ! "$file" =~ ^(package\.json|package-lock\.json|\.github/workflows/.*\.yml)$ ]]; then
+                DISALLOWED_DEPENDABOT_FILES+=("$file")
+              fi
+            done < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA")
+
+            if [[ ${#DISALLOWED_DEPENDABOT_FILES[@]} -gt 0 ]]; then
+              echo "::error::[FOUT] Dependabot mag uitsluitend package.json, package-lock.json of .github/workflows/*.yml wijzigen."
+              echo "[FOUT] Dependabot mag uitsluitend package.json, package-lock.json of .github/workflows/*.yml wijzigen."
+              for bad_file in "${DISALLOWED_DEPENDABOT_FILES[@]}"; do
+                echo "  - $bad_file"
+              done
+              exit 1
+            fi
+
+            echo "[OK] Dependabot-scope geldig (alleen dependencies of workflows gewijzigd; ${CHECKED_COUNT} bestand(en) gecontroleerd)."
+            exit 0
+          fi
+
           if [[ "$AUTHOR_ASSOCIATION" == "OWNER" || "$AUTHOR_ASSOCIATION" == "MEMBER" || "$AUTHOR_ASSOCIATION" == "COLLABORATOR" ]]; then
-            echo "Auteur heeft rol '${AUTHOR_ASSOCIATION}' (maintainer/collaborator): PR scope-check automatisch geslaagd."
+            echo "[OK] Auteur heeft rol '${AUTHOR_ASSOCIATION}' (maintainer/collaborator): PR scope-check automatisch geslaagd."
             exit 0
           fi
 
@@ -51,7 +83,7 @@ jobs:
           done < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA")
 
           if [[ ${#DISALLOWED_FILES[@]} -gt 0 ]]; then
-            echo "::error::PR scope-check mislukt: deze Pull Request bevat wijzigingen buiten src/content/**/*.md."
+            echo "::error::[FOUT] PR scope-check mislukt: deze Pull Request bevat wijzigingen buiten src/content/**/*.md."
             echo ""
             echo "Niet-toegestane bestanden in deze Pull Request:"
             for bad_file in "${DISALLOWED_FILES[@]}"; do
@@ -64,4 +96,4 @@ jobs:
             exit 1
           fi
 
-          echo "PR scope-check geslaagd: alle ${CHECKED_COUNT} gewijzigde bestanden vallen binnen src/content/**/*.md."
+          echo "[OK] PR scope-check geslaagd: alle ${CHECKED_COUNT} gewijzigde bestanden vallen binnen src/content/**/*.md."
