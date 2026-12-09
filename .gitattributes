@@ -7,8 +7,9 @@
 *.{ps1,[pP][sS]1} text eol=crlf
 *.sln text eol=crlf
 
-# Bash en Docker bestanden altijd strikt LF houden (cruciaal voor Linux containers)
+# Bash, Git hooks en Docker bestanden altijd strikt LF houden (cruciaal voor Linux containers en hooks)
 *.sh text eol=lf
+.githooks/* text eol=lf
 Dockerfile text eol=lf
 docker-compose*.yml text eol=lf
 

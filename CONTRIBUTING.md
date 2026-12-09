@@ -62,7 +62,8 @@ Werk je graag rechtstreeks volgens de Docs-as-Code workflow? Volg dan deze 4 sta
    Gebruik `kebab-case` voor bestandsnamen, laat `slug` in de frontmatter exact overeenkomen met de bestandsnaam zonder `.md`, en schrijf commits volgens `<type>(#<nr>): Engelse omschrijving in gebiedende wijs` (bijv. `docs(#14): add polymorphism concept for SO1`).
 
 3. **Valideer lokaal (`Vereist`):**
-   Installeer de dependencies eenmalig met `npm ci` en controleer vóór het pushen dat zowel de validatietests als de volledige VitePress-build slagen:
+   Installeer de dependencies eenmalig met `npm install` (of `npm ci`). Daarbij wordt automatisch de lokale Git `pre-commit` hook (`.githooks/pre-commit`) geactiveerd, die voorkomt dat lokale editor- of configuratiebestanden per ongeluk worden gecommit.
+   Controleer vóór het pushen dat zowel de validatietests als de volledige VitePress-build slagen:
    ```bash
    npm test
    npm run docs:build

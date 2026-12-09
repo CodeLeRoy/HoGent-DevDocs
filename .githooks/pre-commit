@@ -1,0 +1,35 @@
+#!/usr/bin/env sh
+set -eu
+
+# Controleer ge-stagede (toegevoegde, gekopieerde, gewijzigde of hernoemde) bestanden
+# op lokale editor- en assistentconfiguratie die nooit in de publieke repo thuishoort.
+STAGED_FILES="$(git diff --cached --name-only --diff-filter=ACMR)"
+
+if [ -z "$STAGED_FILES" ]; then
+  exit 0
+fi
+
+FORBIDDEN_REGEX='(^|/)(\.gemini(/|$)|GEMINI\.md$|RULES\.md$|\.claude(/|$)|CLAUDE\.md$|CLAUDE\.local\.md$|\.cursor(/|$)|\.cursorrules$|\.cursorignore$|\.windsurf(/|$)|\.windsurfrules$|\.clinerules(/|$)|\.roo(/|$)|\.roorules$|\.aider|\.codex(/|$)|AGENTS\.md$|AGENTS\.override\.md$|\.continue(/|$)|\.amazonq(/|$)|\.tabnine(/|$)|\.cody(/|$)|\.github/copilot-instructions\.md$|\.github/instructions(/|$)|.*\.local\.md$)'
+
+BLOCKED_FILES="$(printf '%s\n' "$STAGED_FILES" | grep -E "$FORBIDDEN_REGEX" || true)"
+
+if [ -n "$BLOCKED_FILES" ]; then
+  echo "[FOUT] Commit geblokkeerd: lokale editor- of assistentbestanden mogen niet in de publieke repository worden gecommit."
+  echo ""
+  echo "Gedetecteerde verboden bestanden in staging:"
+  printf '%s\n' "$BLOCKED_FILES" | while IFS= read -r file; do
+    if [ -n "$file" ]; then
+      echo "  - $file"
+    fi
+  done
+  echo ""
+  echo "Haal elk bestand uit staging (zonder het lokaal te verwijderen) met:"
+  printf '%s\n' "$BLOCKED_FILES" | while IFS= read -r file; do
+    if [ -n "$file" ]; then
+      echo "  git reset HEAD \"$file\""
+    fi
+  done
+  exit 1
+fi
+
+exit 0
