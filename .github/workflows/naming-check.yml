@@ -13,7 +13,15 @@ jobs:
     name: Valideer PR-titel, branchnaam & issue-koppeling
     runs-on: ubuntu-latest
     steps:
+      - name: Skip naming check for Dependabot
+        if: github.actor == 'dependabot[bot]' || github.event.pull_request.user.login == 'dependabot[bot]'
+        shell: bash
+        run: |
+          echo "[OK] Geautomatiseerde Dependabot PR gedetecteerd; standaard naamgevingscheck overgeslagen."
+          exit 0
+
       - name: Check PR Title Format
+        if: github.actor != 'dependabot[bot]' && github.event.pull_request.user.login != 'dependabot[bot]'
         shell: bash
         env:
           PR_TITLE: ${{ github.event.pull_request.title }}
@@ -29,6 +37,7 @@ jobs:
           echo "[OK] PR-titel is geldig: '$PR_TITLE'"
 
       - name: Check Branch Name Format
+        if: github.actor != 'dependabot[bot]' && github.event.pull_request.user.login != 'dependabot[bot]'
         shell: bash
         env:
           BRANCH_NAME: ${{ github.head_ref }}
@@ -44,6 +53,7 @@ jobs:
           echo "[OK] Branchnaam is geldig: '$BRANCH_NAME'"
 
       - name: Check Issue Reference in PR Description
+        if: github.actor != 'dependabot[bot]' && github.event.pull_request.user.login != 'dependabot[bot]'
         shell: bash
         env:
           PR_BODY: ${{ github.event.pull_request.body }}
